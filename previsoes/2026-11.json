@@ -34975,7 +34975,7 @@
     0.8
    ]
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -36016,7 +36016,7 @@
     0.8
    ]
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -107879,8 +107879,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1,
+   "jogos_casa": 14,
+   "jogos_fora": 14,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "futebol|SAU|2026-11-28|Al Hazem|Al Nassr",
@@ -108022,8 +108029,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 12,
+   "jogos_fora": 4,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|ITF|2026-11-28|Wobker I.|Tomase E.",
@@ -108049,8 +108063,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 10,
+   "jogos_fora": 13,
+   "set1": 1,
+   "tiebreaks": 1
+  }
  },
  {
   "id": "basquetebol|UKR|2026-11-28|BK Zaporozhye|Goverla",
@@ -108083,8 +108104,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 83,
+   "fora": 69
+  }
  },
  {
   "id": "futebol|PO2|2026-11-28|Chaves|Tondela",
@@ -108121,8 +108145,11 @@
     0.4463
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 1
+  }
  },
  {
   "id": "tenis|CH|2026-11-28|Marcondes I.|Meligeni Alves F.",
@@ -108148,8 +108175,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 5,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|ITF|2026-11-28|Strakhova V.|Egorova D.",
@@ -108175,8 +108209,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 12,
+   "jogos_fora": 8,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "futebol|ENG|2026-11-28|Brighton|Newcastle",
@@ -108365,8 +108406,11 @@
     0.7682
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 3
+  }
  },
  {
   "id": "futebol|GER|2026-11-28|FC Koln|Elversberg",
@@ -108551,8 +108595,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 98,
+   "fora": 90
+  }
  },
  {
   "id": "basquetebol|SVK|2026-11-28|Slovan Bratislava|Kosice Wolves",
@@ -108585,8 +108632,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 108,
+   "fora": 71
+  }
  },
  {
   "id": "futebol|BEL|2026-11-28|Westerlo|RAAL La Louviere",
@@ -108786,8 +108836,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 12,
+   "jogos_fora": 2,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "futebol|NED|2026-11-28|Excelsior|Telstar",
@@ -108862,8 +108919,11 @@
     0.2941
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 0
+  }
  },
  {
   "id": "futebol|POR|2026-11-28|Arouca|Rio Ave",
@@ -108965,8 +109025,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 6,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "basquetebol|IRL|2026-11-28|Ballincollig|Belfast",
@@ -108999,8 +109066,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 88,
+   "fora": 87
+  }
  },
  {
   "id": "basquetebol|SVK|2026-11-28|BKM Lucenec|Spisski Rytieri",
@@ -109033,8 +109103,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 83,
+   "fora": 84
+  }
  },
  {
   "id": "futebol|TUR|2026-11-28|Gaziantep|Amedspor",
@@ -109208,8 +109281,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 67,
+   "fora": 85
+  }
  },
  {
   "id": "basquetebol|MNE|2026-11-28|Lovcen Cetinje|Jedinstvo",
@@ -109242,8 +109318,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 84,
+   "fora": 98
+  }
  },
  {
   "id": "tenis|WTA|2026-11-28|Veronika Erjavec|Julia Riera",
@@ -109269,8 +109348,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 13,
+   "jogos_fora": 7,
+   "set1": 0,
+   "tiebreaks": 1
+  }
  },
  {
   "id": "futebol|BEL|2026-11-28|Cercle Brugge|Mechelen",
@@ -109421,8 +109507,11 @@
     0.1269
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 3,
+   "fora": 1
+  }
  },
  {
   "id": "futebol|USA|2026-11-28|Charlotte|Chicago Fire",
@@ -109531,8 +109620,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 137,
+   "fora": 80
+  }
  },
  {
   "id": "basquetebol|IRL|2026-11-28|Tralee Warriors|St. Vincent's",
@@ -109565,8 +109657,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 75,
+   "fora": 66
+  }
  },
  {
   "id": "basquetebol|MNE|2026-11-28|Lim Berane|Decic",
@@ -109742,8 +109837,11 @@
     0.2947
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1
+  }
  },
  {
   "id": "futebol|PO2|2026-11-28|Sporting CP B|Amarante",
@@ -109780,8 +109878,11 @@
     0.2505
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1
+  }
  },
  {
   "id": "futebol|POR|2026-11-28|Academico Viseu|Alverca",
@@ -109852,8 +109953,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 90,
+   "fora": 92
+  }
  },
  {
   "id": "basquetebol|IRL|2026-11-28|Eanna|Sligo",
@@ -109886,8 +109990,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 91,
+   "fora": 94
+  }
  },
  {
   "id": "basquetebol|IRL|2026-11-28|UCD Marian|UCC Demons",
@@ -109920,8 +110027,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 64,
+   "fora": 83
+  }
  },
  {
   "id": "futebol|BRA|2026-11-28|Coritiba|Flamengo RJ",
@@ -110030,8 +110140,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 69,
+   "fora": 87
+  }
  },
  {
   "id": "futebol|USA|2026-11-28|Houston Dynamo|San Jose Earthquakes",
@@ -110668,7 +110781,7 @@
   "hora": "23:00",
   "casa": "Charlotte Hornets",
   "fora": "Brooklyn Nets",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.6466,
    "pontos": [
@@ -110740,7 +110853,7 @@
   "hora": "23:00",
   "casa": "Florida Panthers",
   "fora": "Tampa Bay Lightning",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.4727,
    "60min": [
@@ -110774,7 +110887,7 @@
   "hora": "23:30",
   "casa": "FC Cincinnati",
   "fora": "Nashville SC",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.2427,
@@ -110812,7 +110925,7 @@
   "hora": null,
   "casa": "Levante",
   "fora": "Santander",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.5603,
@@ -110845,7 +110958,7 @@
   "hora": null,
   "casa": "Venezia",
   "fora": "Bologna",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.2169,
@@ -110878,7 +110991,7 @@
   "hora": "00:00",
   "casa": "Carolina Hurricanes",
   "fora": "Ottawa Senators",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.6112,
    "60min": [
@@ -110912,7 +111025,7 @@
   "hora": "00:00",
   "casa": "Detroit Red Wings",
   "fora": "Nashville Predators",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.4641,
    "60min": [
@@ -110946,7 +111059,7 @@
   "hora": "00:00",
   "casa": "New Jersey Devils",
   "fora": "Winnipeg Jets",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.5456,
    "60min": [
@@ -110980,7 +111093,7 @@
   "hora": "00:00",
   "casa": "New York Rangers",
   "fora": "Calgary Flames",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.596,
    "60min": [
@@ -111014,7 +111127,7 @@
   "hora": "00:00",
   "casa": "Pittsburgh Penguins",
   "fora": "Toronto Maple Leafs",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.5242,
    "60min": [
@@ -111048,7 +111161,7 @@
   "hora": "00:00",
   "casa": "St. Louis Blues",
   "fora": "Washington Capitals",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.5499,
    "60min": [
@@ -111082,7 +111195,7 @@
   "hora": "00:30",
   "casa": "Philadelphia Flyers",
   "fora": "New York Islanders",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.4848,
    "60min": [
@@ -111116,7 +111229,7 @@
   "hora": "00:30",
   "casa": "Sweeny D.",
   "fora": "Schoolkate T.",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.43,
    "primeiro_set": 0.4432,
@@ -111143,7 +111256,7 @@
   "hora": "01:00",
   "casa": "Chicago Bulls",
   "fora": "Indiana Pacers",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.5746,
    "pontos": [
@@ -111177,7 +111290,7 @@
   "hora": "01:00",
   "casa": "Milwaukee Bucks",
   "fora": "Oklahoma City Thunder",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.231,
    "pontos": [
@@ -111211,7 +111324,7 @@
   "hora": "01:00",
   "casa": "Dallas Stars",
   "fora": "Utah Mammoth",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.5408,
    "60min": [
@@ -111245,7 +111358,7 @@
   "hora": "01:30",
   "casa": "Houston Rockets",
   "fora": "Philadelphia 76ers",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.6948,
    "pontos": [
@@ -111279,7 +111392,7 @@
   "hora": "01:30",
   "casa": "Los Angeles FC",
   "fora": "St. Louis City",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.4763,
@@ -111317,7 +111430,7 @@
   "hora": "02:00",
   "casa": "Colorado Avalanche",
   "fora": "San Jose Sharks",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.7283,
    "60min": [
@@ -111351,7 +111464,7 @@
   "hora": "02:00",
   "casa": "Los Angeles Kings",
   "fora": "Anaheim Ducks",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.5012,
    "60min": [
@@ -111385,7 +111498,7 @@
   "hora": "02:30",
   "casa": "Matsuoka H.",
   "fora": "Imamura M.",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.546,
    "primeiro_set": 0.5367,
@@ -111412,7 +111525,7 @@
   "hora": "02:30",
   "casa": "Swan K.",
   "fora": "Jones E.",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.6691,
    "primeiro_set": 0.6394,
@@ -111439,7 +111552,7 @@
   "hora": "03:00",
   "casa": "Seattle Kraken",
   "fora": "Edmonton Oilers",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.4153,
    "60min": [
@@ -111473,7 +111586,7 @@
   "hora": "03:30",
   "casa": "Portland Timbers",
   "fora": "FC Dallas",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.3881,
@@ -111511,7 +111624,7 @@
   "hora": "04:00",
   "casa": "Nugroho P. M.",
   "fora": "Dipakbhai Kanabar J.",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.6126,
    "primeiro_set": 0.5899,
@@ -111538,7 +111651,7 @@
   "hora": "07:00",
   "casa": "Amiraghyan A.",
   "fora": "Petkovic A.",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.5817,
    "primeiro_set": 0.5646,
@@ -111565,7 +111678,7 @@
   "hora": "07:30",
   "casa": "Matoula M.",
   "fora": "Dorofeeva-Rybas F.",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.363,
    "primeiro_set": 0.3893,
@@ -111585,6 +111698,87 @@
   "resultado": null
  },
  {
+  "id": "tenis|CH|2026-11-29|Chatziavraam N.|Kountourakis I.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "08:00",
+  "casa": "Chatziavraam N.",
+  "fora": "Kountourakis I.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4704,
+   "primeiro_set": 0.4759,
+   "todos_os_sets": 0.3646,
+   "tiebreak": 0.3148,
+   "total": [
+    21.5,
+    0.4935
+   ],
+   "handicap": [
+    1.5,
+    0.5142
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Cizek J.|Kalaitzis V.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "08:00",
+  "casa": "Cizek J.",
+  "fora": "Kalaitzis V.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5287,
+   "primeiro_set": 0.5227,
+   "todos_os_sets": 0.3654,
+   "tiebreak": 0.3147,
+   "total": [
+    21.5,
+    0.4936
+   ],
+   "handicap": [
+    -1.5,
+    0.485
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Jones A.|Markov V.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "08:00",
+  "casa": "Jones A.",
+  "fora": "Markov V.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.414,
+   "primeiro_set": 0.4308,
+   "todos_os_sets": 0.3576,
+   "tiebreak": 0.3098,
+   "total": [
+    21.5,
+    0.4851
+   ],
+   "handicap": [
+    2.5,
+    0.4974
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "tenis|CH|2026-11-29|Ovcharenko O.|Henning P.",
   "desporto": "tenis",
   "liga": "CH",
@@ -111592,7 +111786,7 @@
   "hora": "08:00",
   "casa": "Ovcharenko O.",
   "fora": "Henning P.",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.363,
    "primeiro_set": 0.3883,
@@ -111612,6 +111806,114 @@
   "resultado": null
  },
  {
+  "id": "tenis|ITF|2026-11-29|Ma C.|Popovic K.",
+  "desporto": "tenis",
+  "liga": "ITF",
+  "data": "2026-11-29",
+  "hora": "08:00",
+  "casa": "Ma C.",
+  "fora": "Popovic K.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.6418,
+   "primeiro_set": 0.6149,
+   "todos_os_sets": 0.2892,
+   "tiebreak": 0.1792,
+   "total": [
+    18.5,
+    0.5169
+   ],
+   "handicap": [
+    -4.5,
+    0.4724
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Gorban A.|Charlton J.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "08:30",
+  "casa": "Gorban A.",
+  "fora": "Charlton J.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.2291,
+   "primeiro_set": 0.2716,
+   "todos_os_sets": 0.2909,
+   "tiebreak": 0.2574,
+   "total": [
+    19.5,
+    0.5106
+   ],
+   "handicap": [
+    4.5,
+    0.448
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Guttau N.|Crisostomo G.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "08:30",
+  "casa": "Guttau N.",
+  "fora": "Crisostomo G.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.7312,
+   "primeiro_set": 0.6924,
+   "todos_os_sets": 0.3182,
+   "tiebreak": 0.274,
+   "total": [
+    20.5,
+    0.4728
+   ],
+   "handicap": [
+    -4.5,
+    0.5036
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Rottoli L.|Gliga A.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "08:30",
+  "casa": "Rottoli L.",
+  "fora": "Gliga A.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5296,
+   "primeiro_set": 0.5241,
+   "todos_os_sets": 0.3654,
+   "tiebreak": 0.3148,
+   "total": [
+    21.5,
+    0.4937
+   ],
+   "handicap": [
+    -1.5,
+    0.4858
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "tenis|CH|2026-11-29|Faurel T.|Duran T.",
   "desporto": "tenis",
   "liga": "CH",
@@ -111619,7 +111921,7 @@
   "hora": "09:00",
   "casa": "Faurel T.",
   "fora": "Duran T.",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.5238,
    "primeiro_set": 0.5194,
@@ -111639,6 +111941,276 @@
   "resultado": null
  },
  {
+  "id": "tenis|CH|2026-11-29|Fekete J.|Bozemoj B.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "09:00",
+  "casa": "Fekete J.",
+  "fora": "Bozemoj B.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.453,
+   "primeiro_set": 0.4619,
+   "todos_os_sets": 0.3632,
+   "tiebreak": 0.3138,
+   "total": [
+    21.5,
+    0.4919
+   ],
+   "handicap": [
+    1.5,
+    0.4961
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Maute J.|Beaven J.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "09:00",
+  "casa": "Maute J.",
+  "fora": "Beaven J.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5518,
+   "primeiro_set": 0.5414,
+   "todos_os_sets": 0.364,
+   "tiebreak": 0.3133,
+   "total": [
+    21.5,
+    0.4914
+   ],
+   "handicap": [
+    -1.5,
+    0.5089
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Radovanovic T.|Manukyan V.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "09:00",
+  "casa": "Radovanovic T.",
+  "fora": "Manukyan V.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4656,
+   "primeiro_set": 0.4726,
+   "todos_os_sets": 0.364,
+   "tiebreak": 0.3144,
+   "total": [
+    21.5,
+    0.4929
+   ],
+   "handicap": [
+    1.5,
+    0.509
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Reilly F.|Marek W.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "09:00",
+  "casa": "Reilly F.",
+  "fora": "Marek W.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.2167,
+   "primeiro_set": 0.2599,
+   "todos_os_sets": 0.2832,
+   "tiebreak": 0.2511,
+   "total": [
+    19.5,
+    0.4988
+   ],
+   "handicap": [
+    5.5,
+    0.5426
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Simundza J.|Hausberger G.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "09:00",
+  "casa": "Simundza J.",
+  "fora": "Hausberger G.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.8308,
+   "primeiro_set": 0.7848,
+   "todos_os_sets": 0.2606,
+   "tiebreak": 0.2265,
+   "total": [
+    18.5,
+    0.5305
+   ],
+   "handicap": [
+    -5.5,
+    0.5252
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|ITF|2026-11-29|Taraba Wallberg N.|Choi S. Y.",
+  "desporto": "tenis",
+  "liga": "ITF",
+  "data": "2026-11-29",
+  "hora": "09:00",
+  "casa": "Taraba Wallberg N.",
+  "fora": "Choi S. Y.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.6734,
+   "primeiro_set": 0.6432,
+   "todos_os_sets": 0.2785,
+   "tiebreak": 0.1728,
+   "total": [
+    18.5,
+    0.5044
+   ],
+   "handicap": [
+    -4.5,
+    0.5097
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Castagnola L.|Kajin K.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "09:30",
+  "casa": "Castagnola L.",
+  "fora": "Kajin K.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.6893,
+   "primeiro_set": 0.6559,
+   "todos_os_sets": 0.336,
+   "tiebreak": 0.2887,
+   "total": [
+    20.5,
+    0.498
+   ],
+   "handicap": [
+    -4.5,
+    0.454
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Kypriotis E.|Bilardo J.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "09:30",
+  "casa": "Kypriotis E.",
+  "fora": "Bilardo J.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.3222,
+   "primeiro_set": 0.3543,
+   "todos_os_sets": 0.3339,
+   "tiebreak": 0.2913,
+   "total": [
+    20.5,
+    0.5009
+   ],
+   "handicap": [
+    3.5,
+    0.4615
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Lopez Morillo I.|Mitalas G.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "09:30",
+  "casa": "Lopez Morillo I.",
+  "fora": "Mitalas G.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.6358,
+   "primeiro_set": 0.6102,
+   "todos_os_sets": 0.3508,
+   "tiebreak": 0.3015,
+   "total": [
+    20.5,
+    0.5194
+   ],
+   "handicap": [
+    -3.5,
+    0.4912
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Rolland D.|Curras Abasolo T.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "09:30",
+  "casa": "Rolland D.",
+  "fora": "Curras Abasolo T.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4588,
+   "primeiro_set": 0.4665,
+   "todos_os_sets": 0.3637,
+   "tiebreak": 0.3142,
+   "total": [
+    21.5,
+    0.4925
+   ],
+   "handicap": [
+    1.5,
+    0.5022
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "tenis|CH|2026-11-29|Debru G.|Tabacco G.",
   "desporto": "tenis",
   "liga": "CH",
@@ -111646,7 +112218,7 @@
   "hora": "10:00",
   "casa": "Debru G.",
   "fora": "Tabacco G.",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.5973,
    "primeiro_set": 0.5784,
@@ -111666,6 +112238,141 @@
   "resultado": null
  },
  {
+  "id": "tenis|CH|2026-11-29|Genier T.|Okonkwo O.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "10:00",
+  "casa": "Genier T.",
+  "fora": "Okonkwo O.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.3022,
+   "primeiro_set": 0.337,
+   "todos_os_sets": 0.3264,
+   "tiebreak": 0.2854,
+   "total": [
+    20.5,
+    0.4907
+   ],
+   "handicap": [
+    4.5,
+    0.5375
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Melnic V.|Klok D.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "10:00",
+  "casa": "Melnic V.",
+  "fora": "Klok D.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5296,
+   "primeiro_set": 0.5241,
+   "todos_os_sets": 0.3654,
+   "tiebreak": 0.3148,
+   "total": [
+    21.5,
+    0.4937
+   ],
+   "handicap": [
+    -1.5,
+    0.4858
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Pieleanu R. T.|Coman M. A.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "10:00",
+  "casa": "Pieleanu R. T.",
+  "fora": "Coman M. A.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.742,
+   "primeiro_set": 0.7021,
+   "todos_os_sets": 0.3143,
+   "tiebreak": 0.2706,
+   "total": [
+    20.5,
+    0.4671
+   ],
+   "handicap": [
+    -4.5,
+    0.5159
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|ITF|2026-11-29|Adeshina E.|Tomase E.",
+  "desporto": "tenis",
+  "liga": "ITF",
+  "data": "2026-11-29",
+  "hora": "10:00",
+  "casa": "Adeshina E.",
+  "fora": "Tomase E.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4834,
+   "primeiro_set": 0.487,
+   "todos_os_sets": 0.3091,
+   "tiebreak": 0.1914,
+   "total": [
+    19.5,
+    0.4738
+   ],
+   "handicap": [
+    0.5,
+    0.4943
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|ITF|2026-11-29|Yaneva E.|Lamens S.",
+  "desporto": "tenis",
+  "liga": "ITF",
+  "data": "2026-11-29",
+  "hora": "10:00",
+  "casa": "Yaneva E.",
+  "fora": "Lamens S.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.6221,
+   "primeiro_set": 0.5976,
+   "todos_os_sets": 0.2935,
+   "tiebreak": 0.1818,
+   "total": [
+    18.5,
+    0.5212
+   ],
+   "handicap": [
+    -3.5,
+    0.5179
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "futebol|TUR|2026-11-29|Corum|Kocaelispor",
   "desporto": "futebol",
   "liga": "TUR",
@@ -111673,7 +112380,7 @@
   "hora": "10:30",
   "casa": "Corum",
   "fora": "Kocaelispor",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.4509,
@@ -111704,6 +112411,141 @@
   "resultado": null
  },
  {
+  "id": "tenis|CH|2026-11-29|Garbero F. F.|Hignett L.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "10:30",
+  "casa": "Garbero F. F.",
+  "fora": "Hignett L.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.3469,
+   "primeiro_set": 0.3749,
+   "todos_os_sets": 0.3427,
+   "tiebreak": 0.2982,
+   "total": [
+    20.5,
+    0.5126
+   ],
+   "handicap": [
+    3.5,
+    0.4899
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Pel S.|Vrbensky M.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "10:30",
+  "casa": "Pel S.",
+  "fora": "Vrbensky M.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.1728,
+   "primeiro_set": 0.2186,
+   "todos_os_sets": 0.2552,
+   "tiebreak": 0.2286,
+   "total": [
+    18.5,
+    0.5348
+   ],
+   "handicap": [
+    5.5,
+    0.4828
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Sciahbasi M.|Agostini S.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "10:30",
+  "casa": "Sciahbasi M.",
+  "fora": "Agostini S.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.6828,
+   "primeiro_set": 0.6501,
+   "todos_os_sets": 0.3373,
+   "tiebreak": 0.2899,
+   "total": [
+    20.5,
+    0.5001
+   ],
+   "handicap": [
+    -3.5,
+    0.5438
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Young G.|Blazka D.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "10:30",
+  "casa": "Young G.",
+  "fora": "Blazka D.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.7874,
+   "primeiro_set": 0.7437,
+   "todos_os_sets": 0.2885,
+   "tiebreak": 0.2494,
+   "total": [
+    19.5,
+    0.4957
+   ],
+   "handicap": [
+    -5.5,
+    0.4646
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Zhukov M.|Aunion P.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "10:30",
+  "casa": "Zhukov M.",
+  "fora": "Aunion P.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.637,
+   "primeiro_set": 0.6117,
+   "todos_os_sets": 0.3511,
+   "tiebreak": 0.3017,
+   "total": [
+    20.5,
+    0.5197
+   ],
+   "handicap": [
+    -3.5,
+    0.4921
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "basquetebol|BLR|2026-11-29|Brest 2|SDUSHOR Minsk",
   "desporto": "basquetebol",
   "liga": "BLR",
@@ -111711,7 +112553,7 @@
   "hora": "11:00",
   "casa": "Brest 2",
   "fora": "SDUSHOR Minsk",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.0331,
    "pontos": [
@@ -111745,7 +112587,7 @@
   "hora": "11:00",
   "casa": "Rubon II",
   "fora": "Borisfen 2",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.6172,
    "pontos": [
@@ -111779,7 +112621,7 @@
   "hora": "11:00",
   "casa": "BC Dnipro",
   "fora": "Goverla",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.7906,
    "pontos": [
@@ -111835,8 +112677,11 @@
     0.2462
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1
+  }
  },
  {
   "id": "futebol|PO2|2026-11-29|Penafiel|Benfica B",
@@ -111846,7 +112691,7 @@
   "hora": "11:00",
   "casa": "Penafiel",
   "fora": "Benfica B",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.431,
@@ -111877,6 +112722,114 @@
   "resultado": null
  },
  {
+  "id": "tenis|CH|2026-11-29|Jones M.|Tarrio Ponte A.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "11:00",
+  "casa": "Jones M.",
+  "fora": "Tarrio Ponte A.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.8678,
+   "primeiro_set": 0.8222,
+   "todos_os_sets": 0.2286,
+   "tiebreak": 0.2002,
+   "total": [
+    18.5,
+    0.477
+   ],
+   "handicap": [
+    -5.5,
+    0.5877
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Pietri B.|Schinas S.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "11:00",
+  "casa": "Pietri B.",
+  "fora": "Schinas S.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.9231,
+   "primeiro_set": 0.8802,
+   "todos_os_sets": 0.1722,
+   "tiebreak": 0.153,
+   "total": [
+    17.5,
+    0.4708
+   ],
+   "handicap": [
+    -5.5,
+    0.6928
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Raquillet L.|Whitehouse M.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "11:00",
+  "casa": "Raquillet L.",
+  "fora": "Whitehouse M.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5973,
+   "primeiro_set": 0.5784,
+   "todos_os_sets": 0.3585,
+   "tiebreak": 0.3082,
+   "total": [
+    21.5,
+    0.4834
+   ],
+   "handicap": [
+    -2.5,
+    0.5141
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Volpi G.|Fondriest M.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "11:00",
+  "casa": "Volpi G.",
+  "fora": "Fondriest M.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4947,
+   "primeiro_set": 0.496,
+   "todos_os_sets": 0.3656,
+   "tiebreak": 0.3153,
+   "total": [
+    21.5,
+    0.4945
+   ],
+   "handicap": [
+    0.5,
+    0.5092
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "futebol|NED|2026-11-29|Den Haag|Utrecht",
   "desporto": "futebol",
   "liga": "NED",
@@ -111884,7 +112837,7 @@
   "hora": "11:15",
   "casa": "Den Haag",
   "fora": "Utrecht",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.3032,
@@ -111922,7 +112875,7 @@
   "hora": "11:30",
   "casa": "Udinese",
   "fora": "Fiorentina",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.3905,
@@ -111953,6 +112906,249 @@
   "resultado": null
  },
  {
+  "id": "tenis|CH|2026-11-29|Frydrych V.|Colombo A.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "11:30",
+  "casa": "Frydrych V.",
+  "fora": "Colombo A.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.2672,
+   "primeiro_set": 0.3061,
+   "todos_os_sets": 0.3122,
+   "tiebreak": 0.2742,
+   "total": [
+    20.5,
+    0.4711
+   ],
+   "handicap": [
+    4.5,
+    0.4971
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Guna R.|Ilkel C.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "11:30",
+  "casa": "Guna R.",
+  "fora": "Ilkel C.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5871,
+   "primeiro_set": 0.5706,
+   "todos_os_sets": 0.3604,
+   "tiebreak": 0.3099,
+   "total": [
+    21.5,
+    0.4862
+   ],
+   "handicap": [
+    -2.5,
+    0.5031
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|MacKinlay J.|Jones B.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "11:30",
+  "casa": "MacKinlay J.",
+  "fora": "Jones B.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4879,
+   "primeiro_set": 0.4899,
+   "todos_os_sets": 0.3654,
+   "tiebreak": 0.3153,
+   "total": [
+    21.5,
+    0.4943
+   ],
+   "handicap": [
+    0.5,
+    0.5023
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Borisiouk M.|Krajcovic T.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "12:00",
+  "casa": "Borisiouk M.",
+  "fora": "Krajcovic T.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.7537,
+   "primeiro_set": 0.7127,
+   "todos_os_sets": 0.3073,
+   "tiebreak": 0.2649,
+   "total": [
+    19.5,
+    0.5246
+   ],
+   "handicap": [
+    -4.5,
+    0.5317
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Ehab M.|Ibrahim K.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "12:00",
+  "casa": "Ehab M.",
+  "fora": "Ibrahim K.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4027,
+   "primeiro_set": 0.4216,
+   "todos_os_sets": 0.3556,
+   "tiebreak": 0.3082,
+   "total": [
+    21.5,
+    0.4826
+   ],
+   "handicap": [
+    2.5,
+    0.4854
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Kisantal B.|Recek D.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "12:00",
+  "casa": "Kisantal B.",
+  "fora": "Recek D.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.483,
+   "primeiro_set": 0.4867,
+   "todos_os_sets": 0.3651,
+   "tiebreak": 0.3151,
+   "total": [
+    21.5,
+    0.4941
+   ],
+   "handicap": [
+    0.5,
+    0.4971
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Szymkowiak K.|Kirilov B.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "12:00",
+  "casa": "Szymkowiak K.",
+  "fora": "Kirilov B.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.7537,
+   "primeiro_set": 0.7127,
+   "todos_os_sets": 0.3073,
+   "tiebreak": 0.265,
+   "total": [
+    19.5,
+    0.5247
+   ],
+   "handicap": [
+    -4.5,
+    0.5317
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Talajka T.|Savano M.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "12:00",
+  "casa": "Talajka T.",
+  "fora": "Savano M.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5112,
+   "primeiro_set": 0.5087,
+   "todos_os_sets": 0.3657,
+   "tiebreak": 0.3152,
+   "total": [
+    21.5,
+    0.4944
+   ],
+   "handicap": [
+    -0.5,
+    0.4972
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Vasa I.|Chekhov A.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "12:00",
+  "casa": "Vasa I.",
+  "fora": "Chekhov A.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5174,
+   "primeiro_set": 0.514,
+   "todos_os_sets": 0.3646,
+   "tiebreak": 0.3143,
+   "total": [
+    21.5,
+    0.4928
+   ],
+   "handicap": [
+    -0.5,
+    0.5036
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "futebol|BEL|2026-11-29|St Truiden|Genk",
   "desporto": "futebol",
   "liga": "BEL",
@@ -111960,7 +113156,7 @@
   "hora": "12:30",
   "casa": "St Truiden",
   "fora": "Genk",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.4074,
@@ -111991,6 +113187,33 @@
   "resultado": null
  },
  {
+  "id": "tenis|CH|2026-11-29|Uzhylovskyi V.|Pujol Navarro B.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "12:30",
+  "casa": "Uzhylovskyi V.",
+  "fora": "Pujol Navarro B.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.3071,
+   "primeiro_set": 0.341,
+   "todos_os_sets": 0.3277,
+   "tiebreak": 0.2864,
+   "total": [
+    20.5,
+    0.4924
+   ],
+   "handicap": [
+    4.5,
+    0.5424
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "futebol|ESP|2026-11-29|Betis|Vallecano",
   "desporto": "futebol",
   "liga": "ESP",
@@ -111998,7 +113221,7 @@
   "hora": "13:00",
   "casa": "Betis",
   "fora": "Vallecano",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.5327,
@@ -112036,7 +113259,7 @@
   "hora": "13:00",
   "casa": "Valencia",
   "fora": "Osasuna",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.413,
@@ -112074,7 +113297,7 @@
   "hora": "13:00",
   "casa": "Eyupspor",
   "fora": "Buyuksehyr",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.1944,
@@ -112105,6 +113328,87 @@
   "resultado": null
  },
  {
+  "id": "tenis|CH|2026-11-29|Gonzalez Fernandez M.|Malirz K.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "13:00",
+  "casa": "Gonzalez Fernandez M.",
+  "fora": "Malirz K.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4768,
+   "primeiro_set": 0.4813,
+   "todos_os_sets": 0.3638,
+   "tiebreak": 0.3141,
+   "total": [
+    21.5,
+    0.4924
+   ],
+   "handicap": [
+    0.5,
+    0.4907
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Ozdemir S. M.|Talan Lopatic L.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "13:00",
+  "casa": "Ozdemir S. M.",
+  "fora": "Talan Lopatic L.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.2642,
+   "primeiro_set": 0.3035,
+   "todos_os_sets": 0.3096,
+   "tiebreak": 0.2722,
+   "total": [
+    20.5,
+    0.4677
+   ],
+   "handicap": [
+    4.5,
+    0.4926
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Sheehy J.|Jovanovic P.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "13:00",
+  "casa": "Sheehy J.",
+  "fora": "Jovanovic P.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.363,
+   "primeiro_set": 0.3883,
+   "todos_os_sets": 0.3472,
+   "tiebreak": 0.3017,
+   "total": [
+    20.5,
+    0.5185
+   ],
+   "handicap": [
+    3.5,
+    0.5075
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "futebol|NED|2026-11-29|Feyenoord|Ajax",
   "desporto": "futebol",
   "liga": "NED",
@@ -112112,7 +113416,7 @@
   "hora": "13:30",
   "casa": "Feyenoord",
   "fora": "Ajax",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.4093,
@@ -112150,7 +113454,7 @@
   "hora": "13:30",
   "casa": "For Sittard",
   "fora": "Heerenveen",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.267,
@@ -112181,6 +113485,141 @@
   "resultado": null
  },
  {
+  "id": "tenis|CH|2026-11-29|Braynin A.|Tiutchenko A.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "13:30",
+  "casa": "Braynin A.",
+  "fora": "Tiutchenko A.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5296,
+   "primeiro_set": 0.5241,
+   "todos_os_sets": 0.3654,
+   "tiebreak": 0.3148,
+   "total": [
+    21.5,
+    0.4937
+   ],
+   "handicap": [
+    -1.5,
+    0.4858
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Dal Zilio B.|Papa C.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "13:30",
+  "casa": "Dal Zilio B.",
+  "fora": "Papa C.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.3482,
+   "primeiro_set": 0.3763,
+   "todos_os_sets": 0.3423,
+   "tiebreak": 0.2979,
+   "total": [
+    20.5,
+    0.5122
+   ],
+   "handicap": [
+    3.5,
+    0.4908
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Molchanov D.|Juszczak P.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "13:30",
+  "casa": "Molchanov D.",
+  "fora": "Juszczak P.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4129,
+   "primeiro_set": 0.4294,
+   "todos_os_sets": 0.3579,
+   "tiebreak": 0.3099,
+   "total": [
+    21.5,
+    0.4855
+   ],
+   "handicap": [
+    2.5,
+    0.4965
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Paldanius O.|Poritskyi A.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "13:30",
+  "casa": "Paldanius O.",
+  "fora": "Poritskyi A.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.8323,
+   "primeiro_set": 0.7867,
+   "todos_os_sets": 0.2579,
+   "tiebreak": 0.2244,
+   "total": [
+    18.5,
+    0.5267
+   ],
+   "handicap": [
+    -5.5,
+    0.5294
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Sharma A.|Agafonov E.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "13:30",
+  "casa": "Sharma A.",
+  "fora": "Agafonov E.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.1383,
+   "primeiro_set": 0.184,
+   "todos_os_sets": 0.2257,
+   "tiebreak": 0.2046,
+   "total": [
+    18.5,
+    0.4861
+   ],
+   "handicap": [
+    5.5,
+    0.4256
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "basquetebol|UKR|2026-11-29|BK Zaporozhye|Khmelnitsky",
   "desporto": "basquetebol",
   "liga": "UKR",
@@ -112188,7 +113627,7 @@
   "hora": "14:00",
   "casa": "BK Zaporozhye",
   "fora": "Khmelnitsky",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.6388,
    "pontos": [
@@ -112222,7 +113661,7 @@
   "hora": "14:00",
   "casa": "Auxerre",
   "fora": "Marseille",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.2996,
@@ -112260,7 +113699,7 @@
   "hora": "14:00",
   "casa": "Frosinone",
   "fora": "Parma",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.6421,
@@ -112298,7 +113737,7 @@
   "hora": "14:00",
   "casa": "Sassuolo",
   "fora": "Napoli",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.1976,
@@ -112336,7 +113775,7 @@
   "hora": "14:00",
   "casa": "Felgueiras",
   "fora": "FC Porto B",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.4531,
@@ -112358,10 +113797,37 @@
     0.2207
    ],
    "mercado_1x2": [
-    0.4903,
-    0.2806,
-    0.2291
+    0.4898,
+    0.2801,
+    0.2301
    ]
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|ITF|2026-11-29|Strakhova V.|Roura Llaverias R.",
+  "desporto": "tenis",
+  "liga": "ITF",
+  "data": "2026-11-29",
+  "hora": "14:00",
+  "casa": "Strakhova V.",
+  "fora": "Roura Llaverias R.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4779,
+   "primeiro_set": 0.4827,
+   "todos_os_sets": 0.3088,
+   "tiebreak": 0.1913,
+   "total": [
+    19.5,
+    0.4736
+   ],
+   "handicap": [
+    0.5,
+    0.4886
+   ],
+   "sets_para_ganhar": 2
   },
   "estado": "pendente",
   "resultado": null
@@ -112374,7 +113840,7 @@
   "hora": "14:30",
   "casa": "Freiburg",
   "fora": "RB Leipzig",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.4085,
@@ -112412,7 +113878,7 @@
   "hora": "15:00",
   "casa": "Apolonia Fier",
   "fora": "Vllaznia",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.6288,
    "pontos": [
@@ -112446,7 +113912,7 @@
   "hora": "15:00",
   "casa": "Antwerp",
   "fora": "Anderlecht",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.3573,
@@ -112477,6 +113943,141 @@
   "resultado": null
  },
  {
+  "id": "tenis|CH|2026-11-29|Barranco Cosano J.|Cossu M.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "15:00",
+  "casa": "Barranco Cosano J.",
+  "fora": "Cossu M.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.921,
+   "primeiro_set": 0.8778,
+   "todos_os_sets": 0.1748,
+   "tiebreak": 0.1552,
+   "total": [
+    17.5,
+    0.4758
+   ],
+   "handicap": [
+    -5.5,
+    0.6881
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Galarraga M. A.|Arias B.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "15:00",
+  "casa": "Galarraga M. A.",
+  "fora": "Arias B.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.3482,
+   "primeiro_set": 0.3763,
+   "todos_os_sets": 0.3423,
+   "tiebreak": 0.298,
+   "total": [
+    20.5,
+    0.5122
+   ],
+   "handicap": [
+    3.5,
+    0.4908
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Homola P.|Baum S.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "15:00",
+  "casa": "Homola P.",
+  "fora": "Baum S.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.3107,
+   "primeiro_set": 0.3441,
+   "todos_os_sets": 0.3306,
+   "tiebreak": 0.2887,
+   "total": [
+    20.5,
+    0.4963
+   ],
+   "handicap": [
+    4.5,
+    0.5476
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Ortiz Gamonal D.|Dreycopp I.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "15:00",
+  "casa": "Ortiz Gamonal D.",
+  "fora": "Dreycopp I.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.3377,
+   "primeiro_set": 0.3675,
+   "todos_os_sets": 0.3391,
+   "tiebreak": 0.2954,
+   "total": [
+    20.5,
+    0.5079
+   ],
+   "handicap": [
+    3.5,
+    0.4791
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Sperle J.|Ambarzumjan E.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "15:00",
+  "casa": "Sperle J.",
+  "fora": "Ambarzumjan E.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.7624,
+   "primeiro_set": 0.7208,
+   "todos_os_sets": 0.3023,
+   "tiebreak": 0.2608,
+   "total": [
+    19.5,
+    0.5168
+   ],
+   "handicap": [
+    -4.5,
+    0.5433
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "futebol|ESP|2026-11-29|La Coruna|Barcelona",
   "desporto": "futebol",
   "liga": "ESP",
@@ -112484,7 +114085,7 @@
   "hora": "15:15",
   "casa": "La Coruna",
   "fora": "Barcelona",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.1551,
@@ -112522,7 +114123,7 @@
   "hora": "15:15",
   "casa": "Malaga",
   "fora": "Ath Bilbao",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.2333,
@@ -112553,6 +114154,33 @@
   "resultado": null
  },
  {
+  "id": "tenis|CH|2026-11-29|La Serna J. M.|Meligeni Alves F.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "15:30",
+  "casa": "La Serna J. M.",
+  "fora": "Meligeni Alves F.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.3447,
+   "primeiro_set": 0.3726,
+   "todos_os_sets": 0.3372,
+   "tiebreak": 0.2617,
+   "total": [
+    20.5,
+    0.4891
+   ],
+   "handicap": [
+    3.5,
+    0.4762
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "futebol|NED|2026-11-29|Zwolle|AZ Alkmaar",
   "desporto": "futebol",
   "liga": "NED",
@@ -112560,7 +114188,7 @@
   "hora": "15:45",
   "casa": "Zwolle",
   "fora": "AZ Alkmaar",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.1723,
@@ -112598,7 +114226,7 @@
   "hora": "16:00",
   "casa": "Lim Berane",
   "fora": "Decic",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.3296,
    "pontos": [
@@ -112632,7 +114260,7 @@
   "hora": "16:00",
   "casa": "Fenerbahce",
   "fora": "Erzurumspor",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.7525,
@@ -112663,6 +114291,33 @@
   "resultado": null
  },
  {
+  "id": "tenis|WTA|2026-11-29|Veronika Erjavec|Guiomar Maristany Zuleta De Reales",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-29",
+  "hora": "16:00",
+  "casa": "Veronika Erjavec",
+  "fora": "Guiomar Maristany Zuleta De Reales",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.3427,
+   "primeiro_set": 0.3705,
+   "todos_os_sets": 0.3284,
+   "tiebreak": 0.211,
+   "total": [
+    19.5,
+    0.5159
+   ],
+   "handicap": [
+    4.5,
+    0.536
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "futebol|FRA|2026-11-29|Toulouse|Rennes",
   "desporto": "futebol",
   "liga": "FRA",
@@ -112670,7 +114325,7 @@
   "hora": "16:15",
   "casa": "Toulouse",
   "fora": "Rennes",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.4565,
@@ -112708,7 +114363,7 @@
   "hora": "16:30",
   "casa": "Hoffenheim",
   "fora": "Augsburg",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.5137,
@@ -112739,6 +114394,87 @@
   "resultado": null
  },
  {
+  "id": "tenis|CH|2026-11-29|Leite W.|Rebolledo N.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "16:30",
+  "casa": "Leite W.",
+  "fora": "Rebolledo N.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5054,
+   "primeiro_set": 0.504,
+   "todos_os_sets": 0.3658,
+   "tiebreak": 0.3153,
+   "total": [
+    21.5,
+    0.4945
+   ],
+   "handicap": [
+    -0.5,
+    0.4912
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Martinez T.|Vasquez A.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "16:30",
+  "casa": "Martinez T.",
+  "fora": "Vasquez A.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4646,
+   "primeiro_set": 0.4712,
+   "todos_os_sets": 0.3642,
+   "tiebreak": 0.3145,
+   "total": [
+    21.5,
+    0.493
+   ],
+   "handicap": [
+    1.5,
+    0.5082
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Olivero Vidal M.|Monferrer E.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "16:30",
+  "casa": "Olivero Vidal M.",
+  "fora": "Monferrer E.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5287,
+   "primeiro_set": 0.5227,
+   "todos_os_sets": 0.3654,
+   "tiebreak": 0.3147,
+   "total": [
+    21.5,
+    0.4936
+   ],
+   "handicap": [
+    -1.5,
+    0.485
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "futebol|ITA|2026-11-29|Roma|Monza",
   "desporto": "futebol",
   "liga": "ITA",
@@ -112746,7 +114482,7 @@
   "hora": "17:00",
   "casa": "Roma",
   "fora": "Monza",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.756,
@@ -112784,7 +114520,7 @@
   "hora": "17:00",
   "casa": "Torino",
   "fora": "Lazio",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.2617,
@@ -112822,7 +114558,7 @@
   "hora": "17:30",
   "casa": "Standard",
   "fora": "Club Brugge",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.1961,
@@ -112860,7 +114596,7 @@
   "hora": "17:30",
   "casa": "Celta",
   "fora": "Villarreal",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.3422,
@@ -112898,7 +114634,7 @@
   "hora": "17:30",
   "casa": "Elche",
   "fora": "Ath Madrid",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.2495,
@@ -112936,7 +114672,7 @@
   "hora": "17:30",
   "casa": "Lecce",
   "fora": "Atalanta",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.2506,
@@ -112974,7 +114710,7 @@
   "hora": "18:00",
   "casa": "Itatiaiuçu Cruzeiro Basquete",
   "fora": "UNIFACISA",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.3725,
    "pontos": [
@@ -113008,7 +114744,7 @@
   "hora": "18:00",
   "casa": "Gil Vicente",
   "fora": "Estoril",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.5269,
@@ -113039,6 +114775,87 @@
   "resultado": null
  },
  {
+  "id": "tenis|CH|2026-11-29|Carou I.|Fernandez Flores D.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "18:00",
+  "casa": "Carou I.",
+  "fora": "Fernandez Flores D.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.3377,
+   "primeiro_set": 0.3675,
+   "todos_os_sets": 0.339,
+   "tiebreak": 0.2954,
+   "total": [
+    20.5,
+    0.5079
+   ],
+   "handicap": [
+    3.5,
+    0.4791
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Nefve A.|Blando J.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "18:00",
+  "casa": "Nefve A.",
+  "fora": "Blando J.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5579,
+   "primeiro_set": 0.5466,
+   "todos_os_sets": 0.3625,
+   "tiebreak": 0.3121,
+   "total": [
+    21.5,
+    0.4894
+   ],
+   "handicap": [
+    -1.5,
+    0.5152
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Villalon N.|Perez Mora B.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "18:00",
+  "casa": "Villalon N.",
+  "fora": "Perez Mora B.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4714,
+   "primeiro_set": 0.4773,
+   "todos_os_sets": 0.3645,
+   "tiebreak": 0.3147,
+   "total": [
+    21.5,
+    0.4934
+   ],
+   "handicap": [
+    0.5,
+    0.4851
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "futebol|BEL|2026-11-29|St. Gilloise|Gent",
   "desporto": "futebol",
   "liga": "BEL",
@@ -113046,7 +114863,7 @@
   "hora": "18:15",
   "casa": "St. Gilloise",
   "fora": "Gent",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.6772,
@@ -113084,7 +114901,7 @@
   "hora": "18:30",
   "casa": "Dortmund",
   "fora": "Leverkusen",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.5491,
@@ -113122,7 +114939,7 @@
   "hora": "19:00",
   "casa": "Nijmegen",
   "fora": "Twente",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.2603,
@@ -113160,7 +114977,7 @@
   "hora": "19:00",
   "casa": "Chicago Blackhawks",
   "fora": "Minnesota Wild",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.3068,
    "60min": [
@@ -113187,6 +115004,87 @@
   "resultado": null
  },
  {
+  "id": "tenis|CH|2026-11-29|Aguilar Cardozo F.|Costa Goncalves V.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "19:30",
+  "casa": "Aguilar Cardozo F.",
+  "fora": "Costa Goncalves V.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.6261,
+   "primeiro_set": 0.6027,
+   "todos_os_sets": 0.3536,
+   "tiebreak": 0.3038,
+   "total": [
+    20.5,
+    0.5233
+   ],
+   "handicap": [
+    -3.5,
+    0.4804
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Bataljin L.|Becerra Otarola I. A.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "19:30",
+  "casa": "Bataljin L.",
+  "fora": "Becerra Otarola I. A.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.2419,
+   "primeiro_set": 0.2834,
+   "todos_os_sets": 0.2981,
+   "tiebreak": 0.2631,
+   "total": [
+    19.5,
+    0.5212
+   ],
+   "handicap": [
+    4.5,
+    0.4647
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|CH|2026-11-29|Fradkin J.|Zeballos F.",
+  "desporto": "tenis",
+  "liga": "CH",
+  "data": "2026-11-29",
+  "hora": "19:30",
+  "casa": "Fradkin J.",
+  "fora": "Zeballos F.",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.363,
+   "primeiro_set": 0.3883,
+   "todos_os_sets": 0.3472,
+   "tiebreak": 0.3017,
+   "total": [
+    20.5,
+    0.5185
+   ],
+   "handicap": [
+    3.5,
+    0.5075
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "futebol|FRA|2026-11-29|Lyon|Monaco",
   "desporto": "futebol",
   "liga": "FRA",
@@ -113194,7 +115092,7 @@
   "hora": "19:45",
   "casa": "Lyon",
   "fora": "Monaco",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.4673,
@@ -113232,7 +115130,7 @@
   "hora": "19:45",
   "casa": "Cagliari",
   "fora": "Milan",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.2435,
@@ -113270,7 +115168,7 @@
   "hora": "19:45",
   "casa": "Como",
   "fora": "Juventus",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.4177,
@@ -113308,7 +115206,7 @@
   "hora": "19:45",
   "casa": "Inter",
   "fora": "Genoa",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.6906,
@@ -113346,7 +115244,7 @@
   "hora": "20:00",
   "casa": "Espanol",
   "fora": "Getafe",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.4722,
@@ -113384,7 +115282,7 @@
   "hora": "20:00",
   "casa": "Real Madrid",
   "fora": "Alaves",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.7219,
@@ -113422,7 +115320,7 @@
   "hora": "20:00",
   "casa": "Sociedad",
   "fora": "Sevilla",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.4803,
@@ -113460,7 +115358,7 @@
   "hora": "20:30",
   "casa": "Cleveland Cavaliers",
   "fora": "Miami Heat",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.5469,
    "pontos": [
@@ -113494,7 +115392,7 @@
   "hora": "20:30",
   "casa": "Porto",
   "fora": "Sp Lisbon",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.4512,
@@ -113532,7 +115430,7 @@
   "hora": "21:00",
   "casa": "Memphis Grizzlies",
   "fora": "Los Angeles Lakers",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.5235,
    "pontos": [
@@ -113566,7 +115464,7 @@
   "hora": "21:00",
   "casa": "San Antonio Spurs",
   "fora": "Boston Celtics",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.5693,
    "pontos": [
@@ -113600,7 +115498,7 @@
   "hora": "22:00",
   "casa": "Utah Jazz",
   "fora": "Phoenix Suns",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.4084,
    "pontos": [
@@ -113634,7 +115532,7 @@
   "hora": "22:00",
   "casa": "Boston Bruins",
   "fora": "Vancouver Canucks",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.7144,
    "60min": [
@@ -113668,7 +115566,7 @@
   "hora": "23:00",
   "casa": "Detroit Pistons",
   "fora": "Orlando Magic",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.7061,
    "pontos": [
@@ -113702,7 +115600,7 @@
   "hora": "23:00",
   "casa": "New York Knicks",
   "fora": "Atlanta Hawks",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.6272,
    "pontos": [
@@ -113736,7 +115634,7 @@
   "hora": "23:00",
   "casa": "Portland Trail Blazers",
   "fora": "New Orleans Pelicans",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.7616,
    "pontos": [
@@ -113770,7 +115668,7 @@
   "hora": "23:00",
   "casa": "Toronto Raptors",
   "fora": "Denver Nuggets",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.5252,
    "pontos": [
@@ -113797,6 +115695,438 @@
   "resultado": null
  },
  {
+  "id": "tenis|WTA|2026-11-30|Alice Tubello|Oceane Dodin",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Alice Tubello",
+  "fora": "Oceane Dodin",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5439,
+   "primeiro_set": 0.5352,
+   "todos_os_sets": 0.3694,
+   "tiebreak": 0.2566,
+   "total": [
+    20.5,
+    0.5185
+   ],
+   "handicap": [
+    -1.5,
+    0.5023
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Aliona Falei|Alice Soulie",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Aliona Falei",
+  "fora": "Alice Soulie",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.7192,
+   "primeiro_set": 0.6809,
+   "todos_os_sets": 0.3291,
+   "tiebreak": 0.2289,
+   "total": [
+    19.5,
+    0.5259
+   ],
+   "handicap": [
+    -4.5,
+    0.5115
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Anna-Lena Friedsam|Lisa Pigato",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Anna-Lena Friedsam",
+  "fora": "Lisa Pigato",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5571,
+   "primeiro_set": 0.5461,
+   "todos_os_sets": 0.3696,
+   "tiebreak": 0.2566,
+   "total": [
+    20.5,
+    0.5187
+   ],
+   "handicap": [
+    -1.5,
+    0.5157
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Clervie Ngounoue|Clara Burel",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Clervie Ngounoue",
+  "fora": "Clara Burel",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.2047,
+   "primeiro_set": 0.2506,
+   "todos_os_sets": 0.285,
+   "tiebreak": 0.2022,
+   "total": [
+    19.5,
+    0.4676
+   ],
+   "handicap": [
+    5.5,
+    0.4954
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Darya Astakhova|Zhang Shuai",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Darya Astakhova",
+  "fora": "Zhang Shuai",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.32,
+   "primeiro_set": 0.353,
+   "todos_os_sets": 0.3403,
+   "tiebreak": 0.2383,
+   "total": [
+    20.5,
+    0.4817
+   ],
+   "handicap": [
+    4.5,
+    0.5332
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Darya Khamutsianskaya|Jessika Ponchet",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Darya Khamutsianskaya",
+  "fora": "Jessika Ponchet",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5748,
+   "primeiro_set": 0.5602,
+   "todos_os_sets": 0.3663,
+   "tiebreak": 0.2544,
+   "total": [
+    20.5,
+    0.5143
+   ],
+   "handicap": [
+    -2.5,
+    0.4964
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Elena Pridankina|Valentina Ryser",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Elena Pridankina",
+  "fora": "Valentina Ryser",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.6579,
+   "primeiro_set": 0.6285,
+   "todos_os_sets": 0.3493,
+   "tiebreak": 0.2425,
+   "total": [
+    20.5,
+    0.4911
+   ],
+   "handicap": [
+    -3.5,
+    0.5288
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Elsa Jacquemot|Liv Boulard",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Elsa Jacquemot",
+  "fora": "Liv Boulard",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.5868,
+   "primeiro_set": 0.5695,
+   "todos_os_sets": 0.3657,
+   "tiebreak": 0.2538,
+   "total": [
+    20.5,
+    0.5134
+   ],
+   "handicap": [
+    -2.5,
+    0.5087
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Katarina Zavatska|Diana Martynov",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Katarina Zavatska",
+  "fora": "Diana Martynov",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.588,
+   "primeiro_set": 0.5711,
+   "todos_os_sets": 0.3659,
+   "tiebreak": 0.254,
+   "total": [
+    20.5,
+    0.5136
+   ],
+   "handicap": [
+    -2.5,
+    0.5097
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Lidia Encheva|Greet Minnen",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Lidia Encheva",
+  "fora": "Greet Minnen",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4749,
+   "primeiro_set": 0.4799,
+   "todos_os_sets": 0.37,
+   "tiebreak": 0.2573,
+   "total": [
+    20.5,
+    0.5198
+   ],
+   "handicap": [
+    0.5,
+    0.4881
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Manon Leonard|Teodora Kostovic",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Manon Leonard",
+  "fora": "Teodora Kostovic",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.1818,
+   "primeiro_set": 0.2287,
+   "todos_os_sets": 0.2679,
+   "tiebreak": 0.1911,
+   "total": [
+    18.5,
+    0.5157
+   ],
+   "handicap": [
+    5.5,
+    0.4617
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Rositsa Dencheva|Weronika Falkowska",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Rositsa Dencheva",
+  "fora": "Weronika Falkowska",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.6746,
+   "primeiro_set": 0.6423,
+   "todos_os_sets": 0.3449,
+   "tiebreak": 0.2396,
+   "total": [
+    20.5,
+    0.4852
+   ],
+   "handicap": [
+    -4.5,
+    0.4615
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Samira De Stefano|Mina Hodzic",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Samira De Stefano",
+  "fora": "Mina Hodzic",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.605,
+   "primeiro_set": 0.5843,
+   "todos_os_sets": 0.3626,
+   "tiebreak": 0.2517,
+   "total": [
+    20.5,
+    0.5092
+   ],
+   "handicap": [
+    -2.5,
+    0.5278
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Sarah Iliev|Jenny Lim",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Sarah Iliev",
+  "fora": "Jenny Lim",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4932,
+   "primeiro_set": 0.4942,
+   "todos_os_sets": 0.3718,
+   "tiebreak": 0.2584,
+   "total": [
+    20.5,
+    0.5221
+   ],
+   "handicap": [
+    0.5,
+    0.5069
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Sonay Kartal|Barbora Palicova",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Sonay Kartal",
+  "fora": "Barbora Palicova",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.9486,
+   "primeiro_set": 0.9084,
+   "todos_os_sets": 0.1394,
+   "tiebreak": 0.1014,
+   "total": [
+    16.5,
+    0.4798
+   ],
+   "handicap": [
+    -5.5,
+    0.7786
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
+  "id": "tenis|WTA|2026-11-30|Veronika Podrez|Mariam Bolkvadze",
+  "desporto": "tenis",
+  "liga": "WTA",
+  "data": "2026-11-30",
+  "hora": null,
+  "casa": "Veronika Podrez",
+  "fora": "Mariam Bolkvadze",
+  "feita_em": "2026-11-28T22:53Z",
+  "p": {
+   "vencedor": 0.4938,
+   "primeiro_set": 0.495,
+   "todos_os_sets": 0.3707,
+   "tiebreak": 0.2577,
+   "total": [
+    20.5,
+    0.5205
+   ],
+   "handicap": [
+    0.5,
+    0.5074
+   ],
+   "sets_para_ganhar": 2
+  },
+  "estado": "pendente",
+  "resultado": null
+ },
+ {
   "id": "basquetebol|NBA|2026-11-30|Golden State Warriors|LA Clippers",
   "desporto": "basquetebol",
   "liga": "NBA",
@@ -113804,7 +116134,7 @@
   "hora": "01:30",
   "casa": "Golden State Warriors",
   "fora": "LA Clippers",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.611,
    "pontos": [
@@ -113838,7 +116168,7 @@
   "hora": "02:00",
   "casa": "Sacramento Kings",
   "fora": "Minnesota Timberwolves",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.2079,
    "pontos": [
@@ -113872,7 +116202,7 @@
   "hora": "13:00",
   "casa": "Beselidhja",
   "fora": "Pogradeci",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.9925,
    "pontos": [
@@ -113906,7 +116236,7 @@
   "hora": "15:30",
   "casa": "Benfica U23",
   "fora": "Famalicao U23",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.3306,
@@ -113928,9 +116258,9 @@
     0.364
    ],
    "mercado_1x2": [
-    0.3895,
-    0.2593,
-    0.3512
+    0.3825,
+    0.258,
+    0.3595
    ]
   },
   "estado": "pendente",
@@ -113944,7 +116274,7 @@
   "hora": "16:00",
   "casa": "Goztep",
   "fora": "Trabzonspor",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.3578,
@@ -113982,7 +116312,7 @@
   "hora": "17:00",
   "casa": "Primorje",
   "fora": "Sutjeska",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.4329,
    "pontos": [
@@ -114016,7 +116346,7 @@
   "hora": "17:30",
   "casa": "Sporting CP U23",
   "fora": "Portimonense U23",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.625,
@@ -114038,9 +116368,9 @@
     0.1534
    ],
    "mercado_1x2": [
-    0.5926,
-    0.2235,
-    0.1838
+    0.5977,
+    0.2227,
+    0.1796
    ]
   },
   "estado": "pendente",
@@ -114054,7 +116384,7 @@
   "hora": "18:00",
   "casa": "Academica",
   "fora": "Torreense",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.4212,
@@ -114076,9 +116406,9 @@
     0.236
    ],
    "mercado_1x2": [
-    0.354,
-    0.2907,
-    0.3554
+    0.3528,
+    0.2917,
+    0.3555
    ]
   },
   "estado": "pendente",
@@ -114092,7 +116422,7 @@
   "hora": "18:00",
   "casa": "Besiktas",
   "fora": "Galatasaray",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.4115,
@@ -114130,7 +116460,7 @@
   "hora": "18:00",
   "casa": "Nashville Predators",
   "fora": "Ottawa Senators",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "vencedor": 0.4851,
    "60min": [
@@ -114164,7 +116494,7 @@
   "hora": "20:15",
   "casa": "Benfica",
   "fora": "Famalicao",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.6364,
@@ -114202,7 +116532,7 @@
   "hora": "20:15",
   "casa": "Casa Pia",
   "fora": "Sp Braga",
-  "feita_em": "2026-11-28T15:10Z",
+  "feita_em": "2026-11-28T22:53Z",
   "p": {
    "1x2": [
     0.1804,
