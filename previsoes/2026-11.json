@@ -46042,7 +46042,7 @@
     0.2207
    ]
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -46394,7 +46394,7 @@
     0.3085
    ]
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -106288,8 +106288,11 @@
     0.2872
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 2
+  }
  },
  {
   "id": "basquetebol|NBA|2026-11-28|Detroit Pistons|Milwaukee Bucks",
@@ -106581,8 +106584,11 @@
     0.3647
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 0
+  }
  },
  {
   "id": "hoquei|NHL|2026-11-28|Buffalo Sabres|Pittsburgh Penguins",
@@ -107055,8 +107061,11 @@
     0.3974
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 1
+  }
  },
  {
   "id": "tenis|ITF|2026-11-28|Nugroho P. M.|Yodpetch K.",
@@ -109705,8 +109714,11 @@
     0.3958
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1
+  }
  },
  {
   "id": "futebol|NED|2026-11-28|PSV Eindhoven|Go Ahead Eagles",
@@ -110235,8 +110247,11 @@
     0.5445
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 2
+  }
  },
  {
   "id": "futebol|BRA|2026-11-28|Vitoria|Santos",
@@ -110273,8 +110288,11 @@
     0.4185
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 3
+  }
  },
  {
   "id": "basquetebol|IRL|2026-11-28|Killester|Limerick Celtics",
@@ -110348,8 +110366,11 @@
     0.2731
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 3,
+   "fora": 2
+  }
  },
  {
   "id": "futebol|BEL|2026-11-28|Charleroi|Beveren",
@@ -110769,8 +110790,11 @@
     0.1797
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 3,
+   "fora": 1
+  }
  },
  {
   "id": "futebol|BRA|2026-11-28|Internacional|Bragantino",
@@ -110807,8 +110831,11 @@
     0.2626
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 0
+  }
  },
  {
   "id": "futebol|BRA|2026-11-28|Mirassol|Athletico-PR",
@@ -110845,8 +110872,11 @@
     0.2726
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 3,
+   "fora": 0
+  }
  },
  {
   "id": "futebol|USA|2026-11-28|Philadelphia Union|New England Revolution",
@@ -110883,8 +110913,11 @@
     0.1849
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-28|Legout T.|Miguel L. A.",
@@ -110985,8 +111018,11 @@
     0.3621
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2
+  }
  },
  {
   "id": "basquetebol|NBA|2026-11-28|Charlotte Hornets|Brooklyn Nets",
@@ -111060,8 +111096,11 @@
     0.2699
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 1
+  }
  },
  {
   "id": "hoquei|NHL|2026-11-28|Florida Panthers|Tampa Bay Lightning",
@@ -111137,8 +111176,11 @@
     0.4526
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 0
+  }
  },
  {
   "id": "futebol|ESP|2026-11-29|Levante|Santander",
@@ -111698,8 +111740,11 @@
     0.2098
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 4,
+   "fora": 1
+  }
  },
  {
   "id": "hoquei|NHL|2026-11-29|Colorado Avalanche|San Jose Sharks",
@@ -111921,8 +111966,11 @@
     0.3167
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 2
+  }
  },
  {
   "id": "tenis|ITF|2026-11-29|Nugroho P. M.|Dipakbhai Kanabar J.",
@@ -115735,8 +115783,13 @@
     0.5093
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 2,
+   "casa_int": 1,
+   "fora_int": 2
+  }
  },
  {
   "id": "basquetebol|NBB|2026-11-29|Itatiaiuçu Cruzeiro Basquete|UNIFACISA",
@@ -116143,8 +116196,11 @@
     0.5445
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 2
+  }
  },
  {
   "id": "futebol|BRA|2026-11-29|Vitoria|Santos",
@@ -116181,8 +116237,11 @@
     0.4185
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 3
+  }
  },
  {
   "id": "futebol|NED|2026-11-29|Nijmegen|Twente",
@@ -116446,8 +116505,13 @@
     0.5522
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 1,
+   "casa_int": 0,
+   "fora_int": 1
+  }
  },
  {
   "id": "futebol|ITA|2026-11-29|Como|Juventus",
@@ -116570,8 +116634,13 @@
     0.2454
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 0,
+   "casa_int": 0,
+   "fora_int": 0
+  }
  },
  {
   "id": "futebol|ESP|2026-11-29|Real Madrid|Alaves",
@@ -116848,8 +116917,11 @@
     0.1797
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 3,
+   "fora": 1
+  }
  },
  {
   "id": "futebol|BRA|2026-11-29|Internacional|Bragantino",
@@ -116886,8 +116958,11 @@
     0.2626
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 0
+  }
  },
  {
   "id": "futebol|BRA|2026-11-29|Mirassol|Athletico-PR",
@@ -116924,8 +116999,11 @@
     0.2726
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 3,
+   "fora": 0
+  }
  },
  {
   "id": "basquetebol|NBA|2026-11-29|Utah Jazz|Phoenix Suns",
@@ -117038,8 +117116,11 @@
     0.3621
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2
+  }
  },
  {
   "id": "basquetebol|NBA|2026-11-29|Detroit Pistons|Orlando Magic",
@@ -117213,8 +117294,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 4,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|WTA|2026-11-30|Aliona Falei|Alice Soulie",
@@ -117240,8 +117328,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 12,
+   "jogos_fora": 5,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|WTA|2026-11-30|Clervie Ngounoue|Clara Burel",
@@ -117267,8 +117362,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 2,
+   "jogos_casa": 12,
+   "jogos_fora": 16,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|WTA|2026-11-30|Elsa Jacquemot|Liv Boulard",
@@ -117294,8 +117396,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 12,
+   "jogos_fora": 3,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|WTA|2026-11-30|Katarina Zavatska|Diana Martynov",
@@ -117348,8 +117457,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 3,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|WTA|2026-11-30|Rositsa Dencheva|Weronika Falkowska",
@@ -117375,8 +117491,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 6,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|WTA|2026-11-30|Samira De Stefano|Mina Hodzic",
@@ -117402,8 +117525,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 5,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|WTA|2026-11-30|Veronika Podrez|Mariam Bolkvadze",
@@ -117557,8 +117687,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1,
+   "jogos_casa": 18,
+   "jogos_fora": 14,
+   "set1": 0,
+   "tiebreaks": 1
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Cizek J.|Markov V.",
@@ -117618,8 +117755,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1,
+   "jogos_casa": 15,
+   "jogos_fora": 11,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Feldbausch K.|Duran T.",
@@ -117645,8 +117789,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 13,
+   "jogos_fora": 8,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Ivanovski K.|Yevseyev D.",
@@ -117672,8 +117823,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 12,
+   "jogos_fora": 3,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Lopez Morillo I.|Bilardo J.",
@@ -117787,8 +117945,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 12,
+   "jogos_fora": 3,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Wehnelt K.|Wessels L.",
@@ -117814,8 +117979,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 12,
+   "jogos_fora": 4,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Pieleanu R. T.|Charlton J.",
@@ -117909,8 +118081,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 7,
+   "jogos_fora": 13,
+   "set1": 1,
+   "tiebreaks": 1
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Bennani K.|Kandil O.",
@@ -117936,8 +118115,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 13,
+   "jogos_fora": 8,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Dzhavakian Y.|Cerny M.",
@@ -117963,8 +118149,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 1,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Maute J.|Marek W.",
@@ -118024,8 +118217,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1,
+   "jogos_casa": 14,
+   "jogos_fora": 13,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Paldanius O.|Molchanov D.",
@@ -118180,8 +118380,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 4,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Zhukov M.|Garbero F. F.",
@@ -118309,8 +118516,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1,
+   "jogos_casa": 17,
+   "jogos_fora": 13,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Raquillet L.|Pujol Navarro B.",
@@ -118336,8 +118550,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 13,
+   "jogos_fora": 9,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Sheehy J.|Jones B.",
@@ -118839,8 +119060,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 2,
+   "jogos_casa": 9,
+   "jogos_fora": 12,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Krutykh O.|Arnaboldi F.",
@@ -118866,8 +119094,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1,
+   "jogos_casa": 17,
+   "jogos_fora": 16,
+   "set1": 0,
+   "tiebreaks": 1
+  }
  },
  {
   "id": "tenis|ITF|2026-11-30|Popa G. S.|Smith T. N.",
@@ -119199,8 +119434,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 13,
+   "jogos_fora": 7,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Martin Manzano J. C.|Rottgering M.",
@@ -119226,8 +119468,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 5,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "basquetebol|ALB|2026-11-30|Beselidhja|Pogradeci",
@@ -119684,8 +119933,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 2,
+   "jogos_casa": 11,
+   "jogos_fora": 16,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Claverie L.|Bernard A.",
@@ -119779,8 +120035,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 12,
+   "jogos_fora": 6,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Fancutt T. J.|Marcondes I.",
@@ -119806,8 +120069,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 2,
+   "jogos_casa": 8,
+   "jogos_fora": 18,
+   "set1": 0,
+   "tiebreaks": 1
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Ganesan A.|Hollender N.",
@@ -119867,8 +120137,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 12,
+   "jogos_fora": 7,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Kicker N.|Perez B.",
@@ -119894,8 +120171,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 14,
+   "jogos_fora": 11,
+   "set1": 0,
+   "tiebreaks": 1
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Nefve A.|Olivero Vidal M.",
@@ -119955,8 +120239,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 13,
+   "jogos_fora": 9,
+   "set1": 0,
+   "tiebreaks": 1
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Torrealba B.|Ratti L.",
@@ -119982,8 +120273,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 3,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Vasquez A.|Arias B.",
@@ -120122,8 +120420,13 @@
     0.4592
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 1,
+   "casa_int": 0,
+   "fora_int": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Aguilar Cardozo F.|Zeballos F.",
@@ -120517,8 +120820,13 @@
     0.2936
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 1,
+   "casa_int": 1,
+   "fora_int": 1
+  }
  },
  {
   "id": "hoquei|NHL|2026-11-30|Nashville Predators|Ottawa Senators",
@@ -120893,8 +121201,13 @@
     0.5522
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 1,
+   "casa_int": 0,
+   "fora_int": 1
+  }
  },
  {
   "id": "futebol|ESP|2026-11-30|Espanol|Getafe",
@@ -120931,8 +121244,13 @@
     0.2454
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 0,
+   "casa_int": 0,
+   "fora_int": 0
+  }
  },
  {
   "id": "futebol|POR|2026-11-30|Benfica|Famalicao",
@@ -120969,8 +121287,13 @@
     0.074
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 4,
+   "fora": 0,
+   "casa_int": 1,
+   "fora_int": 0
+  }
  },
  {
   "id": "futebol|POR|2026-11-30|Casa Pia|Sp Braga",
@@ -121007,8 +121330,13 @@
     0.6368
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 1,
+   "casa_int": 1,
+   "fora_int": 0
+  }
  },
  {
   "id": "tenis|CH|2026-11-30|Ficovich J. P.|Jarry N.",
