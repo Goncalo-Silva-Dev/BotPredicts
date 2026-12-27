@@ -82200,7 +82200,7 @@
     0.266
    ]
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -82233,7 +82233,7 @@
     0.4122
    ]
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -82266,7 +82266,7 @@
     0.2768
    ]
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -83117,7 +83117,7 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -83832,7 +83832,7 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -83896,7 +83896,7 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -84133,7 +84133,7 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -84590,7 +84590,7 @@
     0.8
    ]
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -85230,7 +85230,7 @@
     0.8
    ]
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -151398,8 +151398,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 80,
+   "fora": 72
+  }
  },
  {
   "id": "basquetebol|PLK|2026-12-26|Torun|Anwil Wloclawek",
@@ -152013,8 +152016,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 120,
+   "fora": 92
+  }
  },
  {
   "id": "basquetebol|LNB|2026-12-26|Roanne|Chalon/Saône",
@@ -152047,8 +152053,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 89,
+   "fora": 85
+  }
  },
  {
   "id": "futebol|ENG|2026-12-26|Hull|Liverpool",
@@ -152119,8 +152128,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 123,
+   "fora": 113
+  }
  },
  {
   "id": "basquetebol|KOS|2026-12-26|Rahoveci|Golden Eagle Ylli",
@@ -152190,8 +152202,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 75,
+   "fora": 92
+  }
  },
  {
   "id": "basquetebol|BBL|2026-12-26|Syntainics MBC|Chemnitz",
@@ -152224,8 +152239,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 74,
+   "fora": 87
+  }
  },
  {
   "id": "basquetebol|BBL|2026-12-26|Vechta|Bonn",
@@ -152258,8 +152276,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 83,
+   "fora": 78
+  }
  },
  {
   "id": "basquetebol|LBA|2026-12-26|Virtus Costa Bologna|Bertram Derthona Tortona",
@@ -152292,8 +152313,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 109,
+   "fora": 104
+  }
  },
  {
   "id": "basquetebol|PLK|2026-12-26|Slask Wroclaw|Legia",
@@ -152326,8 +152350,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 75,
+   "fora": 72
+  }
  },
  {
   "id": "basquetebol|BNX|2026-12-26|CB Liege|Belfius Mons",
@@ -152360,8 +152387,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 84,
+   "fora": 67
+  }
  },
  {
   "id": "basquetebol|BNX|2026-12-26|Okapi Aalst|Antwerp Giants",
@@ -152394,8 +152424,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 94,
+   "fora": 97
+  }
  },
  {
   "id": "basquetebol|BNX|2026-12-26|Oostende|Den Bosch",
@@ -152428,8 +152461,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 96,
+   "fora": 58
+  }
  },
  {
   "id": "basquetebol|LBA|2026-12-26|Tezenis Verona|Umana Reyer Venezia",
@@ -152462,8 +152498,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 90,
+   "fora": 79
+  }
  },
  {
   "id": "basquetebol|LNB|2026-12-26|Lyon-Villeurbanne|Dijon",
@@ -152496,8 +152535,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 77,
+   "fora": 86
+  }
  },
  {
   "id": "futebol|BEL|2026-12-26|RAAL La Louviere|Beveren",
@@ -152644,8 +152686,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 107,
+   "fora": 111
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-26|Utah Jazz|Indiana Pacers",
@@ -152678,8 +152723,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 114,
+   "fora": 118
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-26|Brooklyn Nets|New Orleans Pelicans",
@@ -152712,8 +152760,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 113,
+   "fora": 110
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-26|Florida Panthers|Tampa Bay Lightning",
@@ -152746,8 +152797,13 @@
    ],
    "ambas": 0.8241
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 4,
+   "fora": 1,
+   "casa_60": 4,
+   "fora_60": 1
+  }
  },
  {
   "id": "futebol|POR|2026-12-27|Benfica|Sp Lisbon",
@@ -152945,8 +153001,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 94,
+   "fora": 84
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-27|Boston Bruins|New York Islanders",
@@ -152979,8 +153038,13 @@
    ],
    "ambas": 0.8176
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 5,
+   "fora": 2,
+   "casa_60": 5,
+   "fora_60": 2
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-27|Buffalo Sabres|New Jersey Devils",
@@ -153013,8 +153077,13 @@
    ],
    "ambas": 0.8508
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 5,
+   "fora": 1,
+   "casa_60": 5,
+   "fora_60": 1
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-27|Carolina Hurricanes|Pittsburgh Penguins",
@@ -153047,8 +153116,13 @@
    ],
    "ambas": 0.7351
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 8,
+   "fora": 2,
+   "casa_60": 8,
+   "fora_60": 2
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-27|Minnesota Wild|Winnipeg Jets",
@@ -153081,8 +153155,13 @@
    ],
    "ambas": 0.8458
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 3,
+   "casa_60": 2,
+   "fora_60": 3
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-27|Montreal Canadiens|Toronto Maple Leafs",
@@ -153115,8 +153194,13 @@
    ],
    "ambas": 0.7971
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 3,
+   "fora": 2,
+   "casa_60": 2,
+   "fora_60": 2
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-27|Nashville Predators|Detroit Red Wings",
@@ -153149,8 +153233,13 @@
    ],
    "ambas": 0.7936
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 3,
+   "fora": 1,
+   "casa_60": 3,
+   "fora_60": 1
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-27|Chicago Bulls|Detroit Pistons",
@@ -153183,8 +153272,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 106,
+   "fora": 115
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-27|Dallas Mavericks|Phoenix Suns",
@@ -153217,8 +153309,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 117,
+   "fora": 109
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-27|Washington Capitals|Columbus Blue Jackets",
@@ -153251,8 +153346,13 @@
    ],
    "ambas": 0.8091
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 6,
+   "fora": 4,
+   "casa_60": 6,
+   "fora_60": 4
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-27|Calgary Flames|Vancouver Canucks",
@@ -153285,8 +153385,13 @@
    ],
    "ambas": 0.8162
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1,
+   "casa_60": 2,
+   "fora_60": 1
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-27|Los Angeles Kings|Utah Mammoth",
@@ -153319,8 +153424,13 @@
    ],
    "ambas": 0.8317
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 4,
+   "fora": 0,
+   "casa_60": 4,
+   "fora_60": 0
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-27|San Jose Sharks|Vegas Golden Knights",
@@ -153353,8 +153463,13 @@
    ],
    "ambas": 0.8223
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 4,
+   "fora": 3,
+   "casa_60": 3,
+   "fora_60": 3
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-27|LA Clippers|Memphis Grizzlies",
@@ -153387,8 +153502,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 100,
+   "fora": 122
+  }
  },
  {
   "id": "basquetebol|NBL|2026-12-27|Illawarra Hawks|New Zealand Breakers",
@@ -153421,8 +153539,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 105,
+   "fora": 94
+  }
  },
  {
   "id": "tenis|ITF|2026-12-27|Milovanova V.|Yamalapalli S.",
@@ -153448,8 +153569,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 2,
+   "jogos_casa": 9,
+   "jogos_fora": 14,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "basquetebol|BLG|2026-12-27|Shimane Susanoo Magic|Saga Ballooners",
@@ -153519,8 +153647,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 75,
+   "fora": 63
+  }
  },
  {
   "id": "basquetebol|KBL|2026-12-27|Seoul SK Knights|Ulsan Hyundai Mobis Phoebus",
@@ -153553,8 +153684,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 79,
+   "fora": 86
+  }
  },
  {
   "id": "basquetebol|BLG|2026-12-27|Akita Northern Happinets|Toyama Grouses",
@@ -153661,8 +153795,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 95,
+   "fora": 107
+  }
  },
  {
   "id": "basquetebol|BLG|2026-12-27|Nagoya Diamond Dolphins|Osaka Evessa",
@@ -153806,8 +153943,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 104,
+   "fora": 88
+  }
  },
  {
   "id": "basquetebol|BLG|2026-12-27|Kawasaki Brave Thunders|Chiba Jets",
@@ -153988,8 +154128,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 93,
+   "fora": 74
+  }
  },
  {
   "id": "basquetebol|BLG|2026-12-27|Yokohama B-Corsairs|Sendai 89ers",
@@ -154086,8 +154229,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 66,
+   "fora": 80
+  }
  },
  {
   "id": "tenis|ITF|2026-12-27|Banks A.|Ivanovic G.",
@@ -154147,8 +154293,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 107,
+   "fora": 91
+  }
  },
  {
   "id": "basquetebol|GBL|2026-12-27|Olympiacos|Mykonos",
@@ -154744,25 +154893,25 @@
   "hora": "13:00",
   "casa": "Zwolle",
   "fora": "Leuven Bears",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6345,
+   "vencedor": 0.6461,
    "pontos": [
-    77.1726,
-    72.3069
+    77.5199,
+    72.1895
    ],
    "handicap": [
-    4.5,
-    0.5103
+    5.5,
+    0.4952
    ],
    "total": [
     149.5,
-    0.4995
+    0.5047
    ],
    "total_80": [
     [
-     126.4271,
-     172.5319
+     126.8662,
+     172.5525
     ],
     0.8
    ]
@@ -154778,16 +154927,16 @@
   "hora": "13:30",
   "casa": "Svendborg",
   "fora": "Copenhagen",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8359,
+   "vencedor": 0.8357,
    "pontos": [
-    92.2807,
-    77.8736
+    92.2768,
+    77.8788
    ],
    "handicap": [
     14.5,
-    0.4975
+    0.4972
    ],
    "total": [
     170.5,
@@ -154795,8 +154944,8 @@
    ],
    "total_80": [
     [
-     147.3259,
-     192.9826
+     147.3268,
+     192.9843
     ],
     0.8
    ]
@@ -154812,25 +154961,25 @@
   "hora": "14:00",
   "casa": "Hamburg",
   "fora": "Alba Berlin",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2738,
+   "vencedor": 0.2737,
    "pontos": [
-    83.5469,
-    92.0787
+    83.5024,
+    92.0674
    ],
    "handicap": [
     -8.5,
-    0.4991
+    0.4982
    ],
    "total": [
     175.5,
-    0.5031
+    0.5017
    ],
    "total_80": [
     [
-     154.8105,
-     196.4406
+     154.4945,
+     196.6451
     ],
     0.8
    ]
@@ -154846,25 +154995,25 @@
   "hora": "14:00",
   "casa": "Slavia Prague ERA NBK",
   "fora": "Srsni Pisek",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8301,
+   "vencedor": 0.8299,
    "pontos": [
-    98.342,
-    85.1932
+    98.3351,
+    85.192
    ],
    "handicap": [
     13.5,
-    0.4898
+    0.4897
    ],
    "total": [
     183.5,
-    0.5007
+    0.5006
    ],
    "total_80": [
     [
-     158.7214,
-     208.3491
+     158.7129,
+     208.3413
     ],
     0.8
    ]
@@ -154880,25 +155029,25 @@
   "hora": "14:00",
   "casa": "Rigas Juniori",
   "fora": "Tartu Ulikool",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.0593,
+   "vencedor": 0.0738,
    "pontos": [
-    67.7931,
-    88.2735
+    68.788,
+    87.9529
    ],
    "handicap": [
-    -20.5,
-    0.5006
+    -19.5,
+    0.5101
    ],
    "total": [
     156.5,
-    0.4903
+    0.5054
    ],
    "total_80": [
     [
-     133.1816,
-     178.9516
+     133.911,
+     179.5709
     ],
     0.8
    ]
@@ -154914,16 +155063,16 @@
   "hora": "14:00",
   "casa": "Basket Osasco",
   "fora": "Sesi Franca",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.0806,
+   "vencedor": 0.0807,
    "pontos": [
-    69.634,
-    86.9928
+    69.6396,
+    86.9879
    ],
    "handicap": [
     -17.5,
-    0.5045
+    0.5049
    ],
    "total": [
     156.5,
@@ -154931,8 +155080,8 @@
    ],
    "total_80": [
     [
-     135.5591,
-     177.6945
+     135.5595,
+     177.6955
     ],
     0.8
    ]
@@ -154948,16 +155097,16 @@
   "hora": "14:00",
   "casa": "Corinthians",
   "fora": "Ceisc/União Corinthians",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7516,
+   "vencedor": 0.7515,
    "pontos": [
-    83.4966,
-    75.0755
+    83.4951,
+    75.0778
    ],
    "handicap": [
     8.5,
-    0.4975
+    0.4973
    ],
    "total": [
     158.5,
@@ -154965,8 +155114,8 @@
    ],
    "total_80": [
     [
-     137.5044,
-     179.6398
+     137.5049,
+     179.641
     ],
     0.8
    ]
@@ -154982,25 +155131,25 @@
   "hora": "14:00",
   "casa": "Itatiaiuçu Cruzeiro Basquete",
   "fora": "Botafogo",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7332,
+   "vencedor": 0.7331,
    "pontos": [
-    87.865,
-    80.1512
+    87.8603,
+    80.1497
    ],
    "handicap": [
     7.5,
-    0.5069
+    0.5068
    ],
    "total": [
     168.5,
-    0.4883
+    0.4881
    ],
    "total_80": [
     [
-     146.9485,
-     189.0838
+     146.942,
+     189.078
     ],
     0.8
    ]
@@ -155016,25 +155165,25 @@
   "hora": "14:00",
   "casa": "Paulistano",
   "fora": "Caxias do Sul Basquete",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7458,
+   "vencedor": 0.7457,
    "pontos": [
-    74.6665,
-    66.4716
+    74.6701,
+    66.4787
    ],
    "handicap": [
     8.5,
-    0.4902
+    0.4901
    ],
    "total": [
     141.5,
-    0.4912
+    0.4915
    ],
    "total_80": [
     [
-     120.0704,
-     162.2058
+     120.0808,
+     162.2168
     ],
     0.8
    ]
@@ -155050,25 +155199,25 @@
   "hora": "14:00",
   "casa": "Pinheiros",
   "fora": "Bauru Basket",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7711,
+   "vencedor": 0.771,
    "pontos": [
-    86.8457,
-    77.6458
+    86.8422,
+    77.6456
    ],
    "handicap": [
     9.5,
-    0.4903
+    0.4902
    ],
    "total": [
     164.5,
-    0.4998
+    0.4997
    ],
    "total_80": [
     [
-     143.4239,
-     185.5593
+     143.4198,
+     185.5559
     ],
     0.8
    ]
@@ -155084,16 +155233,16 @@
   "hora": "14:00",
   "casa": "São José Basketball",
   "fora": "CAIXA/Brasília Basquete",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3709,
+   "vencedor": 0.371,
    "pontos": [
-    76.7609,
-    80.8439
+    76.7626,
+    80.8423
    ],
    "handicap": [
     -4.5,
-    0.5134
+    0.5135
    ],
    "total": [
     157.5,
@@ -155101,8 +155250,8 @@
    ],
    "total_80": [
     [
-     136.5372,
-     178.6726
+     136.5368,
+     178.6728
     ],
     0.8
    ]
@@ -155118,25 +155267,25 @@
   "hora": "14:00",
   "casa": "Ostrow Wielkopolski",
   "fora": "GTK Gliwice",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6203,
+   "vencedor": 0.6274,
    "pontos": [
-    80.142,
-    76.2065
+    80.2851,
+    76.0817
    ],
    "handicap": [
-    3.5,
-    0.5135
+    4.5,
+    0.4909
    ],
    "total": [
     156.5,
-    0.4965
+    0.4969
    ],
    "total_80": [
     [
-     134.0389,
-     178.6582
+     134.1265,
+     178.6072
     ],
     0.8
    ]
@@ -155152,25 +155301,25 @@
   "hora": "14:00",
   "casa": "BC Prievidza",
   "fora": "BC Komarno",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8611,
+   "vencedor": 0.861,
    "pontos": [
-    87.2842,
-    71.8201
+    87.2814,
+    71.8246
    ],
    "handicap": [
     15.5,
-    0.499
+    0.4988
    ],
    "total": [
     159.5,
-    0.4938
+    0.4939
    ],
    "total_80": [
     [
-     126.2113,
-     191.9973
+     126.2128,
+     191.9994
     ],
     0.8
    ]
@@ -155186,26 +155335,26 @@
   "hora": "14:00",
   "casa": "Coventry",
   "fora": "Chelsea",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.2462,
-    0.2286,
-    0.5252
+    0.2458,
+    0.2283,
+    0.5259
    ],
    "golos": [
-    1.4094,
-    2.1019
+    1.4086,
+    2.1043
    ],
    "ambas": 0.6727,
-   "mais_1.5": 0.8746,
-   "mais_2.5": 0.6812,
-   "mais_3.5": 0.4658,
-   "dnb_casa": 0.3192,
+   "mais_1.5": 0.8748,
+   "mais_2.5": 0.6815,
+   "mais_3.5": 0.4662,
+   "dnb_casa": 0.3185,
    "intervalo": [
-    0.2635,
-    0.3621,
-    0.3744
+    0.2632,
+    0.3619,
+    0.3748
    ],
    "mercado_1x2": [
     0.2034,
@@ -155224,31 +155373,31 @@
   "hora": "14:00",
   "casa": "AFS",
   "fora": "FC Porto B",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.4886,
+    0.4887,
     0.2497,
     0.2617
    ],
    "golos": [
-    1.563,
-    1.0711
+    1.5633,
+    1.071
    ],
    "ambas": 0.5182,
    "mais_1.5": 0.7377,
-   "mais_2.5": 0.4901,
-   "mais_3.5": 0.2714,
-   "dnb_casa": 0.6512,
+   "mais_2.5": 0.4902,
+   "mais_3.5": 0.2715,
+   "dnb_casa": 0.6513,
    "intervalo": [
-    0.3615,
-    0.4219,
-    0.2166
+    0.3616,
+    0.4218,
+    0.2165
    ],
    "mercado_1x2": [
-    0.4063,
-    0.2713,
-    0.3225
+    0.4024,
+    0.2739,
+    0.3237
    ]
   },
   "estado": "pendente",
@@ -155262,25 +155411,25 @@
   "hora": "14:30",
   "casa": "Leiden",
   "fora": "Kortrijk",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4073,
+   "vencedor": 0.4165,
    "pontos": [
-    84.3496,
-    87.6665
+    84.602,
+    87.6004
    ],
    "handicap": [
-    -3.5,
-    0.5052
+    -2.5,
+    0.486
    ],
    "total": [
     172.5,
-    0.4893
+    0.4933
    ],
    "total_80": [
     [
-     148.9637,
-     195.0685
+     149.3593,
+     195.0456
     ],
     0.8
    ]
@@ -155296,25 +155445,25 @@
   "hora": "14:30",
   "casa": "Pardubice",
   "fora": "Usti n. Labem",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8748,
+   "vencedor": 0.8747,
    "pontos": [
-    92.8514,
-    77.0145
+    92.8483,
+    77.0187
    ],
    "handicap": [
     15.5,
-    0.5098
+    0.5095
    ],
    "total": [
     169.5,
-    0.5075
+    0.5076
    ],
    "total_80": [
     [
-     145.0521,
-     194.6797
+     145.0528,
+     194.6812
     ],
     0.8
    ]
@@ -155330,25 +155479,25 @@
   "hora": "14:50",
   "casa": "Rytas",
   "fora": "Lietkabelis",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7,
+   "vencedor": 0.695,
    "pontos": [
-    88.4624,
-    82.0675
+    88.0318,
+    81.8511
    ],
    "handicap": [
     6.5,
-    0.4966
+    0.4895
    ],
    "total": [
-    170.5,
-    0.5007
+    169.5,
+    0.5092
    ],
    "total_80": [
     [
-     149.557,
-     191.5027
+     148.5628,
+     191.2031
     ],
     0.8
    ]
@@ -155364,25 +155513,25 @@
   "hora": "15:00",
   "casa": "BC Vienna",
   "fora": "Perspektiva Ilirija",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6939,
+   "vencedor": 0.6997,
    "pontos": [
-    80.3087,
-    74.9604
+    80.4612,
+    74.9608
    ],
    "handicap": [
     5.5,
-    0.4943
+    0.5
    ],
    "total": [
     155.5,
-    0.4942
+    0.4981
    ],
    "total_80": [
     [
-     134.7812,
-     175.757
+     134.9226,
+     175.9216
     ],
     0.8
    ]
@@ -155398,25 +155547,25 @@
   "hora": "15:00",
   "casa": "Slovan Bratislava",
   "fora": "Crvena zvezda Meridianbet",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3723,
+   "vencedor": 0.3828,
    "pontos": [
-    83.1665,
-    86.602
+    83.2573,
+    86.388
    ],
    "handicap": [
     -3.5,
-    0.5024
+    0.514
    ],
    "total": [
     169.5,
-    0.5067
+    0.5036
    ],
    "total_80": [
     [
-     149.2805,
-     190.2563
+     149.1458,
+     190.1448
     ],
     0.8
    ]
@@ -155432,12 +155581,12 @@
   "hora": "15:00",
   "casa": "Bordo Bandirma",
   "fora": "Esenler Erokspor",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6352,
+   "vencedor": 0.6355,
    "pontos": [
-    87.3067,
-    83.4073
+    87.203,
+    83.306
    ],
    "handicap": [
     3.5,
@@ -155445,12 +155594,12 @@
    ],
    "total": [
     170.5,
-    0.5051
+    0.5002
    ],
    "total_80": [
     [
-     149.3808,
-     192.0473
+     149.3669,
+     191.6509
     ],
     0.8
    ]
@@ -155466,25 +155615,25 @@
   "hora": "15:00",
   "casa": "Alkar",
   "fora": "Samobor",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6339,
+   "vencedor": 0.6338,
    "pontos": [
-    81.3586,
-    76.9083
+    81.3596,
+    76.9111
    ],
    "handicap": [
     4.5,
-    0.4985
+    0.4984
    ],
    "total": [
     158.5,
-    0.494
+    0.4941
    ],
    "total_80": [
     [
-     138.2749,
-     178.2589
+     138.2784,
+     178.2631
     ],
     0.8
    ]
@@ -155500,25 +155649,25 @@
   "hora": "15:00",
   "casa": "AS Karditsas",
   "fora": "Doxa Lefkadas",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7438,
+   "vencedor": 0.7437,
    "pontos": [
-    78.1355,
-    70.8228
+    78.1413,
+    70.8313
    ],
    "handicap": [
     7.5,
-    0.4933
+    0.4932
    ],
    "total": [
     148.5,
-    0.51
+    0.5103
    ],
    "total_80": [
     [
-     125.5168,
-     172.3997
+     125.5307,
+     172.4145
     ],
     0.8
    ]
@@ -155534,25 +155683,25 @@
   "hora": "15:00",
   "casa": "Iraklis",
   "fora": "Vikos",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8441,
+   "vencedor": 0.844,
    "pontos": [
-    91.6572,
-    80.3653
+    91.6483,
+    80.3629
    ],
    "handicap": [
     11.5,
-    0.4926
+    0.4923
    ],
    "total": [
     172.5,
-    0.4896
+    0.4893
    ],
    "total_80": [
     [
-     148.581,
-     195.4639
+     148.5694,
+     195.4532
     ],
     0.8
    ]
@@ -155568,16 +155717,16 @@
   "hora": "15:00",
   "casa": "Maroussi",
   "fora": "Kolossos Rhodes",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.536,
+   "vencedor": 0.5361,
    "pontos": [
-    83.1449,
-    82.1356
+    83.1452,
+    82.1328
    ],
    "handicap": [
     1.5,
-    0.4825
+    0.4826
    ],
    "total": [
     165.5,
@@ -155585,8 +155734,8 @@
    ],
    "total_80": [
     [
-     141.839,
-     188.7219
+     141.8361,
+     188.7199
     ],
     0.8
    ]
@@ -155602,25 +155751,25 @@
   "hora": "15:00",
   "casa": "Bristol Flyers",
   "fora": "Sheffield Sharks",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3939,
+   "vencedor": 0.394,
    "pontos": [
-    75.7735,
-    79.2985
+    75.78,
+    79.3025
    ],
    "handicap": [
     -3.5,
-    0.4992
+    0.4993
    ],
    "total": [
     155.5,
-    0.4909
+    0.4911
    ],
    "total_80": [
     [
-     130.9596,
-     179.1844
+     130.9693,
+     179.1955
     ],
     0.8
    ]
@@ -155636,25 +155785,25 @@
   "hora": "15:00",
   "casa": "Armani Olimpia Milano",
   "fora": "Maxima Roma",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7601,
+   "vencedor": 0.7611,
    "pontos": [
-    91.5567,
-    83.3981
+    91.4472,
+    83.2616
    ],
    "handicap": [
     8.5,
-    0.4882
+    0.4891
    ],
    "total": [
     174.5,
-    0.5107
+    0.5049
    ],
    "total_80": [
     [
-     153.2361,
-     196.6734
+     152.7099,
+     196.7078
     ],
     0.8
    ]
@@ -155670,25 +155819,25 @@
   "hora": "15:00",
   "casa": "Parnu",
   "fora": "BC Kalev",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4468,
+   "vencedor": 0.4518,
    "pontos": [
-    79.3631,
-    81.1171
+    79.3669,
+    80.9685
    ],
    "handicap": [
     -1.5,
-    0.4923
+    0.4969
    ],
    "total": [
     160.5,
-    0.4996
+    0.4963
    ],
    "total_80": [
     [
-     137.5952,
-     183.3652
+     137.5055,
+     183.1654
     ],
     0.8
    ]
@@ -155704,25 +155853,25 @@
   "hora": "15:00",
   "casa": "Gargzdai",
   "fora": "Juventus",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6372,
+   "vencedor": 0.6291,
    "pontos": [
-    90.6922,
-    86.4139
+    90.3114,
+    86.3178
    ],
    "handicap": [
-    4.5,
-    0.4927
+    3.5,
+    0.5162
    ],
    "total": [
-    177.5,
-    0.4904
+    176.5,
+    0.5031
    ],
    "total_80": [
     [
-     156.1333,
-     198.0789
+     155.3091,
+     197.9494
     ],
     0.8
    ]
@@ -155738,25 +155887,25 @@
   "hora": "15:00",
   "casa": "Boulazac",
   "fora": "Nanterre",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3319,
+   "vencedor": 0.3318,
    "pontos": [
-    78.4282,
-    84.0882
+    78.5185,
+    84.1087
    ],
    "handicap": [
     -5.5,
-    0.4951
+    0.4972
    ],
    "total": [
     162.5,
-    0.5004
+    0.5029
    ],
    "total_80": [
     [
-     140.2802,
-     184.7527
+     140.4129,
+     184.8414
     ],
     0.8
    ]
@@ -155772,25 +155921,25 @@
   "hora": "15:00",
   "casa": "Gravelines-Dunkerque",
   "fora": "Pau-Lacq-Orthez",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4876,
+   "vencedor": 0.4886,
    "pontos": [
-    83.8252,
-    84.2308
+    83.8964,
+    84.2652
    ],
    "handicap": [
     -0.5,
-    0.5029
+    0.5041
    ],
    "total": [
     168.5,
-    0.4898
+    0.4922
    ],
    "total_80": [
     [
-     145.8197,
-     190.2923
+     145.9474,
+     190.3758
     ],
     0.8
    ]
@@ -155806,26 +155955,26 @@
   "hora": "15:00",
   "casa": "Genk",
   "fora": "Lommel SK",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.5684,
-    0.2199,
-    0.2117
+    0.5681,
+    0.22,
+    0.2119
    ],
    "golos": [
-    1.8225,
-    1.0105
+    1.8206,
+    1.0103
    ],
-   "ambas": 0.5289,
-   "mais_1.5": 0.7702,
-   "mais_2.5": 0.5384,
-   "mais_3.5": 0.3154,
-   "dnb_casa": 0.7287,
+   "ambas": 0.5285,
+   "mais_1.5": 0.7698,
+   "mais_2.5": 0.5379,
+   "mais_3.5": 0.3149,
+   "dnb_casa": 0.7283,
    "intervalo": [
-    0.4141,
-    0.3938,
-    0.1921
+    0.4131,
+    0.3944,
+    0.1925
    ],
    "mercado_1x2": [
     0.6839,
@@ -155844,25 +155993,25 @@
   "hora": "15:30",
   "casa": "Jena",
   "fora": "Oldenburg",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4891,
+   "vencedor": 0.4868,
    "pontos": [
-    79.5619,
-    79.9487
+    79.5157,
+    79.9879
    ],
    "handicap": [
     -0.5,
-    0.5032
+    0.5008
    ],
    "total": [
     159.5,
-    0.5003
+    0.5001
    ],
    "total_80": [
     [
-     138.6955,
-     180.3256
+     138.4283,
+     180.5789
     ],
     0.8
    ]
@@ -155878,12 +156027,12 @@
   "hora": "15:30",
   "casa": "PAOK",
   "fora": "Panathinaikos",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5297,
+   "vencedor": 0.5298,
    "pontos": [
-    82.1781,
-    81.3465
+    82.1789,
+    81.345
    ],
    "handicap": [
     0.5,
@@ -155895,8 +156044,8 @@
    ],
    "total_80": [
     [
-     140.0831,
-     186.966
+     140.082,
+     186.9658
     ],
     0.8
    ]
@@ -155912,25 +156061,25 @@
   "hora": "15:30",
   "casa": "Keila Coolbet",
   "fora": "Valmiera Glass Via",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.0212,
+   "vencedor": 0.0227,
    "pontos": [
-    70.1762,
-    96.8232
+    70.2107,
+    96.6983
    ],
    "handicap": [
     -26.5,
-    0.4955
+    0.5004
    ],
    "total": [
     166.5,
-    0.5112
+    0.5092
    ],
    "total_80": [
     [
-     144.1143,
-     189.8844
+     144.079,
+     189.7389
     ],
     0.8
    ]
@@ -155946,25 +156095,25 @@
   "hora": "15:30",
   "casa": "Bourg-en-Bresse",
   "fora": "Limoges",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6682,
+   "vencedor": 0.6715,
    "pontos": [
-    90.1858,
-    84.5221
+    90.2017,
+    84.4926
    ],
    "handicap": [
     5.5,
-    0.505
+    0.5065
    ],
    "total": [
     174.5,
-    0.5048
+    0.5045
    ],
    "total_80": [
     [
-     152.4716,
-     196.9441
+     152.48,
+     196.9085
     ],
     0.8
    ]
@@ -155980,7 +156129,7 @@
   "hora": "15:30",
   "casa": "Santa Clara",
   "fora": "Estrela",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
     0.5043,
@@ -156018,12 +156167,12 @@
   "hora": "15:45",
   "casa": "NH Ostrava",
   "fora": "Decin",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.6244,
    "pontos": [
-    87.5446,
-    83.1764
+    87.5442,
+    83.1769
    ],
    "handicap": [
     4.5,
@@ -156035,8 +156184,8 @@
    ],
    "total_80": [
     [
-     145.9072,
-     195.5348
+     145.9069,
+     195.5352
     ],
     0.8
    ]
@@ -156052,25 +156201,25 @@
   "hora": "16:00",
   "casa": "Kufstein",
   "fora": "Oberwart Gunners",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.298,
+   "vencedor": 0.3054,
    "pontos": [
-    79.5322,
-    88.1027
+    79.4059,
+    87.7406
    ],
    "handicap": [
     -8.5,
-    0.4983
+    0.504
    ],
    "total": [
     167.5,
-    0.5031
+    0.4919
    ],
    "total_80": [
     [
-     145.6247,
-     189.6451
+     144.9383,
+     189.3547
     ],
     0.8
    ]
@@ -156120,25 +156269,25 @@
   "hora": "16:00",
   "casa": "Olomoucko",
   "fora": "USK Prague",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2745,
+   "vencedor": 0.2747,
    "pontos": [
-    76.7957,
-    85.0522
+    76.8021,
+    85.0512
    ],
    "handicap": [
     -8.5,
-    0.5071
+    0.5073
    ],
    "total": [
     161.5,
-    0.5072
+    0.5073
    ],
    "total_80": [
     [
-     137.0341,
-     186.6617
+     137.0392,
+     186.6675
     ],
     0.8
    ]
@@ -156154,16 +156303,16 @@
   "hora": "16:00",
   "casa": "Leicester Riders",
   "fora": "Newcastle Eagles",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3454,
+   "vencedor": 0.3455,
    "pontos": [
-    80.9802,
-    86.1885
+    80.982,
+    86.1867
    ],
    "handicap": [
     -5.5,
-    0.5089
+    0.509
    ],
    "total": [
     167.5,
@@ -156171,8 +156320,8 @@
    ],
    "total_80": [
     [
-     143.0564,
-     191.2811
+     143.0557,
+     191.2819
     ],
     0.8
    ]
@@ -156188,16 +156337,16 @@
   "hora": "16:00",
   "casa": "Liverpool",
   "fora": "Caledonia Gladiators",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8435,
+   "vencedor": 0.8433,
    "pontos": [
-    91.2322,
-    78.0212
+    91.2285,
+    78.0257
    ],
    "handicap": [
     13.5,
-    0.4912
+    0.4909
    ],
    "total": [
     169.5,
@@ -156206,7 +156355,7 @@
    "total_80": [
     [
      145.1411,
-     193.3658
+     193.3673
     ],
     0.8
    ]
@@ -156222,25 +156371,25 @@
   "hora": "16:00",
   "casa": "Bashkimi",
   "fora": "Vellaznimi",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8651,
+   "vencedor": 0.8471,
    "pontos": [
-    92.1198,
-    75.6279
+    91.5451,
+    75.966
    ],
    "handicap": [
-    16.5,
-    0.4998
+    15.5,
+    0.5021
    ],
    "total": [
     167.5,
-    0.5042
+    0.5002
    ],
    "total_80": [
     [
-     137.6714,
-     197.824
+     137.6718,
+     197.3503
     ],
     0.8
    ]
@@ -156293,25 +156442,25 @@
   "hora": "16:00",
   "casa": "Pallacanestro Trieste",
   "fora": "Dolomiti Energia Trentino",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6412,
+   "vencedor": 0.6407,
    "pontos": [
-    91.3571,
-    87.1814
+    91.2119,
+    87.0568
    ],
    "handicap": [
     4.5,
-    0.4888
+    0.4881
    ],
    "total": [
     178.5,
-    0.5009
+    0.4946
    ],
    "total_80": [
     [
-     156.8198,
-     200.2572
+     156.2699,
+     200.2677
     ],
     0.8
    ]
@@ -156327,25 +156476,25 @@
   "hora": "16:30",
   "casa": "Ironi Eilat",
   "fora": "Hapoel HaEmek",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4155,
+   "vencedor": 0.415,
    "pontos": [
-    77.8514,
-    80.7269
+    77.966,
+    80.8408
    ],
    "handicap": [
     -2.5,
-    0.4889
+    0.4888
    ],
    "total": [
     158.5,
-    0.5015
+    0.5059
    ],
    "total_80": [
     [
-     132.1229,
-     185.0336
+     132.1711,
+     185.4425
     ],
     0.8
    ]
@@ -156361,25 +156510,25 @@
   "hora": "16:30",
   "casa": "Openjobmetis Varese",
   "fora": "Nutribullet Treviso Basket",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7438,
+   "vencedor": 0.7433,
    "pontos": [
-    94.7441,
-    87.1803
+    94.663,
+    87.1239
    ],
    "handicap": [
     7.5,
-    0.5022
+    0.5014
    ],
    "total": [
     181.5,
-    0.51
+    0.5067
    ],
    "total_80": [
     [
-     160.2058,
-     203.6431
+     159.788,
+     203.7859
     ],
     0.8
    ]
@@ -156395,25 +156544,25 @@
   "hora": "16:30",
   "casa": "Lublin",
   "fora": "Gornik Walbrzych",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4568,
+   "vencedor": 0.47,
    "pontos": [
-    82.9321,
-    84.3251
+    83.0915,
+    84.0641
    ],
    "handicap": [
-    -1.5,
-    0.5033
+    -0.5,
+    0.4854
    ],
    "total": [
     167.5,
-    0.4944
+    0.4921
    ],
    "total_80": [
     [
-     144.9475,
-     189.5668
+     144.9153,
+     189.396
     ],
     0.8
    ]
@@ -156429,26 +156578,26 @@
   "hora": "16:30",
   "casa": "Man United",
   "fora": "Nott'm Forest",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.44,
-    0.2618,
-    0.2982
+    0.4409,
+    0.2613,
+    0.2978
    ],
    "golos": [
-    1.6731,
-    1.3484
+    1.6788,
+    1.3507
    ],
-   "ambas": 0.613,
-   "mais_1.5": 0.8157,
-   "mais_2.5": 0.5816,
-   "mais_3.5": 0.3576,
-   "dnb_casa": 0.596,
+   "ambas": 0.6142,
+   "mais_1.5": 0.8168,
+   "mais_2.5": 0.5834,
+   "mais_3.5": 0.3594,
+   "dnb_casa": 0.5968,
    "intervalo": [
-    0.3786,
-    0.3892,
-    0.2322
+    0.3795,
+    0.3885,
+    0.232
    ],
    "mercado_1x2": [
     0.4683,
@@ -156467,25 +156616,25 @@
   "hora": "17:00",
   "casa": "Spartak Office Shoes",
   "fora": "Mega Superbet",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8871,
+   "vencedor": 0.8916,
    "pontos": [
-    92.7808,
-    80.0056
+    92.9679,
+    79.9925
    ],
    "handicap": [
     12.5,
-    0.5104
+    0.518
    ],
    "total": [
     172.5,
-    0.5071
+    0.5115
    ],
    "total_80": [
     [
-     152.2985,
-     193.2743
+     152.4609,
+     193.4599
     ],
     0.8
    ]
@@ -156501,25 +156650,25 @@
   "hora": "17:00",
   "casa": "Bamberg",
   "fora": "Wurzburg",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6865,
+   "vencedor": 0.6889,
    "pontos": [
-    87.0645,
-    80.1729
+    87.1559,
+    80.1421
    ],
    "handicap": [
-    6.5,
-    0.511
+    7.5,
+    0.4864
    ],
    "total": [
     167.5,
-    0.4936
+    0.4951
    ],
    "total_80": [
     [
-     146.4224,
-     188.0525
+     146.2228,
+     188.3734
     ],
     0.8
    ]
@@ -156711,25 +156860,25 @@
   "hora": "17:00",
   "casa": "Hradec Kralove",
   "fora": "Plzen",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.726,
+   "vencedor": 0.7259,
    "pontos": [
-    88.0758,
-    79.8003
+    88.0749,
+    79.8021
    ],
    "handicap": [
     8.5,
-    0.4935
+    0.4934
    ],
    "total": [
     167.5,
-    0.5077
+    0.5078
    ],
    "total_80": [
     [
-     143.0623,
-     192.6899
+     143.0628,
+     192.6911
     ],
     0.8
    ]
@@ -156745,25 +156894,25 @@
   "hora": "17:00",
   "casa": "Norrköping Dolphins",
   "fora": "Köping Stars",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.9019,
+   "vencedor": 0.9018,
    "pontos": [
-    99.9015,
-    81.6372
+    99.8946,
+    81.6382
    ],
    "handicap": [
     18.5,
-    0.4933
+    0.4931
    ],
    "total": [
     181.5,
-    0.5009
+    0.5007
    ],
    "total_80": [
     [
-     158.4937,
-     204.5838
+     158.4873,
+     204.5782
     ],
     0.8
    ]
@@ -156779,25 +156928,25 @@
   "hora": "17:00",
   "casa": "BKM Lucenec",
   "fora": "Levice",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2861,
+   "vencedor": 0.2863,
    "pontos": [
-    80.3534,
-    88.4011
+    80.3546,
+    88.3948
    ],
    "handicap": [
     -8.5,
-    0.5127
+    0.5129
    ],
    "total": [
     168.5,
-    0.504
+    0.5039
    ],
    "total_80": [
     [
-     135.8615,
-     201.6476
+     135.856,
+     201.6427
     ],
     0.8
    ]
@@ -156813,12 +156962,12 @@
   "hora": "17:00",
   "casa": "Spisski Rytieri",
   "fora": "MBK Handlova",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4858,
+   "vencedor": 0.4859,
    "pontos": [
-    79.8718,
-    80.3791
+    79.8731,
+    80.3785
    ],
    "handicap": [
     -0.5,
@@ -156830,8 +156979,8 @@
    ],
    "total_80": [
     [
-     127.3579,
-     193.1439
+     127.3582,
+     193.1449
     ],
     0.8
    ]
@@ -156847,25 +156996,25 @@
   "hora": "17:10",
   "casa": "Nevezis",
   "fora": "Neptunas",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3456,
+   "vencedor": 0.3401,
    "pontos": [
-    84.2045,
-    89.048
+    83.853,
+    88.8475
    ],
    "handicap": [
     -4.5,
-    0.4888
+    0.4837
    ],
    "total": [
-    173.5,
-    0.494
+    172.5,
+    0.5048
    ],
    "total_80": [
     [
-     152.2797,
-     194.2253
+     151.3803,
+     194.0206
     ],
     0.8
    ]
@@ -156881,16 +157030,16 @@
   "hora": "17:30",
   "casa": "Promitheas",
   "fora": "AEK Athens",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2428,
+   "vencedor": 0.2431,
    "pontos": [
-    77.1402,
-    84.9249
+    77.1456,
+    84.9197
    ],
    "handicap": [
     -7.5,
-    0.4898
+    0.4902
    ],
    "total": [
     162.5,
@@ -156898,8 +157047,8 @@
    ],
    "total_80": [
     [
-     138.6236,
-     185.5065
+     138.6233,
+     185.5071
     ],
     0.8
    ]
@@ -156915,12 +157064,12 @@
   "hora": "17:30",
   "casa": "Cheshire Phoenix",
   "fora": "Manchester Basketball",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6682,
+   "vencedor": 0.6681,
    "pontos": [
-    98.5507,
-    92.8557
+    98.5417,
+    92.8491
    ],
    "handicap": [
     5.5,
@@ -156928,12 +157077,12 @@
    ],
    "total": [
     191.5,
-    0.498
+    0.4977
    ],
    "total_80": [
     [
-     167.294,
-     215.5188
+     167.2777,
+     215.5039
     ],
     0.8
    ]
@@ -156949,25 +157098,25 @@
   "hora": "17:30",
   "casa": "Longobardi Scafati Basket",
   "fora": "UNA Hotels Reggio Emilia",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5077,
+   "vencedor": 0.5093,
    "pontos": [
-    83.8445,
-    83.6212
+    83.7112,
+    83.4421
    ],
    "handicap": [
     0.5,
-    0.4904
+    0.492
    ],
    "total": [
     167.5,
-    0.4992
+    0.4919
    ],
    "total_80": [
     [
-     145.747,
-     189.1843
+     145.1544,
+     189.1522
     ],
     0.8
    ]
@@ -156983,25 +157132,25 @@
   "hora": "17:30",
   "casa": "Le Mans",
   "fora": "Cholet",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8125,
+   "vencedor": 0.8161,
    "pontos": [
-    94.8616,
-    83.3107
+    94.8833,
+    83.3069
    ],
    "handicap": [
     11.5,
-    0.5016
+    0.5024
    ],
    "total": [
     178.5,
-    0.4925
+    0.4929
    ],
    "total_80": [
     [
-     155.936,
-     200.4085
+     155.9761,
+     200.4045
     ],
     0.8
    ]
@@ -157017,25 +157166,25 @@
   "hora": "17:30",
   "casa": "Tamis",
   "fora": "KK Nis",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4205,
+   "vencedor": 0.4039,
    "pontos": [
-    77.1524,
-    79.6319
+    76.9689,
+    80.0205
    ],
    "handicap": [
-    -2.5,
-    0.5007
+    -3.5,
+    0.5142
    ],
    "total": [
     156.5,
-    0.5067
+    0.5116
    ],
    "total_80": [
     [
-     135.0806,
-     178.488
+     135.3814,
+     178.5975
     ],
     0.8
    ]
@@ -157051,7 +157200,7 @@
   "hora": "17:30",
   "casa": "Gent",
   "fora": "Antwerp",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
     0.5084,
@@ -157059,18 +157208,18 @@
     0.2598
    ],
    "golos": [
-    1.6892,
-    1.1323
+    1.6873,
+    1.1305
    ],
-   "ambas": 0.548,
-   "mais_1.5": 0.768,
-   "mais_2.5": 0.5356,
-   "mais_3.5": 0.3128,
-   "dnb_casa": 0.6618,
+   "ambas": 0.5472,
+   "mais_1.5": 0.7673,
+   "mais_2.5": 0.5348,
+   "mais_3.5": 0.312,
+   "dnb_casa": 0.6619,
    "intervalo": [
-    0.3756,
-    0.4005,
-    0.2239
+    0.3748,
+    0.4012,
+    0.224
    ],
    "mercado_1x2": [
     0.5498,
@@ -157089,25 +157238,25 @@
   "hora": "18:00",
   "casa": "Cedevita Olimpija",
   "fora": "HKK Široki TT Kabeli",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7205,
+   "vencedor": 0.7268,
    "pontos": [
-    86.9057,
-    80.7416
+    86.926,
+    80.5894
    ],
    "handicap": [
     6.5,
-    0.4873
+    0.4938
    ],
    "total": [
     167.5,
-    0.5037
+    0.5004
    ],
    "total_80": [
     [
-     147.1594,
-     188.1352
+     147.0159,
+     188.0149
     ],
     0.8
    ]
@@ -157123,25 +157272,25 @@
   "hora": "18:00",
   "casa": "Drina",
   "fora": "Orlovik",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.449,
+   "vencedor": 0.4616,
    "pontos": [
-    79.1179,
-    80.6531
+    79.215,
+    80.4258
    ],
    "handicap": [
     -1.5,
-    0.4988
+    0.5092
    ],
    "total": [
     159.5,
-    0.5063
+    0.5033
    ],
    "total_80": [
     [
-     137.8357,
-     181.7064
+     137.8745,
+     181.4072
     ],
     0.8
    ]
@@ -157157,25 +157306,25 @@
   "hora": "18:00",
   "casa": "Leotar Trebinje",
   "fora": "Gradina Tesanj",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.656,
+   "vencedor": 0.6549,
    "pontos": [
-    77.8742,
-    73.0668
+    77.8896,
+    72.889
    ],
    "handicap": [
-    4.5,
-    0.5102
+    5.5,
+    0.4841
    ],
    "total": [
     150.5,
-    0.5103
+    0.5065
    ],
    "total_80": [
     [
-     129.0056,
-     172.8763
+     129.0122,
+     172.5449
     ],
     0.8
    ]
@@ -157191,12 +157340,12 @@
   "hora": "18:00",
   "casa": "Brno",
   "fora": "Opava",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.7142,
    "pontos": [
-    89.0337,
-    81.2386
+    89.0336,
+    81.2393
    ],
    "handicap": [
     7.5,
@@ -157208,8 +157357,8 @@
    ],
    "total_80": [
     [
-     145.4585,
-     195.0861
+     145.4587,
+     195.0871
     ],
     0.8
    ]
@@ -157225,25 +157374,25 @@
   "hora": "18:00",
   "casa": "Horsens",
   "fora": "Bakken Bears",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.1955,
+   "vencedor": 0.1957,
    "pontos": [
-    79.5607,
-    92.2
+    79.5648,
+    92.1968
    ],
    "handicap": [
     -12.5,
-    0.4962
+    0.4964
    ],
    "total": [
     171.5,
-    0.5058
+    0.5059
    ],
    "total_80": [
     [
-     148.9323,
-     194.589
+     148.9328,
+     194.5903
     ],
     0.8
    ]
@@ -157259,25 +157408,25 @@
   "hora": "18:00",
   "casa": "Zlatibor",
   "fora": "Vojvodina Novi Sad",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7398,
+   "vencedor": 0.7225,
    "pontos": [
-    87.3151,
-    79.3706
+    87.1171,
+    79.7099
    ],
    "handicap": [
     7.5,
-    0.5143
+    0.497
    ],
    "total": [
     166.5,
-    0.5044
+    0.5077
    ],
    "total_80": [
     [
-     144.982,
-     188.3894
+     145.219,
+     188.4351
     ],
     0.8
    ]
@@ -157293,31 +157442,31 @@
   "hora": "18:00",
   "casa": "Felgueiras",
   "fora": "Academica",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
     0.2885,
-    0.2651,
-    0.4464
+    0.265,
+    0.4465
    ],
    "golos": [
-    1.0637,
-    1.3941
+    1.0638,
+    1.3944
    ],
-   "ambas": 0.4908,
-   "mais_1.5": 0.7024,
-   "mais_2.5": 0.4453,
+   "ambas": 0.4909,
+   "mais_1.5": 0.7025,
+   "mais_2.5": 0.4454,
    "mais_3.5": 0.2335,
-   "dnb_casa": 0.3926,
+   "dnb_casa": 0.3925,
    "intervalo": [
     0.2335,
     0.4427,
-    0.3237
+    0.3238
    ],
    "mercado_1x2": [
-    0.4267,
-    0.2871,
-    0.2862
+    0.4197,
+    0.2897,
+    0.2906
    ]
   },
   "estado": "pendente",
@@ -157331,7 +157480,7 @@
   "hora": "18:00",
   "casa": "Maritimo",
   "fora": "Sp Braga",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
     0.178,
@@ -157369,12 +157518,12 @@
   "hora": "18:04",
   "casa": "Nässjö Basket",
   "fora": "Uppsala Basket",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6902,
+   "vencedor": 0.6901,
    "pontos": [
-    85.8918,
-    78.879
+    85.8939,
+    78.8829
    ],
    "handicap": [
     7.5,
@@ -157382,12 +157531,12 @@
    ],
    "total": [
     164.5,
-    0.506
+    0.5061
    ],
    "total_80": [
     [
-     141.7257,
-     187.8158
+     141.7313,
+     187.8222
     ],
     0.8
    ]
@@ -157403,25 +157552,25 @@
   "hora": "18:15",
   "casa": "Hapoel Jerusalem",
   "fora": "Ironi Kiryat Ata",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8787,
+   "vencedor": 0.8795,
    "pontos": [
-    92.2003,
-    76.4665
+    92.3408,
+    76.6288
    ],
    "handicap": [
     15.5,
-    0.5069
+    0.5063
    ],
    "total": [
     168.5,
-    0.5032
+    0.509
    ],
    "total_80": [
     [
-     142.2115,
-     195.1221
+     142.334,
+     195.6053
     ],
     0.8
    ]
@@ -157437,26 +157586,26 @@
   "hora": "18:15",
   "casa": "Mechelen",
   "fora": "Waregem",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.3383,
-    0.2298,
-    0.4319
+    0.3384,
+    0.2294,
+    0.4322
    ],
    "golos": [
-    1.4264,
-    1.6418
+    1.4293,
+    1.6453
    ],
-   "ambas": 0.6084,
-   "mais_1.5": 0.8065,
-   "mais_2.5": 0.5919,
-   "mais_3.5": 0.368,
-   "dnb_casa": 0.4392,
+   "ambas": 0.6094,
+   "mais_1.5": 0.8073,
+   "mais_2.5": 0.5933,
+   "mais_3.5": 0.3695,
+   "dnb_casa": 0.4391,
    "intervalo": [
-    0.2761,
-    0.3846,
-    0.3392
+    0.2758,
+    0.3843,
+    0.3399
    ],
    "mercado_1x2": [
     0.3281,
@@ -157475,25 +157624,25 @@
   "hora": "18:30",
   "casa": "Trepca",
   "fora": "Sigal Prishtina",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8713,
+   "vencedor": 0.8564,
    "pontos": [
-    85.9321,
-    69.0061
+    85.4591,
+    69.2682
    ],
    "handicap": [
     16.5,
-    0.5114
+    0.4919
    ],
    "total": [
     154.5,
-    0.5074
+    0.5039
    ],
    "total_80": [
     [
-     124.8619,
-     185.0146
+     124.888,
+     184.5666
     ],
     0.8
    ]
@@ -157509,7 +157658,7 @@
   "hora": "18:45",
   "casa": "Gil Vicente",
   "fora": "Arouca",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
     0.441,
@@ -157547,25 +157696,25 @@
   "hora": "19:00",
   "casa": "Borac Mozzart",
   "fora": "Igokea m:tel",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3353,
+   "vencedor": 0.3413,
    "pontos": [
-    83.6016,
-    88.0868
+    83.7117,
+    88.0055
    ],
    "handicap": [
     -4.5,
-    0.5006
+    0.5078
    ],
    "total": [
     171.5,
-    0.5047
+    0.5054
    ],
    "total_80": [
     [
-     151.2004,
-     192.1763
+     151.2178,
+     192.2168
     ],
     0.8
    ]
@@ -157581,25 +157730,25 @@
   "hora": "19:00",
   "casa": "Kotor",
   "fora": "Danilovgrad",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.688,
+   "vencedor": 0.6954,
    "pontos": [
-    79.0682,
-    71.6915
+    79.6019,
+    71.7919
    ],
    "handicap": [
     7.5,
-    0.4967
+    0.5081
    ],
    "total": [
-    150.5,
-    0.5059
+    151.5,
+    0.4977
    ],
    "total_80": [
     [
-     128.1309,
-     173.3884
+     127.8821,
+     174.9055
     ],
     0.8
    ]
@@ -157615,25 +157764,25 @@
   "hora": "19:00",
   "casa": "Bydgoszcz",
   "fora": "Dziki Warszawa",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4427,
+   "vencedor": 0.4543,
    "pontos": [
-    86.1925,
-    88.0459
+    86.3799,
+    87.8648
    ],
    "handicap": [
     -1.5,
-    0.489
+    0.5005
    ],
    "total": [
     174.5,
-    0.494
+    0.4941
    ],
    "total_80": [
     [
-     151.9288,
-     196.5482
+     152.0045,
+     196.4851
     ],
     0.8
    ]
@@ -157649,26 +157798,26 @@
   "hora": "19:00",
   "casa": "Crystal Palace",
   "fora": "Arsenal",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.1446,
-    0.2263,
-    0.6291
+    0.1442,
+    0.2255,
+    0.6303
    ],
    "golos": [
-    0.8794,
-    2.0221
+    0.881,
+    2.0293
    ],
-   "ambas": 0.5179,
-   "mais_1.5": 0.796,
-   "mais_2.5": 0.5544,
-   "mais_3.5": 0.3307,
-   "dnb_casa": 0.1869,
+   "ambas": 0.5189,
+   "mais_1.5": 0.7973,
+   "mais_2.5": 0.5564,
+   "mais_3.5": 0.3327,
+   "dnb_casa": 0.1862,
    "intervalo": [
-    0.1741,
-    0.3981,
-    0.4278
+    0.174,
+    0.3973,
+    0.4287
    ],
    "mercado_1x2": [
     0.1399,
@@ -157687,12 +157836,12 @@
   "hora": "19:04",
   "casa": "Jämtland Basket",
   "fora": "Södertälje BBK",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.65,
    "pontos": [
-    87.2952,
-    81.8512
+    87.2962,
+    81.8531
    ],
    "handicap": [
     5.5,
@@ -157704,8 +157853,8 @@
    ],
    "total_80": [
     [
-     146.1013,
-     192.1914
+     146.1039,
+     192.1948
     ],
     0.8
    ]
@@ -157721,25 +157870,25 @@
   "hora": "20:00",
   "casa": "Minas Storm",
   "fora": "Flamengo",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7333,
+   "vencedor": 0.7332,
    "pontos": [
-    86.9681,
-    79.25
+    86.9642,
+    79.2491
    ],
    "handicap": [
     7.5,
-    0.507
+    0.5069
    ],
    "total": [
     166.5,
-    0.4932
+    0.493
    ],
    "total_80": [
     [
-     145.1504,
-     187.2858
+     145.1453,
+     187.2813
     ],
     0.8
    ]
@@ -157755,16 +157904,16 @@
   "hora": "20:00",
   "casa": "Mogi Basquete",
   "fora": "Pato Basquete",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.9443,
+   "vencedor": 0.9442,
    "pontos": [
-    87.4787,
-    67.7597
+    87.4748,
+    67.7655
    ],
    "handicap": [
     19.5,
-    0.507
+    0.5067
    ],
    "total": [
     155.5,
@@ -157772,8 +157921,8 @@
    ],
    "total_80": [
     [
-     134.1707,
-     176.3061
+     134.1723,
+     176.3084
     ],
     0.8
    ]
@@ -157789,28 +157938,28 @@
   "hora": "20:00",
   "casa": "Chicago Blackhawks",
   "fora": "Philadelphia Flyers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3125,
+   "vencedor": 0.3131,
    "60min": [
-    0.1899,
-    0.2355,
-    0.5746
+    0.1904,
+    0.2357,
+    0.5739
    ],
    "golos": [
-    1.9712,
-    3.1431
+    1.9731,
+    3.1413
    ],
-   "prolongamento": 0.2355,
+   "prolongamento": 0.2357,
    "total": [
     5.5,
     0.3627
    ],
    "puck_casa": [
     -1.5,
-    0.1252
+    0.1255
    ],
-   "ambas": 0.794
+   "ambas": 0.7942
   },
   "estado": "pendente",
   "resultado": null
@@ -157823,25 +157972,25 @@
   "hora": "20:30",
   "casa": "Houston Rockets",
   "fora": "Oklahoma City Thunder",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6167,
+   "vencedor": 0.6129,
    "pontos": [
-    114.2108,
-    109.5495
+    114.0928,
+    109.6006
    ],
    "handicap": [
     4.5,
-    0.5041
+    0.4998
    ],
    "total": [
     223.5,
-    0.5052
+    0.5039
    ],
    "total_80": [
     [
-     198.1199,
-     249.4007
+     198.1617,
+     249.2251
     ],
     0.8
    ]
@@ -157857,20 +158006,20 @@
   "hora": "20:30",
   "casa": "SC Farense",
   "fora": "Portimonense",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.3805,
+    0.3804,
     0.335,
     0.2845
    ],
    "golos": [
-    0.9377,
-    0.7657
+    0.9376,
+    0.7656
    ],
    "ambas": 0.3239,
    "mais_1.5": 0.5062,
-   "mais_2.5": 0.2437,
+   "mais_2.5": 0.2436,
    "mais_3.5": 0.0937,
    "dnb_casa": 0.5721,
    "intervalo": [
@@ -157879,9 +158028,9 @@
     0.2007
    ],
    "mercado_1x2": [
-    0.4153,
-    0.2974,
-    0.2872
+    0.405,
+    0.3014,
+    0.2936
    ]
   },
   "estado": "pendente",
@@ -157895,7 +158044,7 @@
   "hora": "20:45",
   "casa": "Porto",
   "fora": "Nacional",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
     0.7679,
@@ -157933,28 +158082,28 @@
   "hora": "22:00",
   "casa": "St. Louis Blues",
   "fora": "New York Rangers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6271,
+   "vencedor": 0.6278,
    "60min": [
-    0.4966,
-    0.2509,
-    0.2526
+    0.4973,
+    0.2507,
+    0.252
    ],
    "golos": [
-    3.003,
-    2.2502
+    3.0055,
+    2.2485
    ],
-   "prolongamento": 0.2509,
+   "prolongamento": 0.2507,
    "total": [
     5.5,
-    0.3869
+    0.3871
    ],
    "puck_casa": [
     -1.5,
-    0.3827
+    0.3834
    ],
-   "ambas": 0.824
+   "ambas": 0.8239
   },
   "estado": "pendente",
   "resultado": null
@@ -157967,25 +158116,25 @@
   "hora": "23:00",
   "casa": "Cleveland Cavaliers",
   "fora": "Washington Wizards",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6886,
+   "vencedor": 0.6801,
    "pontos": [
-    120.9288,
-    113.2047
+    120.8391,
+    113.5117
    ],
    "handicap": [
     7.5,
-    0.5057
+    0.4956
    ],
    "total": [
     234.5,
-    0.4927
+    0.497
    ],
    "total_80": [
     [
-     208.4931,
-     259.7738
+     208.8191,
+     259.8826
     ],
     0.8
    ]
@@ -158001,25 +158150,25 @@
   "hora": "23:00",
   "casa": "Miami Heat",
   "fora": "Charlotte Hornets",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5758,
+   "vencedor": 0.5695,
    "pontos": [
-    115.5977,
-    112.5967
+    115.4327,
+    112.6916
    ],
    "handicap": [
-    3.5,
-    0.4873
+    2.5,
+    0.5061
    ],
    "total": [
     228.5,
-    0.4939
+    0.4925
    ],
    "total_80": [
     [
-     202.554,
-     253.8347
+     202.5926,
+     253.656
     ],
     0.8
    ]
@@ -158035,25 +158184,25 @@
   "hora": "23:00",
   "casa": "New York Knicks",
   "fora": "Brooklyn Nets",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7127,
+   "vencedor": 0.7121,
    "pontos": [
-    112.3671,
-    103.5547
+    112.2782,
+    103.5195
    ],
    "handicap": [
     8.5,
-    0.5079
+    0.5066
    ],
    "total": [
     215.5,
-    0.5084
+    0.506
    ],
    "total_80": [
     [
-     190.2814,
-     241.5622
+     190.266,
+     241.3295
     ],
     0.8
    ]
@@ -158069,25 +158218,25 @@
   "hora": "23:00",
   "casa": "Orlando Magic",
   "fora": "Milwaukee Bucks",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7397,
+   "vencedor": 0.7406,
    "pontos": [
-    117.4539,
-    107.365
+    117.4642,
+    107.3657
    ],
    "handicap": [
     10.5,
-    0.4896
+    0.4898
    ],
    "total": [
     224.5,
-    0.5064
+    0.5066
    ],
    "total_80": [
     [
-     199.1785,
-     250.4593
+     199.2982,
+     250.3617
     ],
     0.8
    ]
@@ -158103,25 +158252,25 @@
   "hora": "23:00",
   "casa": "Sacramento Kings",
   "fora": "Utah Jazz",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4028,
+   "vencedor": 0.403,
    "pontos": [
-    114.4665,
-    118.3324
+    114.4549,
+    118.2999
    ],
    "handicap": [
     -3.5,
-    0.4907
+    0.4912
    ],
    "total": [
     232.5,
-    0.506
+    0.5051
    ],
    "total_80": [
     [
-     207.1585,
-     258.4393
+     207.223,
+     258.2865
     ],
     0.8
    ]
@@ -158137,28 +158286,28 @@
   "hora": "23:00",
   "casa": "Columbus Blue Jackets",
   "fora": "Edmonton Oilers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2655,
+   "vencedor": 0.266,
    "60min": [
-    0.1539,
-    0.2144,
-    0.6317
+    0.1543,
+    0.2146,
+    0.6312
    ],
    "golos": [
-    1.8683,
-    3.3771
+    1.8698,
+    3.3756
    ],
-   "prolongamento": 0.2144,
+   "prolongamento": 0.2146,
    "total": [
     5.5,
     0.3889
    ],
    "puck_casa": [
     -1.5,
-    0.0995
+    0.0997
    ],
-   "ambas": 0.7878
+   "ambas": 0.788
   },
   "estado": "pendente",
   "resultado": null
@@ -158171,25 +158320,25 @@
   "hora": "00:00",
   "casa": "Detroit Pistons",
   "fora": "Portland Trail Blazers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5959,
+   "vencedor": 0.6064,
    "pontos": [
-    111.9744,
-    108.1622
+    112.2994,
+    108.0751
    ],
    "handicap": [
-    3.5,
-    0.5079
+    4.5,
+    0.493
    ],
    "total": [
     220.5,
-    0.4928
+    0.4975
    ],
    "total_80": [
     [
-     194.4962,
-     245.7769
+     194.8427,
+     245.9062
     ],
     0.8
    ]
@@ -158205,25 +158354,25 @@
   "hora": "00:00",
   "casa": "San Antonio Spurs",
   "fora": "Atlanta Hawks",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6535,
+   "vencedor": 0.657,
    "pontos": [
-    115.2435,
-    109.0445
+    115.281,
+    108.9538
    ],
    "handicap": [
     6.5,
-    0.4924
+    0.4956
    ],
    "total": [
     224.5,
-    0.4958
+    0.4947
    ],
    "total_80": [
     [
-     198.6476,
-     249.9283
+     198.7031,
+     249.7666
     ],
     0.8
    ]
@@ -158239,26 +158388,26 @@
   "hora": "00:00",
   "casa": "Montreal Canadiens",
   "fora": "Dallas Stars",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5327,
+   "vencedor": 0.5332,
    "60min": [
-    0.3911,
+    0.3916,
     0.272,
-    0.3369
+    0.3364
    ],
    "golos": [
-    2.5618,
-    2.3924
+    2.5636,
+    2.3912
    ],
    "prolongamento": 0.272,
    "total": [
     4.5,
-    0.5966
+    0.5968
    ],
    "puck_casa": [
     -1.5,
-    0.2851
+    0.2856
    ],
    "ambas": 0.8093
   },
@@ -158273,28 +158422,28 @@
   "hora": "00:00",
   "casa": "New Jersey Devils",
   "fora": "Boston Bruins",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7114,
+   "vencedor": 0.7119,
    "60min": [
-    0.5972,
-    0.2194,
-    0.1835
+    0.5978,
+    0.2192,
+    0.183
    ],
    "golos": [
-    3.4473,
-    2.1075
+    3.4499,
+    2.1061
    ],
-   "prolongamento": 0.2194,
+   "prolongamento": 0.2192,
    "total": [
     5.5,
-    0.4453
+    0.4456
    ],
    "puck_casa": [
     -1.5,
-    0.4829
+    0.4836
    ],
-   "ambas": 0.8262
+   "ambas": 0.8261
   },
   "estado": "pendente",
   "resultado": null
@@ -158307,28 +158456,28 @@
   "hora": "00:00",
   "casa": "New York Islanders",
   "fora": "Ottawa Senators",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4112,
+   "vencedor": 0.4118,
    "60min": [
-    0.272,
-    0.2675,
-    0.4605
+    0.2725,
+    0.2676,
+    0.4599
    ],
    "golos": [
-    2.1671,
-    2.7067
+    2.1689,
+    2.7051
    ],
-   "prolongamento": 0.2675,
+   "prolongamento": 0.2676,
    "total": [
     4.5,
     0.5815
    ],
    "puck_casa": [
     -1.5,
-    0.1864
+    0.1868
    ],
-   "ambas": 0.7954
+   "ambas": 0.7956
   },
   "estado": "pendente",
   "resultado": null
@@ -158341,25 +158490,25 @@
   "hora": "01:00",
   "casa": "Denver Nuggets",
   "fora": "Indiana Pacers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6297,
+   "vencedor": 0.6309,
    "pontos": [
-    119.7079,
-    114.5081
+    119.6018,
+    114.3692
    ],
    "handicap": [
     5.5,
-    0.4924
+    0.4932
    ],
    "total": [
-    234.5,
-    0.4943
+    233.5,
+    0.5094
    ],
    "total_80": [
     [
-     208.5756,
-     259.8563
+     208.4393,
+     259.5027
     ],
     0.8
    ]
@@ -158375,28 +158524,28 @@
   "hora": "01:00",
   "casa": "Anaheim Ducks",
   "fora": "Colorado Avalanche",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.304,
+   "vencedor": 0.3046,
    "60min": [
-    0.1915,
-    0.2162,
-    0.5923
+    0.192,
+    0.2164,
+    0.5916
    ],
    "golos": [
-    2.2532,
-    3.5525
+    2.2555,
+    3.5504
    ],
-   "prolongamento": 0.2162,
+   "prolongamento": 0.2164,
    "total": [
     5.5,
     0.4908
    ],
    "puck_casa": [
     -1.5,
-    0.1299
+    0.1303
    ],
-   "ambas": 0.8466
+   "ambas": 0.8468
   },
   "estado": "pendente",
   "resultado": null
@@ -158409,25 +158558,25 @@
   "hora": "01:30",
   "casa": "Golden State Warriors",
   "fora": "Minnesota Timberwolves",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4413,
+   "vencedor": 0.4411,
    "pontos": [
-    112.296,
-    114.6129
+    112.1584,
+    114.4784
    ],
    "handicap": [
     -2.5,
-    0.5047
+    0.5046
    ],
    "total": [
     226.5,
-    0.5082
+    0.5027
    ],
    "total_80": [
     [
-     201.2686,
-     252.5493
+     201.1051,
+     252.1685
     ],
     0.8
    ]
@@ -158443,25 +158592,25 @@
   "hora": "02:00",
   "casa": "LA Clippers",
   "fora": "Philadelphia 76ers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4814,
+   "vencedor": 0.4801,
    "pontos": [
-    111.619,
-    112.3501
+    111.6189,
+    112.401
    ],
    "handicap": [
     -0.5,
-    0.4941
+    0.4928
    ],
    "total": [
-    223.5,
-    0.5094
+    224.5,
+    0.4904
    ],
    "total_80": [
     [
-     198.3287,
-     249.6095
+     198.4881,
+     249.5516
     ],
     0.8
    ]
@@ -158477,25 +158626,25 @@
   "hora": "02:00",
   "casa": "Los Angeles Lakers",
   "fora": "Memphis Grizzlies",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5307,
+   "vencedor": 0.5302,
    "pontos": [
-    114.2995,
-    113.0893
+    114.3145,
+    113.1284
    ],
    "handicap": [
     1.5,
-    0.4926
+    0.492
    ],
    "total": [
     227.5,
-    0.4978
+    0.4989
    ],
    "total_80": [
     [
-     201.7485,
-     253.0292
+     201.9111,
+     252.9746
     ],
     0.8
    ]
@@ -158511,25 +158660,25 @@
   "hora": "10:00",
   "casa": "Wonju DB Promy",
   "fora": "Suwon KT Sonicboom",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.573,
+   "vencedor": 0.5628,
    "pontos": [
-    87.0868,
-    84.8615
+    86.4982,
+    84.5977
    ],
    "handicap": [
-    2.5,
-    0.4909
+    1.5,
+    0.5133
    ],
    "total": [
     171.5,
-    0.5098
+    0.4911
    ],
    "total_80": [
     [
-     148.6583,
-     195.2384
+     147.871,
+     194.3209
     ],
     0.8
    ]
@@ -158545,25 +158694,25 @@
   "hora": "11:35",
   "casa": "Beijing Royal Fighters",
   "fora": "Guangdong",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6817,
+   "vencedor": 0.7107,
    "pontos": [
-    93.7471,
-    87.6099
+    94.6827,
+    87.4718
    ],
    "handicap": [
-    6.5,
-    0.4889
+    7.5,
+    0.4911
    ],
    "total": [
-    181.5,
-    0.4968
+    182.5,
+    0.4924
    ],
    "total_80": [
     [
-     158.5137,
-     204.2002
+     158.7582,
+     205.5507
     ],
     0.8
    ]
@@ -158579,25 +158728,25 @@
   "hora": "11:35",
   "casa": "Shandong",
   "fora": "Liaoning",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.61,
    "pontos": [
-    94.5763,
-    90.9501
+    94.4951,
+    90.8704
    ],
    "handicap": [
     3.5,
-    0.5039
+    0.5038
    ],
    "total": [
     185.5,
-    0.5006
+    0.4971
    ],
    "total_80": [
     [
-     162.6832,
-     208.3696
+     161.9692,
+     208.7618
     ],
     0.8
    ]
@@ -158613,25 +158762,25 @@
   "hora": "11:35",
   "casa": "Shanxi Zhongyu",
   "fora": "Fujian",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7395,
+   "vencedor": 0.7445,
    "pontos": [
-    100.6908,
-    92.3549
+    101.0596,
+    92.5281
    ],
    "handicap": [
     8.5,
-    0.495
+    0.501
    ],
    "total": [
     193.5,
-    0.4898
+    0.5019
    ],
    "total_80": [
     [
-     170.2025,
-     215.889
+     170.1914,
+     216.984
     ],
     0.8
    ]
@@ -158647,25 +158796,25 @@
   "hora": "11:35",
   "casa": "Sichuan",
   "fora": "Beijing",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.0316,
+   "vencedor": 0.0295,
    "pontos": [
-    73.8535,
-    97.9846
+    74.6631,
+    99.1677
    ],
    "handicap": [
     -24.5,
-    0.5113
+    0.4999
    ],
    "total": [
-    171.5,
-    0.5076
+    173.5,
+    0.5072
    ],
    "total_80": [
     [
-     148.995,
-     194.6814
+     150.4345,
+     197.2271
     ],
     0.8
    ]
@@ -158681,25 +158830,25 @@
   "hora": "11:35",
   "casa": "Tianjin",
   "fora": "Jilin",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6485,
+   "vencedor": 0.6673,
    "pontos": [
-    97.9078,
-    92.9556
+    97.5233,
+    91.9102
    ],
    "handicap": [
-    4.5,
-    0.5139
+    5.5,
+    0.5035
    ],
    "total": [
-    190.5,
-    0.5081
+    189.5,
+    0.4985
    ],
    "total_80": [
     [
-     168.0202,
-     213.7066
+     166.0373,
+     212.8298
     ],
     0.8
    ]
@@ -158715,25 +158864,25 @@
   "hora": "11:35",
   "casa": "Zhejiang Guangsha",
   "fora": "Qingdao",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5637,
+   "vencedor": 0.5716,
    "pontos": [
-    88.9397,
-    86.8554
+    89.3349,
+    86.9925
    ],
    "handicap": [
     2.5,
-    0.4872
+    0.4952
    ],
    "total": [
-    175.5,
-    0.5066
+    176.5,
+    0.4962
    ],
    "total_80": [
     [
-     152.9518,
-     198.6383
+     152.9311,
+     199.7237
     ],
     0.8
    ]
@@ -158749,25 +158898,25 @@
   "hora": "15:00",
   "casa": "Rilski Sportist",
   "fora": "Minyor",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.9216,
+   "vencedor": 0.9214,
    "pontos": [
-    106.0507,
-    87.476
+    106.0347,
+    87.4734
    ],
    "handicap": [
     18.5,
-    0.5023
+    0.5019
    ],
    "total": [
     193.5,
-    0.5006
+    0.5002
    ],
    "total_80": [
     [
-     169.016,
-     218.0373
+     168.9966,
+     218.0197
     ],
     0.8
    ]
@@ -158783,25 +158932,25 @@
   "hora": "16:00",
   "casa": "Radnicki Gorazde",
   "fora": "Zrinjski Mostar",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3792,
+   "vencedor": 0.3935,
    "pontos": [
-    82.8476,
-    86.5273
+    82.8943,
+    86.2863
    ],
    "handicap": [
     -3.5,
-    0.494
+    0.5034
    ],
    "total": [
     169.5,
-    0.4971
+    0.4925
    ],
    "total_80": [
     [
-     147.4395,
-     191.3101
+     147.4143,
+     190.947
     ],
     0.8
    ]
@@ -158817,25 +158966,25 @@
   "hora": "16:00",
   "casa": "Bursaspor",
   "fora": "Petkim Spor",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5198,
+   "vencedor": 0.5207,
    "pontos": [
-    82.1024,
-    81.5429
+    82.0039,
+    81.4204
    ],
    "handicap": [
     0.5,
-    0.5021
+    0.503
    ],
    "total": [
     163.5,
-    0.5035
+    0.4982
    ],
    "total_80": [
     [
-     142.3121,
-     184.9786
+     142.2823,
+     184.5663
     ],
     0.8
    ]
@@ -158851,12 +159000,12 @@
   "hora": "16:00",
   "casa": "Arges Pitesti",
   "fora": "Rapid Bucuresti",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5293,
+   "vencedor": 0.5294,
    "pontos": [
-    89.0398,
-    88.0907
+    89.0393,
+    88.0895
    ],
    "handicap": [
     0.5,
@@ -158864,12 +159013,12 @@
    ],
    "total": [
     177.5,
-    0.4921
+    0.492
    ],
    "total_80": [
     [
-     153.2667,
-     200.9945
+     153.2643,
+     200.9932
     ],
     0.8
    ]
@@ -158885,12 +159034,12 @@
   "hora": "16:00",
   "casa": "BC Steaua Bucuresti",
   "fora": "SCM Timisoara",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.4849,
    "pontos": [
-    82.7812,
-    83.2697
+    82.7852,
+    83.272
    ],
    "handicap": [
     -0.5,
@@ -158898,12 +159047,12 @@
    ],
    "total": [
     166.5,
-    0.4904
+    0.4905
    ],
    "total_80": [
     [
-     142.187,
-     189.9148
+     142.1927,
+     189.9216
     ],
     0.8
    ]
@@ -158919,25 +159068,25 @@
   "hora": "16:00",
   "casa": "CSM Oradea",
   "fora": "CSM Targu Mures",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6968,
+   "vencedor": 0.6966,
    "pontos": [
-    91.3417,
-    84.7008
+    91.3366,
+    84.7018
    ],
    "handicap": [
     6.5,
-    0.5044
+    0.5042
    ],
    "total": [
     176.5,
-    0.4902
+    0.4901
    ],
    "total_80": [
     [
-     152.1786,
-     199.9064
+     152.1739,
+     199.9028
     ],
     0.8
    ]
@@ -158953,25 +159102,25 @@
   "hora": "16:00",
   "casa": "CSU Sibiu",
   "fora": "Corona Brasov",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6619,
+   "vencedor": 0.6617,
    "pontos": [
-    95.5933,
-    90.2105
+    95.586,
+    90.2079
    ],
    "handicap": [
     5.5,
-    0.4964
+    0.4962
    ],
    "total": [
     185.5,
-    0.5065
+    0.5063
    ],
    "total_80": [
     [
-     161.9399,
-     209.6677
+     161.9295,
+     209.6584
     ],
     0.8
    ]
@@ -158987,16 +159136,16 @@
   "hora": "16:00",
   "casa": "Dinamo Bucharest",
   "fora": "Municipal Galati",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.9375,
+   "vencedor": 0.9374,
    "pontos": [
-    94.6906,
-    74.9107
+    94.6855,
+    74.919
    ],
    "handicap": [
     19.5,
-    0.5087
+    0.5082
    ],
    "total": [
     169.5,
@@ -159004,8 +159153,8 @@
    ],
    "total_80": [
     [
-     145.7374,
-     193.4652
+     145.7401,
+     193.4689
     ],
     0.8
    ]
@@ -159021,25 +159170,25 @@
   "hora": "16:00",
   "casa": "Petrolul Ploiesti",
   "fora": "SCM Craiova",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2743,
+   "vencedor": 0.2745,
    "pontos": [
-    85.4196,
-    93.1545
+    85.4211,
+    93.1482
    ],
    "handicap": [
     -7.5,
-    0.4927
+    0.493
    ],
    "total": [
     178.5,
-    0.5016
+    0.5015
    ],
    "total_80": [
     [
-     154.7102,
-     202.438
+     154.7049,
+     202.4338
     ],
     0.8
    ]
@@ -159055,12 +159204,12 @@
   "hora": "16:00",
   "casa": "Valcea",
   "fora": "Voluntari",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.5658,
    "pontos": [
-    84.7704,
-    82.6358
+    84.7736,
+    82.6384
    ],
    "handicap": [
     2.5,
@@ -159068,12 +159217,12 @@
    ],
    "total": [
     167.5,
-    0.498
+    0.4981
    ],
    "total_80": [
     [
-     143.5423,
-     191.2701
+     143.5476,
+     191.2764
     ],
     0.8
    ]
@@ -159089,25 +159238,25 @@
   "hora": "17:00",
   "casa": "SC Derby",
   "fora": "Zadar",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4416,
+   "vencedor": 0.4469,
    "pontos": [
-    79.6768,
-    81.226
+    79.9741,
+    81.3773
    ],
    "handicap": [
     -1.5,
-    0.4981
+    0.5037
    ],
    "total": [
-    160.5,
-    0.5101
+    161.5,
+    0.4963
    ],
    "total_80": [
     [
-     140.4149,
-     181.3907
+     140.8519,
+     181.8509
     ],
     0.8
    ]
@@ -159123,16 +159272,16 @@
   "hora": "17:00",
   "casa": "Dubrovnik",
   "fora": "Dinamo Zagreb",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.5366,
    "pontos": [
-    81.4689,
-    80.2727
+    81.4692,
+    80.2742
    ],
    "handicap": [
     1.5,
-    0.4907
+    0.4906
    ],
    "total": [
     161.5,
@@ -159140,8 +159289,8 @@
    ],
    "total_80": [
     [
-     141.7496,
-     181.7336
+     141.7511,
+     181.7358
     ],
     0.8
    ]
@@ -159157,25 +159306,25 @@
   "hora": "17:00",
   "casa": "Kvarner",
   "fora": "Split",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3949,
+   "vencedor": 0.395,
    "pontos": [
-    82.8226,
-    86.2893
+    82.822,
+    86.2856
    ],
    "handicap": [
     -3.5,
-    0.501
+    0.5011
    ],
    "total": [
     169.5,
-    0.4901
+    0.49
    ],
    "total_80": [
     [
-     149.1198,
-     189.1039
+     149.1153,
+     189.1
     ],
     0.8
    ]
@@ -159191,25 +159340,25 @@
   "hora": "17:00",
   "casa": "Primorje",
   "fora": "Vukovi Zeta",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7854,
+   "vencedor": 0.7885,
    "pontos": [
-    90.3828,
-    78.4893
+    90.6566,
+    78.4108
    ],
    "handicap": [
-    11.5,
-    0.5104
+    12.5,
+    0.4934
    ],
    "total": [
-    168.5,
-    0.5084
+    169.5,
+    0.4906
    ],
    "total_80": [
     [
-     146.2432,
-     191.5008
+     145.5558,
+     192.5792
     ],
     0.8
    ]
@@ -159225,25 +159374,25 @@
   "hora": "17:00",
   "casa": "Tivat",
   "fora": "Lim Berane",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.9503,
+   "vencedor": 0.932,
    "pontos": [
-    102.5729,
-    77.7779
+    99.337,
+    76.5595
    ],
    "handicap": [
-    24.5,
-    0.5078
+    22.5,
+    0.5072
    ],
    "total": [
-    180.5,
-    0.4966
+    175.5,
+    0.5086
    ],
    "total_80": [
     [
-     157.722,
-     202.9796
+     152.3848,
+     199.4082
     ],
     0.8
    ]
@@ -159259,25 +159408,25 @@
   "hora": "17:00",
   "casa": "Borac Zemun",
   "fora": "Radnicki",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7474,
+   "vencedor": 0.731,
    "pontos": [
-    91.8383,
-    83.6034
+    91.675,
+    83.9461
    ],
    "handicap": [
-    8.5,
-    0.4914
+    7.5,
+    0.5073
    ],
    "total": [
     175.5,
-    0.4986
+    0.5029
    ],
    "total_80": [
     [
-     153.738,
-     197.1454
+     154.013,
+     197.2292
     ],
     0.8
    ]
@@ -159293,25 +159442,25 @@
   "hora": "17:00",
   "casa": "Kolubara",
   "fora": "Mladost Zemun",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6037,
+   "vencedor": 0.5861,
    "pontos": [
-    84.2326,
-    80.9839
+    84.0417,
+    81.312
    ],
    "handicap": [
-    3.5,
-    0.4919
+    2.5,
+    0.5073
    ],
    "total": [
     165.5,
-    0.4933
+    0.4965
    ],
    "total_80": [
     [
-     143.5128,
-     186.9201
+     143.7456,
+     186.9618
     ],
     0.8
    ]
@@ -159327,25 +159476,25 @@
   "hora": "17:30",
   "casa": "Zabok",
   "fora": "Cibona",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.195,
+   "vencedor": 0.1953,
    "pontos": [
-    73.6837,
-    84.861
+    73.6894,
+    84.8582
    ],
    "handicap": [
     -11.5,
-    0.5099
+    0.5102
    ],
    "total": [
     158.5,
-    0.5011
+    0.5012
    ],
    "total_80": [
     [
-     138.5526,
-     178.5367
+     138.5552,
+     178.5399
     ],
     0.8
    ]
@@ -159361,25 +159510,25 @@
   "hora": "17:30",
   "casa": "Chalon/Saône",
   "fora": "Lyon-Villeurbanne",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6455,
+   "vencedor": 0.6607,
    "pontos": [
-    92.1196,
-    87.2607
+    91.9365,
+    86.6103
    ],
    "handicap": [
-    4.5,
-    0.511
+    5.5,
+    0.4946
    ],
    "total": [
-    179.5,
-    0.4972
+    178.5,
+    0.5011
    ],
    "total_80": [
     [
-     157.144,
-     201.6165
+     156.3326,
+     200.761
     ],
     0.8
    ]
@@ -159395,12 +159544,12 @@
   "hora": "17:55",
   "casa": "Bnei Herzliya",
   "fora": "Hapoel Holon",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.4926,
    "pontos": [
-    86.5349,
-    86.7848
+    86.6261,
+    86.8762
    ],
    "handicap": [
     -0.5,
@@ -159408,12 +159557,12 @@
    ],
    "total": [
     173.5,
-    0.4965
+    0.5
    ],
    "total_80": [
     [
-     146.8644,
-     199.775
+     146.8666,
+     200.138
     ],
     0.8
    ]
@@ -159429,16 +159578,16 @@
   "hora": "18:00",
   "casa": "Team FOG Naestved",
   "fora": "Vaerlose",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.9744,
+   "vencedor": 0.9743,
    "pontos": [
-    100.0138,
-    71.2934
+    100.0031,
+    71.3045
    ],
    "handicap": [
     28.5,
-    0.506
+    0.5054
    ],
    "total": [
     171.5,
@@ -159447,7 +159596,7 @@
    "total_80": [
     [
      148.4789,
-     194.1356
+     194.1364
     ],
     0.8
    ]
@@ -159501,25 +159650,25 @@
   "hora": "18:05",
   "casa": "Maccabi Ashdod",
   "fora": "Maccabi Rishon",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.452,
+   "vencedor": 0.4516,
    "pontos": [
-    74.8645,
-    76.4882
+    74.9599,
+    76.5896
    ],
    "handicap": [
     -1.5,
-    0.4963
+    0.4961
    ],
    "total": [
     151.5,
-    0.4972
+    0.501
    ],
    "total_80": [
     [
-     124.8973,
-     177.8079
+     124.9138,
+     178.1852
     ],
     0.8
    ]
@@ -159535,25 +159684,25 @@
   "hora": "18:15",
   "casa": "Maccabi Ironi Ramat Gan",
   "fora": "Hapoel Beer Sheva",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5217,
+   "vencedor": 0.5216,
    "pontos": [
-    87.0381,
-    86.3046
+    87.2034,
+    86.4787
    ],
    "handicap": [
     0.5,
-    0.5069
+    0.5067
    ],
    "total": [
     173.5,
-    0.497
+    0.5035
    ],
    "total_80": [
     [
-     146.8873,
-     199.7979
+     147.0464,
+     200.3177
     ],
     0.8
    ]
@@ -159607,25 +159756,25 @@
   "hora": "19:00",
   "casa": "Bayern",
   "fora": "Ludwigsburg",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8929,
+   "vencedor": 0.8778,
    "pontos": [
-    89.6424,
-    72.0254
+    89.161,
+    72.5927
    ],
    "handicap": [
-    17.5,
-    0.5033
+    16.5,
+    0.5019
    ],
    "total": [
     161.5,
-    0.5041
+    0.5062
    ],
    "total_80": [
     [
-     140.8527,
-     182.4828
+     140.6783,
+     182.8289
     ],
     0.8
    ]
@@ -159641,26 +159790,26 @@
   "hora": "19:00",
   "casa": "Minnesota Wild",
   "fora": "Vegas Golden Knights",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5961,
+   "vencedor": 0.5968,
    "60min": [
-    0.4639,
-    0.254,
-    0.2821
+    0.4647,
+    0.2538,
+    0.2815
    ],
    "golos": [
-    2.9539,
-    2.3895
+    2.9565,
+    2.3879
    ],
-   "prolongamento": 0.254,
+   "prolongamento": 0.2538,
    "total": [
     5.5,
-    0.4032
+    0.4034
    ],
    "puck_casa": [
     -1.5,
-    0.3537
+    0.3544
    ],
    "ambas": 0.836
   },
@@ -159675,16 +159824,16 @@
   "hora": "19:15",
   "casa": "Dubrava",
   "fora": "Virtus Zagreb",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.646,
+   "vencedor": 0.6459,
    "pontos": [
-    83.6071,
-    78.7363
+    83.6065,
+    78.7382
    ],
    "handicap": [
     4.5,
-    0.5114
+    0.5113
    ],
    "total": [
     162.5,
@@ -159692,8 +159841,8 @@
    ],
    "total_80": [
     [
-     142.3513,
-     182.3354
+     142.3523,
+     182.3371
     ],
     0.8
    ]
@@ -159709,25 +159858,25 @@
   "hora": "19:15",
   "casa": "Alftanes",
   "fora": "Stjarnan",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6799,
+   "vencedor": 0.6798,
    "pontos": [
-    104.2621,
-    98.3437
+    104.253,
+    98.3376
    ],
    "handicap": [
     5.5,
-    0.5132
+    0.5131
    ],
    "total": [
     202.5,
-    0.5023
+    0.502
    ],
    "total_80": [
     [
-     179.2207,
-     225.991
+     179.2046,
+     225.9766
     ],
     0.8
    ]
@@ -159743,25 +159892,25 @@
   "hora": "19:15",
   "casa": "KR Basket",
   "fora": "Valur",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8151,
+   "vencedor": 0.815,
    "pontos": [
-    91.8582,
-    80.5012
+    91.8614,
+    80.5121
    ],
    "handicap": [
     11.5,
-    0.4955
+    0.4952
    ],
    "total": [
     172.5,
-    0.4969
+    0.4972
    ],
    "total_80": [
     [
-     148.9742,
-     195.7445
+     148.9875,
+     195.7595
     ],
     0.8
    ]
@@ -159815,25 +159964,25 @@
   "hora": "22:30",
   "casa": "UNIFACISA",
   "fora": "Basquete Cearense",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.9697,
+   "vencedor": 0.9696,
    "pontos": [
-    87.5993,
-    64.3518
+    87.5949,
+    64.3616
    ],
    "handicap": [
     23.5,
-    0.4919
+    0.4914
    ],
    "total": [
     151.5,
-    0.5109
+    0.5111
    ],
    "total_80": [
     [
-     130.8835,
-     173.0189
+     130.8885,
+     173.0245
     ],
     0.8
    ]
@@ -159849,25 +159998,25 @@
   "hora": null,
   "casa": "CD Póvoa ESC Online",
   "fora": "Esgueira Aveiro OLI",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7738,
+   "vencedor": 0.7737,
    "pontos": [
-    85.6975,
-    75.9211
+    85.7009,
+    75.9279
    ],
    "handicap": [
     9.5,
-    0.5085
+    0.5084
    ],
    "total": [
     161.5,
-    0.5027
+    0.503
    ],
    "total_80": [
     [
-     139.5325,
-     183.7047
+     139.5412,
+     183.7163
     ],
     0.8
    ]
@@ -159883,25 +160032,25 @@
   "hora": null,
   "casa": "FC Porto",
   "fora": "Queluz O Nosso Prego",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8796,
+   "vencedor": 0.8795,
    "pontos": [
-    94.9575,
+    94.9495,
     79.6976
    ],
    "handicap": [
     15.5,
-    0.4926
+    0.4924
    ],
    "total": [
     174.5,
-    0.5036
+    0.5034
    ],
    "total_80": [
     [
-     152.5691,
-     196.7413
+     152.5596,
+     196.7347
     ],
     0.8
    ]
@@ -159917,16 +160066,16 @@
   "hora": null,
   "casa": "SC Braga",
   "fora": "Ovarense GAVEX",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4362,
+   "vencedor": 0.4363,
    "pontos": [
-    82.6794,
-    84.7686
+    82.6822,
+    84.7673
    ],
    "handicap": [
     -2.5,
-    0.5126
+    0.5127
    ],
    "total": [
     167.5,
@@ -159934,8 +160083,8 @@
    ],
    "total_80": [
     [
-     145.3618,
-     189.5341
+     145.362,
+     189.537
     ],
     0.8
    ]
@@ -159951,28 +160100,28 @@
   "hora": "00:00",
   "casa": "Buffalo Sabres",
   "fora": "Detroit Red Wings",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7041,
+   "vencedor": 0.7047,
    "60min": [
-    0.5848,
-    0.2293,
-    0.1859
+    0.5854,
+    0.2291,
+    0.1855
    ],
    "golos": [
-    3.2549,
-    1.9995
+    3.2571,
+    1.998
    ],
-   "prolongamento": 0.2293,
+   "prolongamento": 0.2291,
    "total": [
     5.5,
-    0.3891
+    0.3893
    ],
    "puck_casa": [
     -1.5,
-    0.467
+    0.4677
    ],
-   "ambas": 0.804
+   "ambas": 0.8039
   },
   "estado": "pendente",
   "resultado": null
@@ -159985,28 +160134,28 @@
   "hora": "00:00",
   "casa": "Carolina Hurricanes",
   "fora": "Tampa Bay Lightning",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8056,
+   "vencedor": 0.8096,
    "60min": [
-    0.7119,
-    0.18,
-    0.1081
+    0.7173,
+    0.1774,
+    0.1053
    ],
    "golos": [
-    3.712,
-    1.6724
+    3.7391,
+    1.6619
    ],
-   "prolongamento": 0.18,
+   "prolongamento": 0.1774,
    "total": [
     5.5,
-    0.4184
+    0.4218
    ],
    "puck_casa": [
     -1.5,
-    0.6003
+    0.6064
    ],
-   "ambas": 0.7648
+   "ambas": 0.7635
   },
   "estado": "pendente",
   "resultado": null
@@ -160019,28 +160168,28 @@
   "hora": "00:00",
   "casa": "Florida Panthers",
   "fora": "Nashville Predators",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5721,
+   "vencedor": 0.5776,
    "60min": [
-    0.4364,
-    0.2608,
-    0.3028
+    0.4423,
+    0.2599,
+    0.2978
    ],
    "golos": [
-    2.8133,
-    2.4016
+    2.8344,
+    2.3891
    ],
-   "prolongamento": 0.2608,
+   "prolongamento": 0.2599,
    "total": [
     5.5,
-    0.379
+    0.3807
    ],
    "puck_casa": [
     -1.5,
-    0.3275
+    0.3329
    ],
-   "ambas": 0.8286
+   "ambas": 0.8288
   },
   "estado": "pendente",
   "resultado": null
@@ -160053,28 +160202,28 @@
   "hora": "00:00",
   "casa": "Washington Capitals",
   "fora": "Edmonton Oilers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4303,
+   "vencedor": 0.4308,
    "60min": [
-    0.2973,
-    0.2555,
-    0.4472
+    0.2978,
+    0.2556,
+    0.4466
    ],
    "golos": [
-    2.4607,
-    2.9063
+    2.4627,
+    2.9048
    ],
-   "prolongamento": 0.2555,
+   "prolongamento": 0.2556,
    "total": [
     5.5,
     0.4074
    ],
    "puck_casa": [
     -1.5,
-    0.2105
+    0.2109
    ],
-   "ambas": 0.8396
+   "ambas": 0.8397
   },
   "estado": "pendente",
   "resultado": null
@@ -160087,25 +160236,25 @@
   "hora": "00:30",
   "casa": "Toronto Raptors",
   "fora": "New Orleans Pelicans",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6792,
+   "vencedor": 0.681,
    "pontos": [
-    118.8519,
-    111.545
+    118.8321,
+    111.4673
    ],
    "handicap": [
     7.5,
-    0.4951
+    0.4966
    ],
    "total": [
     230.5,
-    0.4979
+    0.496
    ],
    "total_80": [
     [
-     204.7565,
-     256.0373
+     204.7676,
+     255.8311
     ],
     0.8
    ]
@@ -160121,25 +160270,25 @@
   "hora": "01:00",
   "casa": "Boston Celtics",
   "fora": "Cleveland Cavaliers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7524,
+   "vencedor": 0.7526,
    "pontos": [
-    117.4288,
-    106.72
+    117.4219,
+    106.7339
    ],
    "handicap": [
     10.5,
-    0.5053
+    0.5048
    ],
    "total": [
     224.5,
-    0.493
+    0.4931
    ],
    "total_80": [
     [
-     198.5084,
-     249.7892
+     198.6241,
+     249.6875
     ],
     0.8
    ]
@@ -160155,28 +160304,28 @@
   "hora": "01:00",
   "casa": "Winnipeg Jets",
   "fora": "San Jose Sharks",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7831,
+   "vencedor": 0.7837,
    "60min": [
-    0.6868,
-    0.185,
-    0.1282
+    0.6876,
+    0.1847,
+    0.1278
    ],
    "golos": [
-    3.8212,
-    1.9102
+    3.8249,
+    1.9086
    ],
-   "prolongamento": 0.185,
+   "prolongamento": 0.1847,
    "total": [
     5.5,
-    0.4814
+    0.4819
    ],
    "puck_casa": [
     -1.5,
-    0.5775
+    0.5784
    ],
-   "ambas": 0.8092
+   "ambas": 0.8091
   },
   "estado": "pendente",
   "resultado": null
@@ -160189,25 +160338,25 @@
   "hora": "02:00",
   "casa": "Phoenix Suns",
   "fora": "Golden State Warriors",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5304,
+   "vencedor": 0.534,
    "pontos": [
-    112.8614,
-    111.6624
+    112.8465,
+    111.511
    ],
    "handicap": [
     1.5,
-    0.4924
+    0.4958
    ],
    "total": [
     224.5,
-    0.5005
+    0.4971
    ],
    "total_80": [
     [
-     198.8834,
-     250.1641
+     198.8257,
+     249.8892
     ],
     0.8
    ]
@@ -160223,28 +160372,28 @@
   "hora": "02:30",
   "casa": "Vancouver Canucks",
   "fora": "Los Angeles Kings",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2426,
+   "vencedor": 0.2431,
    "60min": [
-    0.1392,
-    0.1987,
-    0.6621
+    0.1395,
+    0.1989,
+    0.6616
    ],
    "golos": [
-    1.8942,
-    3.6055
+    1.8959,
+    3.604
    ],
-   "prolongamento": 0.1987,
+   "prolongamento": 0.1989,
    "total": [
     5.5,
     0.4376
    ],
    "puck_casa": [
     -1.5,
-    0.0899
+    0.0902
    ],
-   "ambas": 0.7997
+   "ambas": 0.7999
   },
   "estado": "pendente",
   "resultado": null
@@ -160257,25 +160406,25 @@
   "hora": "03:30",
   "casa": "Denver Nuggets",
   "fora": "Minnesota Timberwolves",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5128,
+   "vencedor": 0.5199,
    "pontos": [
-    116.3596,
-    115.856
+    116.365,
+    115.5846
    ],
    "handicap": [
     0.5,
-    0.5001
+    0.5071
    ],
    "total": [
-    232.5,
-    0.4943
+    231.5,
+    0.509
    ],
    "total_80": [
     [
-     206.5752,
-     257.856
+     206.4179,
+     257.4814
     ],
     0.8
    ]
@@ -160291,25 +160440,25 @@
   "hora": "08:30",
   "casa": "Sydney Kings",
   "fora": "Melbourne United",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6168,
+   "vencedor": 0.6155,
    "pontos": [
-    94.5698,
-    90.4492
+    94.5298,
+    90.4694
    ],
    "handicap": [
     4.5,
-    0.4891
+    0.4873
    ],
    "total": [
-    185.5,
-    0.49
+    184.5,
+    0.5104
    ],
    "total_80": [
     [
-     160.4193,
-     209.6188
+     160.5131,
+     209.4853
     ],
     0.8
    ]
@@ -160325,25 +160474,25 @@
   "hora": "10:00",
   "casa": "Anyang Jung Kwan Jang Red Boosters",
   "fora": "Changwon LG Sakers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5799,
+   "vencedor": 0.5844,
    "pontos": [
-    79.1044,
-    76.6647
+    78.9957,
+    76.4309
    ],
    "handicap": [
     2.5,
-    0.498
+    0.5021
    ],
    "total": [
     155.5,
-    0.5059
+    0.4984
    ],
    "total_80": [
     [
-     132.479,
-     179.0591
+     132.2016,
+     178.6515
     ],
     0.8
    ]
@@ -160359,25 +160508,25 @@
   "hora": "11:35",
   "casa": "Jiangsu Dragons",
   "fora": "Xinjiang",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5214,
+   "vencedor": 0.5239,
    "pontos": [
-    83.9431,
-    83.2449
+    83.8592,
+    83.0817
    ],
    "handicap": [
     0.5,
-    0.5061
+    0.5085
    ],
    "total": [
-    167.5,
-    0.493
+    166.5,
+    0.5096
    ],
    "total_80": [
     [
-     144.3447,
-     190.0312
+     143.5446,
+     190.3372
     ],
     0.8
    ]
@@ -160393,25 +160542,25 @@
   "hora": "11:35",
   "casa": "Shenzhen",
   "fora": "Ningbo Rockets",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.7648,
    "pontos": [
-    91.3065,
-    81.9317
+    91.2533,
+    81.8846
    ],
    "handicap": [
     9.5,
-    0.4962
+    0.496
    ],
    "total": [
     173.5,
-    0.4941
+    0.4921
    ],
    "total_80": [
     [
-     150.3949,
-     196.0814
+     149.7415,
+     196.5341
     ],
     0.8
    ]
@@ -160427,16 +160576,16 @@
   "hora": "12:00",
   "casa": "CSKA Sofia",
   "fora": "Beroe",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3707,
+   "vencedor": 0.371,
    "pontos": [
-    84.8359,
-    89.1665
+    84.8412,
+    89.1601
    ],
    "handicap": [
     -4.5,
-    0.5052
+    0.5055
    ],
    "total": [
     174.5,
@@ -160444,8 +160593,8 @@
    ],
    "total_80": [
     [
-     149.4917,
-     198.513
+     149.4898,
+     198.5128
     ],
     0.8
    ]
@@ -160461,25 +160610,25 @@
   "hora": "12:00",
   "casa": "Iverioni",
   "fora": "Batumi",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3555,
+   "vencedor": 0.3554,
    "pontos": [
-    81.7438,
-    87.1283
+    82.2307,
+    87.5785
    ],
    "handicap": [
     -5.5,
-    0.5032
+    0.5042
    ],
    "total": [
-    168.5,
-    0.5088
+    169.5,
+    0.5073
    ],
    "total_80": [
     [
-     147.2211,
-     190.5231
+     148.2785,
+     191.3398
     ],
     0.8
    ]
@@ -160495,25 +160644,25 @@
   "hora": "14:00",
   "casa": "Paulistano",
   "fora": "Ceisc/União Corinthians",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.6397,
    "pontos": [
-    76.9826,
-    72.5511
+    76.9849,
+    72.5548
    ],
    "handicap": [
     4.5,
-    0.4978
+    0.4977
    ],
    "total": [
     149.5,
-    0.5008
+    0.501
    ],
    "total_80": [
     [
-     128.466,
-     170.6014
+     128.4716,
+     170.6077
     ],
     0.8
    ]
@@ -160529,25 +160678,25 @@
   "hora": "16:00",
   "casa": "Cherno More",
   "fora": "Botev Academic",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8383,
+   "vencedor": 0.838,
    "pontos": [
-    87.7183,
-    74.7648
+    87.7175,
+    74.7733
    ],
    "handicap": [
     12.5,
-    0.5138
+    0.5135
    ],
    "total": [
     162.5,
-    0.4996
+    0.4998
    ],
    "total_80": [
     [
-     137.9725,
-     186.9938
+     137.9792,
+     187.0023
     ],
     0.8
    ]
@@ -160563,16 +160712,16 @@
   "hora": "16:00",
   "casa": "Lok. Plovdiv",
   "fora": "Levski",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.9656,
+   "vencedor": 0.9655,
    "pontos": [
-    98.3529,
-    74.4745
+    98.3441,
+    74.4838
    ],
    "handicap": [
     23.5,
-    0.5115
+    0.511
    ],
    "total": [
     172.5,
@@ -160580,8 +160729,8 @@
    ],
    "total_80": [
     [
-     148.3167,
-     197.338
+     148.3164,
+     197.3394
     ],
     0.8
    ]
@@ -160597,25 +160746,25 @@
   "hora": "16:00",
   "casa": "Polytechnica",
   "fora": "Botev 2012",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2703,
+   "vencedor": 0.2706,
    "pontos": [
-    81.4627,
-    89.4922
+    81.4704,
+    89.4879
    ],
    "handicap": [
     -8.5,
-    0.5143
+    0.5147
    ],
    "total": [
     170.5,
-    0.5095
+    0.5096
    ],
    "total_80": [
     [
-     146.4442,
-     195.4655
+     146.4467,
+     195.4697
     ],
     0.8
    ]
@@ -160631,16 +160780,16 @@
   "hora": "16:30",
   "casa": "Spartak Pleven",
   "fora": "Yambol",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.9816,
+   "vencedor": 0.9815,
    "pontos": [
-    99.2808,
-    71.8878
+    99.2678,
+    71.9025
    ],
    "handicap": [
     27.5,
-    0.4967
+    0.4959
    ],
    "total": [
     171.5,
@@ -160648,8 +160797,8 @@
    ],
    "total_80": [
     [
-     146.6579,
-     195.6792
+     146.6588,
+     195.6818
     ],
     0.8
    ]
@@ -160665,12 +160814,12 @@
   "hora": "16:30",
   "casa": "Turk Telekom Ankara",
   "fora": "London Lions",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6147,
+   "vencedor": 0.6146,
    "pontos": [
-    78.9744,
-    75.3267
+    78.9819,
+    75.3357
    ],
    "handicap": [
     3.5,
@@ -160678,12 +160827,12 @@
    ],
    "total": [
     154.5,
-    0.4955
+    0.4958
    ],
    "total_80": [
     [
-     131.8735,
-     176.7287
+     131.8885,
+     176.7468
     ],
     0.8
    ]
@@ -160699,25 +160848,25 @@
   "hora": "17:00",
   "casa": "Mornar Bar",
   "fora": "Decic",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8408,
+   "vencedor": 0.8419,
    "pontos": [
-    93.6641,
-    78.652
+    94.203,
+    78.8899
    ],
    "handicap": [
     15.5,
-    0.4871
+    0.4951
    ],
    "total": [
-    172.5,
-    0.4958
+    173.5,
+    0.4911
    ],
    "total_80": [
     [
-     149.6873,
-     194.9449
+     149.5812,
+     196.6046
     ],
     0.8
    ]
@@ -160733,25 +160882,25 @@
   "hora": "17:30",
   "casa": "Trier",
   "fora": "Syntainics MBC",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5891,
+   "vencedor": 0.6052,
    "pontos": [
-    92.1171,
-    88.9227
+    91.9666,
+    88.1686
    ],
    "handicap": [
     3.5,
-    0.4914
+    0.5084
    ],
    "total": [
-    181.5,
-    0.4887
+    180.5,
+    0.4911
    ],
    "total_80": [
     [
-     160.2248,
-     201.8549
+     159.0598,
+     201.2104
     ],
     0.8
    ]
@@ -160767,25 +160916,25 @@
   "hora": "17:45",
   "casa": "Fenerbahce Tarfin Istanbul",
   "fora": "Panathinaikos AKTOR Athens",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6573,
+   "vencedor": 0.6572,
    "pontos": [
-    81.0083,
-    76.3239
+    81.0127,
+    76.3298
    ],
    "handicap": [
     4.5,
-    0.5064
+    0.5063
    ],
    "total": [
     157.5,
-    0.4966
+    0.4968
    ],
    "total_80": [
     [
-     132.3642,
-     182.3002
+     132.3742,
+     182.3109
     ],
     0.8
    ]
@@ -160801,25 +160950,25 @@
   "hora": "18:00",
   "casa": "Buducnost VOLI Podgorica",
   "fora": "Dolomiti Energia Trento",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7103,
+   "vencedor": 0.7101,
    "pontos": [
-    94.1477,
-    87.2139
+    94.1406,
+    87.2107
    ],
    "handicap": [
     6.5,
-    0.5138
+    0.5137
    ],
    "total": [
     181.5,
-    0.4968
+    0.4966
    ],
    "total_80": [
     [
-     158.934,
-     203.7892
+     158.9222,
+     203.7805
     ],
     0.8
    ]
@@ -160835,25 +160984,25 @@
   "hora": "18:00",
   "casa": "Legia",
   "fora": "Trefl Sopot",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7788,
+   "vencedor": 0.7777,
    "pontos": [
-    87.7664,
-    77.8965
+    87.5698,
+    77.6802
    ],
    "handicap": [
     9.5,
-    0.5115
+    0.512
    ],
    "total": [
     165.5,
-    0.5037
+    0.4943
    ],
    "total_80": [
     [
-     143.3532,
-     187.9725
+     143.0097,
+     187.4904
     ],
     0.8
    ]
@@ -160869,7 +161018,7 @@
   "hora": "18:00",
   "casa": "Penafiel",
   "fora": "Amarante",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
     0.5296,
@@ -160878,9 +161027,9 @@
    ],
    "golos": [
     1.5247,
-    0.8638
+    0.8639
    ],
-   "ambas": 0.451,
+   "ambas": 0.4511,
    "mais_1.5": 0.6876,
    "mais_2.5": 0.4273,
    "mais_3.5": 0.2189,
@@ -160891,9 +161040,9 @@
     0.18
    ],
    "mercado_1x2": [
-    0.4217,
-    0.2846,
-    0.2937
+    0.4197,
+    0.2864,
+    0.2938
    ]
   },
   "estado": "pendente",
@@ -160907,25 +161056,25 @@
   "hora": "18:04",
   "casa": "BC Luleå",
   "fora": "Umeå Basket",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8868,
+   "vencedor": 0.8867,
    "pontos": [
-    96.2356,
-    79.1414
+    96.231,
+    79.1443
    ],
    "handicap": [
     17.5,
-    0.4885
+    0.4883
    ],
    "total": [
     175.5,
-    0.4973
+    0.4972
    ],
    "total_80": [
     [
-     152.332,
-     198.4221
+     152.3299,
+     198.4208
     ],
     0.8
    ]
@@ -160941,25 +161090,25 @@
   "hora": "18:30",
   "casa": "Cosea JL Bourg-en-Bresse",
   "fora": "NINERS Chemnitz",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6277,
+   "vencedor": 0.6276,
    "pontos": [
-    86.381,
-    82.3053
+    86.3812,
+    82.3076
    ],
    "handicap": [
     4.5,
-    0.4865
+    0.4864
    ],
    "total": [
     168.5,
-    0.5042
+    0.5043
    ],
    "total_80": [
     [
-     146.2587,
-     191.1139
+     146.2596,
+     191.1179
     ],
     0.8
    ]
@@ -160975,25 +161124,25 @@
   "hora": "18:30",
   "casa": "PAOK Thessaloniki",
   "fora": "Bahcesehir College Istanbul",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4651,
+   "vencedor": 0.4652,
    "pontos": [
-    83.9202,
-    85.0172
+    83.9214,
+    85.015
    ],
    "handicap": [
     -1.5,
-    0.5128
+    0.513
    ],
    "total": [
     168.5,
-    0.51
+    0.5099
    ],
    "total_80": [
     [
-     146.5097,
-     191.365
+     146.5072,
+     191.3655
     ],
     0.8
    ]
@@ -161009,25 +161158,25 @@
   "hora": "19:00",
   "casa": "Wurzburg",
   "fora": "Jena",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7881,
+   "vencedor": 0.7846,
    "pontos": [
-    86.9526,
-    75.6068
+    86.8949,
+    75.679
    ],
    "handicap": [
     11.5,
-    0.4957
+    0.492
    ],
    "total": [
     162.5,
-    0.5015
+    0.5018
    ],
    "total_80": [
     [
-     141.7444,
-     183.3744
+     141.4985,
+     183.6491
     ],
     0.8
    ]
@@ -161043,12 +161192,12 @@
   "hora": "19:00",
   "casa": "Rostock Seawolves",
   "fora": "Baglietto Derthona Tortona",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.6044,
    "pontos": [
-    89.6828,
-    86.3702
+    89.6773,
+    86.3658
    ],
    "handicap": [
     3.5,
@@ -161056,12 +161205,12 @@
    ],
    "total": [
     176.5,
-    0.4898
+    0.4896
    ],
    "total_80": [
     [
-     153.6254,
-     198.4807
+     153.614,
+     198.4723
     ],
     0.8
    ]
@@ -161077,16 +161226,16 @@
   "hora": "19:00",
   "casa": "Umana Reyer Venice",
   "fora": "La Laguna Tenerife",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4822,
+   "vencedor": 0.4824,
    "pontos": [
-    85.5063,
-    86.0639
+    85.5094,
+    86.0614
    ],
    "handicap": [
     -0.5,
-    0.4982
+    0.4983
    ],
    "total": [
     171.5,
@@ -161094,8 +161243,8 @@
    ],
    "total_80": [
     [
-     149.1425,
-     193.9978
+     149.1417,
+     193.9999
     ],
     0.8
    ]
@@ -161111,25 +161260,25 @@
   "hora": "19:00",
   "casa": "Hapoel IBI Tel Aviv",
   "fora": "Maccabi Rapyd Tel Aviv",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7954,
+   "vencedor": 0.7953,
    "pontos": [
-    95.2474,
-    85.7045
+    95.2436,
+    85.704
    ],
    "handicap": [
     9.5,
-    0.5015
+    0.5014
    ],
    "total": [
     180.5,
-    0.5093
+    0.5092
    ],
    "total_80": [
     [
-     155.9839,
-     205.9199
+     155.9793,
+     205.916
     ],
     0.8
    ]
@@ -161145,25 +161294,25 @@
   "hora": "19:15",
   "casa": "IR Reykjavik",
   "fora": "Armann",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7305,
+   "vencedor": 0.7304,
    "pontos": [
-    99.3817,
-    91.6032
+    99.3768,
+    91.6038
    ],
    "handicap": [
     7.5,
-    0.5088
+    0.5086
    ],
    "total": [
     190.5,
-    0.5106
+    0.5105
    ],
    "total_80": [
     [
-     167.5997,
-     214.37
+     167.5946,
+     214.3666
     ],
     0.8
    ]
@@ -161179,25 +161328,25 @@
   "hora": "19:15",
   "casa": "Tindastoll",
   "fora": "Grindavik",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.6148,
    "pontos": [
-    91.945,
-    88.2486
+    91.9469,
+    88.2521
    ],
    "handicap": [
     3.5,
-    0.5062
+    0.5061
    ],
    "total": [
     180.5,
-    0.4933
+    0.4934
    ],
    "total_80": [
     [
-     156.8084,
-     203.5788
+     156.813,
+     203.585
     ],
     0.8
    ]
@@ -161213,25 +161362,25 @@
   "hora": "19:30",
   "casa": "Kids&Us Manresa",
   "fora": "Balkan Botevgrad",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8314,
+   "vencedor": 0.8312,
    "pontos": [
-    82.9079,
-    70.9003
+    82.9124,
+    70.915
    ],
    "handicap": [
-    12.5,
-    0.4843
+    11.5,
+    0.5159
    ],
    "total": [
     153.5,
-    0.507
+    0.5075
    ],
    "total_80": [
     [
-     131.3806,
-     176.2358
+     131.3983,
+     176.2565
     ],
     0.8
    ]
@@ -161247,25 +161396,25 @@
   "hora": "19:30",
   "casa": "Maxima Roma",
   "fora": "Siauliai Basketball",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8299,
+   "vencedor": 0.8296,
    "pontos": [
-    90.1169,
-    78.1847
+    90.1132,
+    78.1918
    ],
    "handicap": [
     11.5,
-    0.5138
+    0.5134
    ],
    "total": [
     168.5,
-    0.4955
+    0.4956
    ],
    "total_80": [
     [
-     145.874,
-     190.7292
+     145.8759,
+     190.7342
     ],
     0.8
    ]
@@ -161281,16 +161430,16 @@
   "hora": "19:30",
   "casa": "Kosner Baskonia Vitoria-Gasteiz",
   "fora": "Valencia Basket",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3312,
+   "vencedor": 0.3314,
    "pontos": [
-    87.5462,
-    92.5943
+    87.5465,
+    92.5903
    ],
    "handicap": [
     -5.5,
-    0.5156
+    0.5157
    ],
    "total": [
     180.5,
@@ -161298,8 +161447,8 @@
    ],
    "total_80": [
     [
-     155.1725,
-     205.1085
+     155.1684,
+     205.1051
     ],
     0.8
    ]
@@ -161315,25 +161464,25 @@
   "hora": "19:30",
   "casa": "Caledonia Gladiators",
   "fora": "Cheshire Phoenix",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2042,
+   "vencedor": 0.2043,
    "pontos": [
-    89.8367,
-    100.6631
+    89.8327,
+    100.6518
    ],
    "handicap": [
     -10.5,
-    0.4901
+    0.4903
    ],
    "total": [
     190.5,
-    0.5
+    0.4997
    ],
    "total_80": [
     [
-     166.3874,
-     214.6122
+     166.3715,
+     214.5976
     ],
     0.8
    ]
@@ -161349,16 +161498,16 @@
   "hora": "19:30",
   "casa": "Newcastle Eagles",
   "fora": "Surrey 89ers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.6761,
    "pontos": [
-    85.5762,
-    79.5934
+    85.5755,
+    79.5954
    ],
    "handicap": [
     5.5,
-    0.5147
+    0.5146
    ],
    "total": [
     165.5,
@@ -161366,8 +161515,8 @@
    ],
    "total_80": [
     [
-     141.0573,
-     189.282
+     141.0579,
+     189.2841
     ],
     0.8
    ]
@@ -161383,26 +161532,26 @@
   "hora": "19:30",
   "casa": "Hull",
   "fora": "Leeds",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
     0.3555,
-    0.3086,
-    0.3358
+    0.3083,
+    0.3362
    ],
    "golos": [
-    1.1898,
-    1.1496
+    1.1913,
+    1.152
    ],
-   "ambas": 0.4893,
-   "mais_1.5": 0.6921,
-   "mais_2.5": 0.4144,
-   "mais_3.5": 0.2087,
-   "dnb_casa": 0.5142,
+   "ambas": 0.4901,
+   "mais_1.5": 0.6929,
+   "mais_2.5": 0.4154,
+   "mais_3.5": 0.2095,
+   "dnb_casa": 0.5139,
    "intervalo": [
-    0.3022,
-    0.4578,
-    0.24
+    0.3024,
+    0.4573,
+    0.2403
    ]
   },
   "estado": "pendente",
@@ -161416,26 +161565,26 @@
   "hora": "19:30",
   "casa": "Tottenham",
   "fora": "Brighton",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.2725,
-    0.2987,
-    0.4289
+    0.2726,
+    0.2982,
+    0.4292
    ],
    "golos": [
-    1.0413,
-    1.3656
+    1.0435,
+    1.3686
    ],
-   "ambas": 0.4954,
-   "mais_1.5": 0.7066,
-   "mais_2.5": 0.4321,
-   "mais_3.5": 0.2227,
-   "dnb_casa": 0.3885,
+   "ambas": 0.4964,
+   "mais_1.5": 0.7077,
+   "mais_2.5": 0.4335,
+   "mais_3.5": 0.2238,
+   "dnb_casa": 0.3884,
    "intervalo": [
-    0.2516,
-    0.4539,
-    0.2945
+    0.252,
+    0.4533,
+    0.2948
    ]
   },
   "estado": "pendente",
@@ -161449,12 +161598,12 @@
   "hora": "19:45",
   "casa": "Partizan Mozzart Bet Belgrade",
   "fora": "Zalgiris Kaunas",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5825,
+   "vencedor": 0.5826,
    "pontos": [
-    84.7335,
-    82.3237
+    84.7352,
+    82.325
    ],
    "handicap": [
     2.5,
@@ -161462,12 +161611,12 @@
    ],
    "total": [
     167.5,
-    0.4909
+    0.491
    ],
    "total_80": [
     [
-     142.0892,
-     192.0252
+     142.0919,
+     192.0286
     ],
     0.8
    ]
@@ -161483,25 +161632,25 @@
   "hora": "20:00",
   "casa": "Real Madrid",
   "fora": "Dubai Basketball",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.6898,
    "pontos": [
-    93.0457,
-    87.3176
+    93.0433,
+    87.3167
    ],
    "handicap": [
     5.5,
-    0.5079
+    0.5078
    ],
    "total": [
     180.5,
-    0.4972
+    0.4971
    ],
    "total_80": [
     [
-     155.3954,
-     205.3314
+     155.3916,
+     205.3283
     ],
     0.8
    ]
@@ -161517,26 +161666,26 @@
   "hora": "20:15",
   "casa": "Everton",
   "fora": "Man City",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.2516,
-    0.2681,
-    0.4803
+    0.2509,
+    0.2674,
+    0.4817
    ],
    "golos": [
-    1.1442,
-    1.6537
+    1.1454,
+    1.66
    ],
-   "ambas": 0.5633,
-   "mais_1.5": 0.7807,
-   "mais_2.5": 0.53,
-   "mais_3.5": 0.3076,
-   "dnb_casa": 0.3437,
+   "ambas": 0.5644,
+   "mais_1.5": 0.7819,
+   "mais_2.5": 0.5318,
+   "mais_3.5": 0.3093,
+   "dnb_casa": 0.3425,
    "intervalo": [
-    0.25,
-    0.4159,
-    0.3341
+    0.2498,
+    0.4152,
+    0.335
    ]
   },
   "estado": "pendente",
@@ -161550,12 +161699,12 @@
   "hora": "21:00",
   "casa": "Pinheiros",
   "fora": "Sesi Franca",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4321,
+   "vencedor": 0.4322,
    "pontos": [
-    78.194,
-    80.3132
+    78.1951,
+    80.312
    ],
    "handicap": [
     -2.5,
@@ -161567,8 +161716,8 @@
    ],
    "total_80": [
     [
-     137.4394,
-     179.5748
+     137.439,
+     179.5751
     ],
     0.8
    ]
@@ -161584,25 +161733,25 @@
   "hora": "22:30",
   "casa": "Itatiaiuçu Cruzeiro Basquete",
   "fora": "Flamengo",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3446,
+   "vencedor": 0.3447,
    "pontos": [
-    81.8085,
-    86.7631
+    81.8069,
+    86.7582
    ],
    "handicap": [
     -4.5,
-    0.4854
+    0.4855
    ],
    "total": [
     168.5,
-    0.5017
+    0.5016
    ],
    "total_80": [
     [
-     147.5039,
-     189.6393
+     147.4971,
+     189.6332
     ],
     0.8
    ]
@@ -161618,25 +161767,25 @@
   "hora": "22:30",
   "casa": "Minas Storm",
   "fora": "Botafogo",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.9501,
+   "vencedor": 0.95,
    "pontos": [
-    93.0246,
-    72.6381
+    93.0176,
+    72.6405
    ],
    "handicap": [
     20.5,
-    0.4963
+    0.496
    ],
    "total": [
     165.5,
-    0.5039
+    0.5038
    ],
    "total_80": [
     [
-     144.595,
-     186.7303
+     144.5901,
+     186.7262
     ],
     0.8
    ]
@@ -161652,25 +161801,25 @@
   "hora": "22:30",
   "casa": "São José Basketball",
   "fora": "Pato Basquete",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6893,
+   "vencedor": 0.6892,
    "pontos": [
-    82.1172,
-    75.9974
+    82.1161,
+    75.9988
    ],
    "handicap": [
     6.5,
-    0.4878
+    0.4877
    ],
    "total": [
     158.5,
-    0.4906
+    0.4907
    ],
    "total_80": [
     [
-     137.0469,
-     179.1823
+     137.0468,
+     179.1829
     ],
     0.8
    ]
@@ -161686,25 +161835,25 @@
   "hora": "23:00",
   "casa": "Basket Osasco",
   "fora": "Bauru Basket",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.313,
+   "vencedor": 0.3131,
    "pontos": [
-    78.2857,
-    84.3255
+    78.2868,
+    84.3215
    ],
    "handicap": [
     -6.5,
-    0.5148
+    0.515
    ],
    "total": [
     162.5,
-    0.5027
+    0.5026
    ],
    "total_80": [
     [
-     141.5435,
-     183.6789
+     141.5402,
+     183.6763
     ],
     0.8
    ]
@@ -161720,25 +161869,25 @@
   "hora": "23:00",
   "casa": "Corinthians",
   "fora": "Caxias do Sul Basquete",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8373,
+   "vencedor": 0.8372,
    "pontos": [
-    81.1805,
-    68.996
+    81.1804,
+    69.0017
    ],
    "handicap": [
     12.5,
-    0.4898
+    0.4897
    ],
    "total": [
     150.5,
-    0.4922
+    0.4923
    ],
    "total_80": [
     [
-     129.1089,
-     171.2442
+     129.1141,
+     171.2501
     ],
     0.8
    ]
@@ -161754,25 +161903,25 @@
   "hora": "23:00",
   "casa": "Mogi Basquete",
   "fora": "CAIXA/Brasília Basquete",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7788,
+   "vencedor": 0.7787,
    "pontos": [
-    82.1224,
-    72.6063
+    82.1213,
+    72.609
    ],
    "handicap": [
     9.5,
-    0.5005
+    0.5004
    ],
    "total": [
     154.5,
-    0.5055
+    0.5056
    ],
    "total_80": [
     [
-     133.6609,
-     175.7963
+     133.6623,
+     175.7983
     ],
     0.8
    ]
@@ -161788,25 +161937,25 @@
   "hora": null,
   "casa": "Sporting CP",
   "fora": "SL Benfica",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3875,
+   "vencedor": 0.3876,
    "pontos": [
-    79.0763,
-    82.7954
+    79.0822,
+    82.7958
    ],
    "handicap": [
     -3.5,
-    0.4933
+    0.4934
    ],
    "total": [
     161.5,
-    0.5086
+    0.5087
    ],
    "total_80": [
     [
-     139.7856,
-     183.9578
+     139.7905,
+     183.9656
     ],
     0.8
    ]
@@ -161822,25 +161971,25 @@
   "hora": null,
   "casa": "UD Oliveirense",
   "fora": "Portimonense SC",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.9129,
+   "vencedor": 0.9127,
    "pontos": [
-    96.4499,
-    78.7715
+    96.4398,
+    78.7745
    ],
    "handicap": [
     17.5,
-    0.5055
+    0.5051
    ],
    "total": [
     175.5,
-    0.4936
+    0.4934
    ],
    "total_80": [
     [
-     153.1353,
-     197.3075
+     153.1268,
+     197.3018
     ],
     0.8
    ]
@@ -161856,25 +162005,25 @@
   "hora": "00:00",
   "casa": "Atlanta Hawks",
   "fora": "Chicago Bulls",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6587,
+   "vencedor": 0.654,
    "pontos": [
-    121.9862,
-    115.5648
+    121.8496,
+    115.6499
    ],
    "handicap": [
     6.5,
-    0.498
+    0.4923
    ],
    "total": [
     237.5,
-    0.501
+    0.5
    ],
    "total_80": [
     [
-     211.9106,
-     263.1914
+     211.9678,
+     263.0313
     ],
     0.8
    ]
@@ -161890,25 +162039,25 @@
   "hora": "00:00",
   "casa": "Charlotte Hornets",
   "fora": "Orlando Magic",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4884,
+   "vencedor": 0.4938,
    "pontos": [
-    106.9751,
-    107.4298
+    107.044,
+    107.2866
    ],
    "handicap": [
     -0.5,
-    0.5012
+    0.5066
    ],
    "total": [
     214.5,
-    0.4981
+    0.4966
    ],
    "total_80": [
     [
-     188.7645,
-     240.0453
+     188.7989,
+     239.8624
     ],
     0.8
    ]
@@ -161924,25 +162073,25 @@
   "hora": "00:00",
   "casa": "Indiana Pacers",
   "fora": "LA Clippers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5872,
+   "vencedor": 0.5888,
    "pontos": [
-    114.8955,
-    111.4354
+    114.9115,
+    111.3974
    ],
    "handicap": [
     3.5,
-    0.499
+    0.5004
    ],
    "total": [
     226.5,
-    0.4966
+    0.4962
    ],
    "total_80": [
     [
-     200.6905,
-     251.9713
+     200.7771,
+     251.8406
     ],
     0.8
    ]
@@ -161958,28 +162107,28 @@
   "hora": "00:00",
   "casa": "Montreal Canadiens",
   "fora": "Columbus Blue Jackets",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6757,
+   "vencedor": 0.6761,
    "60min": [
-    0.5488,
-    0.2438,
-    0.2075
+    0.5494,
+    0.2436,
+    0.2071
    ],
    "golos": [
-    3.0562,
-    2.0099
+    3.0582,
+    2.0087
    ],
-   "prolongamento": 0.2438,
+   "prolongamento": 0.2436,
    "total": [
     5.5,
-    0.3531
+    0.3533
    ],
    "puck_casa": [
     -1.5,
-    0.4296
+    0.4302
    ],
-   "ambas": 0.7964
+   "ambas": 0.7963
   },
   "estado": "pendente",
   "resultado": null
@@ -161992,26 +162141,26 @@
   "hora": "00:00",
   "casa": "New York Rangers",
   "fora": "Detroit Red Wings",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5437,
+   "vencedor": 0.5442,
    "60min": [
-    0.4027,
-    0.271,
-    0.3264
+    0.4032,
+    0.2709,
+    0.3259
    ],
    "golos": [
-    2.6011,
-    2.3666
+    2.6028,
+    2.3653
    ],
-   "prolongamento": 0.271,
+   "prolongamento": 0.2709,
    "total": [
     4.5,
     0.5991
    ],
    "puck_casa": [
     -1.5,
-    0.2953
+    0.2957
    ],
    "ambas": 0.81
   },
@@ -162026,28 +162175,28 @@
   "hora": "00:00",
   "casa": "Ottawa Senators",
   "fora": "Dallas Stars",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.601,
+   "vencedor": 0.6016,
    "60min": [
-    0.4631,
-    0.2651,
-    0.2719
+    0.4637,
+    0.2649,
+    0.2714
    ],
    "golos": [
-    2.758,
-    2.1848
+    2.7601,
+    2.1835
    ],
-   "prolongamento": 0.2651,
+   "prolongamento": 0.2649,
    "total": [
     4.5,
-    0.5942
+    0.5943
    ],
    "puck_casa": [
     -1.5,
-    0.3484
+    0.3489
    ],
-   "ambas": 0.8017
+   "ambas": 0.8016
   },
   "estado": "pendente",
   "resultado": null
@@ -162060,28 +162209,28 @@
   "hora": "00:00",
   "casa": "Pittsburgh Penguins",
   "fora": "Carolina Hurricanes",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.1455,
+   "vencedor": 0.1458,
    "60min": [
-    0.0719,
-    0.1413,
-    0.7868
+    0.0721,
+    0.1415,
+    0.7864
    ],
    "golos": [
-    1.5559,
-    4.141
+    1.5573,
+    4.1393
    ],
-   "prolongamento": 0.1413,
+   "prolongamento": 0.1415,
    "total": [
     5.5,
-    0.4814
+    0.4813
    ],
    "puck_casa": [
     -1.5,
-    0.0438
+    0.0439
    ],
-   "ambas": 0.7498
+   "ambas": 0.7501
   },
   "estado": "pendente",
   "resultado": null
@@ -162094,28 +162243,28 @@
   "hora": "00:00",
   "casa": "Tampa Bay Lightning",
   "fora": "Nashville Predators",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4779,
+   "vencedor": 0.4736,
    "60min": [
-    0.3387,
-    0.2673,
-    0.3939
+    0.3347,
+    0.2669,
+    0.3984
    ],
    "golos": [
-    2.4749,
-    2.6272
+    2.4661,
+    2.6436
    ],
-   "prolongamento": 0.2673,
+   "prolongamento": 0.2669,
    "total": [
     5.5,
-    0.3578
+    0.3592
    ],
    "puck_casa": [
     -1.5,
-    0.2423
+    0.2391
    ],
-   "ambas": 0.8221
+   "ambas": 0.8225
   },
   "estado": "pendente",
   "resultado": null
@@ -162128,25 +162277,25 @@
   "hora": "01:00",
   "casa": "Dallas Mavericks",
   "fora": "Miami Heat",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5237,
+   "vencedor": 0.5225,
    "pontos": [
-    120.1385,
-    119.2033
+    120.1262,
+    119.2447
    ],
    "handicap": [
     0.5,
-    0.5111
+    0.5097
    ],
    "total": [
     239.5,
-    0.4968
+    0.4974
    ],
    "total_80": [
     [
-     213.7014,
-     264.9822
+     213.8392,
+     264.9026
     ],
     0.8
    ]
@@ -162162,25 +162311,25 @@
   "hora": "01:00",
   "casa": "Memphis Grizzlies",
   "fora": "San Antonio Spurs",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3815,
+   "vencedor": 0.3812,
    "pontos": [
-    108.8386,
-    113.5716
+    108.8513,
+    113.586
    ],
    "handicap": [
     -4.5,
-    0.4941
+    0.494
    ],
    "total": [
     222.5,
-    0.4982
+    0.4987
    ],
    "total_80": [
     [
-     196.7698,
-     248.0506
+     196.9055,
+     247.969
     ],
     0.8
    ]
@@ -162196,25 +162345,25 @@
   "hora": "01:00",
   "casa": "Oklahoma City Thunder",
   "fora": "Milwaukee Bucks",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8004,
+   "vencedor": 0.8034,
    "pontos": [
-    120.0806,
-    106.8422
+    120.1103,
+    106.7442
    ],
    "handicap": [
     13.5,
-    0.4934
+    0.4966
    ],
    "total": [
     226.5,
-    0.5084
+    0.5071
    ],
    "total_80": [
     [
-     201.2824,
-     252.5632
+     201.3228,
+     252.3863
     ],
     0.8
    ]
@@ -162230,26 +162379,26 @@
   "hora": "01:00",
   "casa": "Calgary Flames",
   "fora": "San Jose Sharks",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5168,
+   "vencedor": 0.5174,
    "60min": [
-    0.3798,
-    0.2631,
-    0.3571
+    0.3805,
+    0.263,
+    0.3564
    ],
    "golos": [
-    2.6708,
-    2.5915
+    2.6731,
+    2.59
    ],
-   "prolongamento": 0.2631,
+   "prolongamento": 0.263,
    "total": [
     5.5,
-    0.3875
+    0.3877
    ],
    "puck_casa": [
     -1.5,
-    0.2786
+    0.2792
    ],
    "ambas": 0.8355
   },
@@ -162264,28 +162413,28 @@
   "hora": "01:00",
   "casa": "Chicago Blackhawks",
   "fora": "Vegas Golden Knights",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2057,
+   "vencedor": 0.2062,
    "60min": [
-    0.1115,
-    0.181,
-    0.7075
+    0.1119,
+    0.1812,
+    0.7069
    ],
    "golos": [
-    1.7371,
-    3.7361
+    1.739,
+    3.7338
    ],
-   "prolongamento": 0.181,
+   "prolongamento": 0.1812,
    "total": [
     5.5,
-    0.4348
+    0.4347
    ],
    "puck_casa": [
     -1.5,
-    0.0702
+    0.0705
    ],
-   "ambas": 0.7766
+   "ambas": 0.7768
   },
   "estado": "pendente",
   "resultado": null
@@ -162298,26 +162447,26 @@
   "hora": "02:00",
   "casa": "Colorado Avalanche",
   "fora": "St. Louis Blues",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7161,
+   "vencedor": 0.7166,
    "60min": [
-    0.6021,
-    0.219,
-    0.1789
+    0.6027,
+    0.2188,
+    0.1785
    ],
    "golos": [
-    3.4329,
-    2.0658
+    3.4353,
+    2.0645
    ],
-   "prolongamento": 0.219,
+   "prolongamento": 0.2188,
    "total": [
     5.5,
-    0.4351
+    0.4353
    ],
    "puck_casa": [
     -1.5,
-    0.4873
+    0.4879
    ],
    "ambas": 0.8201
   },
@@ -162332,28 +162481,28 @@
   "hora": "02:00",
   "casa": "Utah Mammoth",
   "fora": "New Jersey Devils",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4378,
+   "vencedor": 0.4383,
    "60min": [
-    0.3053,
+    0.3058,
     0.2546,
-    0.4402
+    0.4396
    ],
    "golos": [
-    2.5159,
-    2.9176
+    2.518,
+    2.9163
    ],
    "prolongamento": 0.2546,
    "total": [
     5.5,
-    0.4196
+    0.4197
    ],
    "puck_casa": [
     -1.5,
-    0.2175
+    0.2179
    ],
-   "ambas": 0.8453
+   "ambas": 0.8454
   },
   "estado": "pendente",
   "resultado": null
@@ -162366,28 +162515,28 @@
   "hora": "02:40",
   "casa": "Seattle Kraken",
   "fora": "Philadelphia Flyers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4636,
+   "vencedor": 0.4642,
    "60min": [
-    0.3269,
-    0.2625,
-    0.4105
+    0.3275,
+    0.2626,
+    0.4099
    ],
    "golos": [
-    2.4974,
-    2.7371
+    2.4996,
+    2.7355
    ],
-   "prolongamento": 0.2625,
+   "prolongamento": 0.2626,
    "total": [
     5.5,
-    0.3825
+    0.3826
    ],
    "puck_casa": [
     -1.5,
-    0.2337
+    0.2342
    ],
-   "ambas": 0.8321
+   "ambas": 0.8322
   },
   "estado": "pendente",
   "resultado": null
@@ -162400,25 +162549,25 @@
   "hora": "03:00",
   "casa": "Portland Trail Blazers",
   "fora": "Brooklyn Nets",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.694,
+   "vencedor": 0.684,
    "pontos": [
-    115.232,
-    107.2698
+    115.0524,
+    107.5538
    ],
    "handicap": [
     7.5,
-    0.5117
+    0.5
    ],
    "total": [
     222.5,
-    0.5
+    0.5021
    ],
    "total_80": [
     [
-     196.8615,
-     248.1423
+     197.0745,
+     248.138
     ],
     0.8
    ]
@@ -162434,25 +162583,25 @@
   "hora": "03:00",
   "casa": "Sacramento Kings",
   "fora": "Philadelphia 76ers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3189,
+   "vencedor": 0.3168,
    "pontos": [
-    109.5738,
-    116.966
+    109.5482,
+    117.0111
    ],
    "handicap": [
     -7.5,
-    0.5027
+    0.5009
    ],
    "total": [
     226.5,
-    0.5008
+    0.5012
    ],
    "total_80": [
     [
-     200.8994,
-     252.1802
+     201.0275,
+     252.091
     ],
     0.8
    ]
@@ -162468,28 +162617,28 @@
   "hora": "03:00",
   "casa": "Anaheim Ducks",
   "fora": "Toronto Maple Leafs",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7017,
+   "vencedor": 0.7024,
    "60min": [
-    0.5877,
-    0.2191,
-    0.1932
+    0.5885,
+    0.2188,
+    0.1927
    ],
    "golos": [
-    3.5007,
-    2.2114
+    3.5038,
+    2.2098
    ],
-   "prolongamento": 0.2191,
+   "prolongamento": 0.2188,
    "total": [
     5.5,
-    0.4738
+    0.474
    ],
    "puck_casa": [
     -1.5,
-    0.4753
+    0.4761
    ],
-   "ambas": 0.8409
+   "ambas": 0.8408
   },
   "estado": "pendente",
   "resultado": null
@@ -162502,25 +162651,25 @@
   "hora": "03:30",
   "casa": "Los Angeles Lakers",
   "fora": "Houston Rockets",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3934,
+   "vencedor": 0.3922,
    "pontos": [
-    110.6194,
-    114.8664
+    110.6225,
+    114.9072
    ],
    "handicap": [
     -4.5,
-    0.5064
+    0.5055
    ],
    "total": [
     225.5,
-    0.4997
+    0.5006
    ],
    "total_80": [
     [
-     199.8454,
-     251.1261
+     199.9979,
+     251.0614
     ],
     0.8
    ]
@@ -162536,25 +162685,25 @@
   "hora": "05:05",
   "casa": "Nagoya Diamond Dolphins",
   "fora": "Shimane Susanoo Magic",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7064,
+   "vencedor": 0.7113,
    "pontos": [
-    85.3963,
-    77.5626
+    84.8888,
+    76.8706
    ],
    "handicap": [
-    7.5,
-    0.5092
+    8.5,
+    0.4866
    ],
    "total": [
-    162.5,
-    0.5093
+    161.5,
+    0.5053
    ],
    "total_80": [
     [
-     137.741,
-     188.1768
+     136.5945,
+     186.9243
     ],
     0.8
    ]
@@ -162570,25 +162719,25 @@
   "hora": "05:05",
   "casa": "Osaka Evessa",
   "fora": "Levanga Hokkaido",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2392,
+   "vencedor": 0.229,
    "pontos": [
-    83.4866,
-    93.7163
+    83.2796,
+    93.9559
    ],
    "handicap": [
     -10.5,
-    0.5075
+    0.4951
    ],
    "total": [
     177.5,
-    0.494
+    0.4946
    ],
    "total_80": [
     [
-     151.9849,
-     202.4208
+     152.0706,
+     202.4004
     ],
     0.8
    ]
@@ -162604,25 +162753,25 @@
   "hora": "05:05",
   "casa": "Ryukyu Golden Kings",
   "fora": "SeaHorses Mikawa",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5104,
+   "vencedor": 0.5149,
    "pontos": [
-    80.4932,
-    80.1169
+    80.3653,
+    79.8282
    ],
    "handicap": [
     0.5,
-    0.4966
+    0.501
    ],
    "total": [
     160.5,
-    0.5022
+    0.4938
    ],
    "total_80": [
     [
-     135.3922,
-     185.828
+     135.0286,
+     185.3584
     ],
     0.8
    ]
@@ -162638,25 +162787,25 @@
   "hora": "05:05",
   "casa": "Shiga Lakes",
   "fora": "Kyoto Hannaryz",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4795,
+   "vencedor": 0.4991,
    "pontos": [
-    82.9384,
-    83.6789
+    83.3304,
+    83.3647
    ],
    "handicap": [
     -0.5,
-    0.4934
+    0.5129
    ],
    "total": [
     166.5,
-    0.5024
+    0.504
    ],
    "total_80": [
     [
-     141.3994,
-     191.8353
+     141.5302,
+     191.86
     ],
     0.8
    ]
@@ -162672,25 +162821,25 @@
   "hora": "05:05",
   "casa": "Shinshu Brave Warriors",
   "fora": "Kawasaki Brave Thunders",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5388,
+   "vencedor": 0.5237,
    "pontos": [
-    80.2236,
-    78.8166
+    79.7016,
+    78.8474
    ],
    "handicap": [
-    1.5,
-    0.4974
+    0.5,
+    0.5098
    ],
    "total": [
-    159.5,
-    0.4907
+    158.5,
+    0.501
    ],
    "total_80": [
     [
-     133.8223,
-     184.2582
+     133.3841,
+     183.7139
     ],
     0.8
    ]
@@ -162706,25 +162855,25 @@
   "hora": "05:05",
   "casa": "Toyama Grouses",
   "fora": "San-en NeoPhoenix",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.302,
+   "vencedor": 0.2873,
    "pontos": [
-    83.8312,
-    91.3168
+    83.6968,
+    91.771
    ],
    "handicap": [
-    -7.5,
-    0.5004
+    -8.5,
+    0.5118
    ],
    "total": [
     175.5,
-    0.4929
+    0.4993
    ],
    "total_80": [
     [
-     149.93,
-     200.3659
+     150.3029,
+     200.6327
     ],
     0.8
    ]
@@ -162740,25 +162889,25 @@
   "hora": "08:30",
   "casa": "Brisbane Bullets",
   "fora": "Adelaide 36ers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3372,
+   "vencedor": 0.3346,
    "pontos": [
-    91.941,
-    97.769
+    91.8867,
+    97.7913
    ],
    "handicap": [
     -5.5,
-    0.4906
+    0.4883
    ],
    "total": [
     189.5,
-    0.5044
+    0.5037
    ],
    "total_80": [
     [
-     165.1103,
-     214.3098
+     165.1919,
+     214.1641
     ],
     0.8
    ]
@@ -162774,25 +162923,25 @@
   "hora": "10:00",
   "casa": "Ulsan Hyundai Mobis Phoebus",
   "fora": "Daegu KOGAS Pegasus",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3813,
+   "vencedor": 0.3824,
    "pontos": [
-    78.9449,
-    82.5977
+    79.0953,
+    82.6934
    ],
    "handicap": [
     -3.5,
-    0.495
+    0.4967
    ],
    "total": [
     161.5,
-    0.5009
+    0.5064
    ],
    "total_80": [
     [
-     138.2526,
-     184.8326
+     138.5638,
+     185.0136
     ],
     0.8
    ]
@@ -162808,25 +162957,25 @@
   "hora": "10:05",
   "casa": "Nagasaki Velca",
   "fora": "Akita Northern Happinets",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8334,
+   "vencedor": 0.8333,
    "pontos": [
-    90.5467,
-    76.5808
+    90.8912,
+    76.9754
    ],
    "handicap": [
     13.5,
-    0.5129
+    0.5115
    ],
    "total": [
     167.5,
-    0.4924
+    0.5074
    ],
    "total_80": [
     [
-     141.9096,
-     192.3454
+     142.7017,
+     193.0315
     ],
     0.8
    ]
@@ -162842,25 +162991,25 @@
   "hora": "11:35",
   "casa": "Guangzhou",
   "fora": "Beijing",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.208,
+   "vencedor": 0.2003,
    "pontos": [
-    85.1052,
-    95.6688
+    85.964,
+    96.878
    ],
    "handicap": [
     -10.5,
-    0.498
+    0.4873
    ],
    "total": [
-    180.5,
-    0.5061
+    182.5,
+    0.5075
    ],
    "total_80": [
     [
-     157.9308,
-     203.6172
+     159.4456,
+     206.2382
     ],
     0.8
    ]
@@ -162876,25 +163025,25 @@
   "hora": "11:35",
   "casa": "Qingdao",
   "fora": "Shanghai",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4474,
+   "vencedor": 0.4403,
    "pontos": [
-    89.6649,
-    91.3829
+    89.7299,
+    91.6811
    ],
    "handicap": [
     -1.5,
-    0.4933
+    0.4861
    ],
    "total": [
     181.5,
-    0.4899
+    0.4981
    ],
    "total_80": [
     [
-     158.2045,
-     203.891
+     158.0147,
+     204.8073
     ],
     0.8
    ]
@@ -162910,25 +163059,25 @@
   "hora": "11:35",
   "casa": "Shanxi Zhongyu",
   "fora": "Beijing Royal Fighters",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5932,
+   "vencedor": 0.5799,
    "pontos": [
-    97.8273,
-    94.7649
+    97.2164,
+    94.5978
    ],
    "handicap": [
-    3.5,
-    0.4866
+    2.5,
+    0.5036
    ],
    "total": [
-    192.5,
-    0.5021
+    191.5,
+    0.5069
    ],
    "total_80": [
     [
-     169.749,
-     215.4354
+     168.418,
+     215.2105
     ],
     0.8
    ]
@@ -162944,25 +163093,25 @@
   "hora": "11:35",
   "casa": "Sichuan",
   "fora": "Shandong",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.109,
+   "vencedor": 0.1092,
    "pontos": [
-    78.4958,
-    94.495
+    78.4592,
+    94.4389
    ],
    "handicap": [
     -15.5,
-    0.4847
+    0.4853
    ],
    "total": [
     172.5,
-    0.511
+    0.5087
    ],
    "total_80": [
     [
-     150.1476,
-     195.8341
+     149.5019,
+     196.2944
     ],
     0.8
    ]
@@ -162978,25 +163127,25 @@
   "hora": "11:35",
   "casa": "Tianjin",
   "fora": "Nanjing Tongxi",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7155,
+   "vencedor": 0.7165,
    "pontos": [
-    102.6592,
-    95.2615
+    102.5805,
+    95.1484
    ],
    "handicap": [
     7.5,
-    0.4969
+    0.4979
    ],
    "total": [
     197.5,
-    0.5094
+    0.505
    ],
    "total_80": [
     [
-     175.0775,
-     220.7639
+     174.3326,
+     221.1252
     ],
     0.8
    ]
@@ -163012,25 +163161,25 @@
   "hora": "11:35",
   "casa": "Zhejiang Guangsha",
   "fora": "Jilin",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7801,
+   "vencedor": 0.7953,
    "pontos": [
-    93.7296,
-    83.6974
+    93.4464,
+    82.7375
    ],
    "handicap": [
     10.5,
-    0.4856
+    0.5064
    ],
    "total": [
-    177.5,
-    0.4984
+    176.5,
+    0.4931
    ],
    "total_80": [
     [
-     154.5839,
-     200.2703
+     152.7876,
+     199.5802
     ],
     0.8
    ]
@@ -163046,25 +163195,25 @@
   "hora": "12:00",
   "casa": "Danilovgrad",
   "fora": "Studentski Centar",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4474,
+   "vencedor": 0.458,
    "pontos": [
-    79.1062,
-    81.0939
+    79.6872,
+    81.3
    ],
    "handicap": [
     -1.5,
-    0.4871
+    0.4971
    ],
    "total": [
     160.5,
-    0.4932
+    0.5106
    ],
    "total_80": [
     [
-     137.5713,
-     182.8289
+     137.4755,
+     184.4989
     ],
     0.8
    ]
@@ -163080,16 +163229,16 @@
   "hora": "14:30",
   "casa": "Plzen",
   "fora": "Pardubice",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.1197,
+   "vencedor": 0.12,
    "pontos": [
-    76.379,
-    92.5847
+    76.3876,
+    92.5777
    ],
    "handicap": [
     -16.5,
-    0.5085
+    0.509
    ],
    "total": [
     168.5,
@@ -163097,8 +163246,8 @@
    ],
    "total_80": [
     [
-     144.1499,
-     193.7775
+     144.1511,
+     193.7795
     ],
     0.8
    ]
@@ -163114,25 +163263,25 @@
   "hora": "15:00",
   "casa": "Kosice Wolves",
   "fora": "Spisski Rytieri",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3893,
+   "vencedor": 0.3895,
    "pontos": [
-    80.6879,
-    84.6939
+    80.6888,
+    84.6895
    ],
    "handicap": [
     -4.5,
-    0.5138
+    0.514
    ],
    "total": [
     165.5,
-    0.4982
+    0.4981
    ],
    "total_80": [
     [
-     132.4887,
-     198.2748
+     132.485,
+     198.2717
     ],
     0.8
    ]
@@ -163148,25 +163297,25 @@
   "hora": "16:00",
   "casa": "Siroki Brijeg",
   "fora": "Basket Zivinice",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7715,
+   "vencedor": 0.7656,
    "pontos": [
-    84.3907,
-    75.4885
+    84.4136,
+    75.3237
    ],
    "handicap": [
-    8.5,
-    0.5134
+    9.5,
+    0.487
    ],
    "total": [
     159.5,
-    0.5088
+    0.5056
    ],
    "total_80": [
     [
-     137.9439,
-     181.8146
+     137.971,
+     181.5037
     ],
     0.8
    ]
@@ -163182,25 +163331,25 @@
   "hora": "16:00",
   "casa": "Phoenix-MT Fot",
   "fora": "Szombathely",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2836,
+   "vencedor": 0.2839,
    "pontos": [
-    79.7288,
-    87.0805
+    79.7367,
+    87.079
    ],
    "handicap": [
     -7.5,
-    0.5046
+    0.5049
    ],
    "total": [
     166.5,
-    0.5062
+    0.5063
    ],
    "total_80": [
     [
-     141.0979,
-     192.5206
+     141.1039,
+     192.5275
     ],
     0.8
    ]
@@ -163216,25 +163365,25 @@
   "hora": "16:30",
   "casa": "Tal Tech",
   "fora": "Keila KK",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.825,
+   "vencedor": 0.8278,
    "pontos": [
-    83.1207,
-    70.8553
+    83.209,
+    70.6957
    ],
    "handicap": [
     12.5,
-    0.4929
+    0.5004
    ],
    "total": [
     153.5,
-    0.5106
+    0.5091
    ],
    "total_80": [
     [
-     131.091,
-     176.861
+     131.0747,
+     176.7346
     ],
     0.8
    ]
@@ -163250,25 +163399,25 @@
   "hora": "16:30",
   "casa": "Gornik Walbrzych",
   "fora": "Zielona Gora",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5909,
+   "vencedor": 0.5623,
    "pontos": [
-    84.2632,
-    81.3102
+    84.4215,
+    82.3931
    ],
    "handicap": [
     2.5,
-    0.5141
+    0.4855
    ],
    "total": [
-    165.5,
-    0.5017
+    166.5,
+    0.5072
    ],
    "total_80": [
     [
-     143.2637,
-     187.883
+     144.5743,
+     189.055
     ],
     0.8
    ]
@@ -163284,25 +163433,25 @@
   "hora": "17:00",
   "casa": "AEL",
   "fora": "AEK Larnaca",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3174,
+   "vencedor": 0.3176,
    "pontos": [
-    74.02,
-    78.8058
+    74.0259,
+    78.8063
    ],
    "handicap": [
     -4.5,
-    0.4887
+    0.4889
    ],
    "total": [
     152.5,
-    0.5081
+    0.5083
    ],
    "total_80": [
     [
-     132.3732,
-     173.2785
+     132.3793,
+     173.2852
     ],
     0.8
    ]
@@ -163318,25 +163467,25 @@
   "hora": "17:00",
   "casa": "Opava",
   "fora": "Olomoucko",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8956,
+   "vencedor": 0.8955,
    "pontos": [
-    88.5704,
-    71.2522
+    88.5697,
+    71.2601
    ],
    "handicap": [
     17.5,
-    0.4947
+    0.4945
    ],
    "total": [
     159.5,
-    0.5066
+    0.5068
    ],
    "total_80": [
     [
-     135.0088,
-     184.6364
+     135.0156,
+     184.6439
     ],
     0.8
    ]
@@ -163352,12 +163501,12 @@
   "hora": "17:00",
   "casa": "Srsni Pisek",
   "fora": "Brno",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7092,
+   "vencedor": 0.7091,
    "pontos": [
-    93.2029,
-    85.6119
+    93.2003,
+    85.61
    ],
    "handicap": [
     7.5,
@@ -163365,12 +163514,12 @@
    ],
    "total": [
     178.5,
-    0.5065
+    0.5064
    ],
    "total_80": [
     [
-     154.001,
-     203.6286
+     153.9962,
+     203.6245
     ],
     0.8
    ]
@@ -163386,16 +163535,16 @@
   "hora": "17:00",
   "casa": "USK Prague",
   "fora": "Hradec Kralove",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7613,
+   "vencedor": 0.7612,
    "pontos": [
-    90.4505,
-    80.6615
+    90.4485,
+    80.6625
    ],
    "handicap": [
     9.5,
-    0.5084
+    0.5083
    ],
    "total": [
     171.5,
@@ -163403,8 +163552,8 @@
    ],
    "total_80": [
     [
-     146.2982,
-     195.9258
+     146.2968,
+     195.9252
     ],
     0.8
    ]
@@ -163420,12 +163569,12 @@
   "hora": "17:00",
   "casa": "Usti n. Labem",
   "fora": "NH Ostrava",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5914,
+   "vencedor": 0.5915,
    "pontos": [
-    89.6973,
-    86.5132
+    89.6972,
+    86.5104
    ],
    "handicap": [
     3.5,
@@ -163437,8 +163586,8 @@
    ],
    "total_80": [
     [
-     151.3966,
-     201.0243
+     151.3934,
+     201.0217
     ],
     0.8
    ]
@@ -163454,25 +163603,25 @@
   "hora": "17:00",
   "casa": "Riga Zelli",
   "fora": "Recoletas Salud San Pablo Burgos",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4837,
+   "vencedor": 0.4838,
    "pontos": [
-    79.0922,
-    79.6038
+    79.0995,
+    79.6072
    ],
    "handicap": [
     -0.5,
-    0.4996
+    0.4998
    ],
    "total": [
     158.5,
-    0.5045
+    0.5047
    ],
    "total_80": [
     [
-     136.2683,
-     181.1236
+     136.2776,
+     181.1358
     ],
     0.8
    ]
@@ -163488,16 +163637,16 @@
   "hora": "17:00",
   "casa": "Tofas Bursa",
   "fora": "Slask Wroclaw",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.876,
+   "vencedor": 0.8757,
    "pontos": [
-    92.6516,
-    78.1991
+    92.6469,
+    78.2061
    ],
    "handicap": [
     14.5,
-    0.4985
+    0.4981
    ],
    "total": [
     170.5,
@@ -163505,8 +163654,8 @@
    ],
    "total_80": [
     [
-     148.4231,
-     193.2783
+     148.4238,
+     193.2821
     ],
     0.8
    ]
@@ -163522,12 +163671,12 @@
   "hora": "17:00",
   "casa": "U-BT Cluj-Napoca",
   "fora": "Skyliners Frankfurt",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.6057,
    "pontos": [
-    96.4425,
-    93.0871
+    96.4306,
+    93.075
    ],
    "handicap": [
     3.5,
@@ -163535,12 +163684,12 @@
    ],
    "total": [
     189.5,
-    0.5007
+    0.5001
    ],
    "total_80": [
     [
-     167.102,
-     211.9572
+     167.0765,
+     211.9347
     ],
     0.8
    ]
@@ -163556,16 +163705,16 @@
   "hora": "17:00",
   "casa": "NKA Pecs",
   "fora": "Atomeromu Paks",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.159,
+   "vencedor": 0.1593,
    "pontos": [
-    80.4389,
-    93.2693
+    80.4452,
+    93.2625
    ],
    "handicap": [
     -12.5,
-    0.4897
+    0.4901
    ],
    "total": [
     173.5,
@@ -163573,8 +163722,8 @@
    ],
    "total_80": [
     [
-     147.9968,
-     199.4196
+     147.9959,
+     199.4195
     ],
     0.8
    ]
@@ -163590,16 +163739,16 @@
   "hora": "17:00",
   "casa": "OSE Lions",
   "fora": "Szolnoki Olaj",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.361,
+   "vencedor": 0.3613,
    "pontos": [
-    84.7255,
-    89.2962
+    84.7291,
+    89.2909
    ],
    "handicap": [
     -4.5,
-    0.4978
+    0.4981
    ],
    "total": [
     174.5,
@@ -163607,8 +163756,8 @@
    ],
    "total_80": [
     [
-     148.3103,
-     199.733
+     148.3082,
+     199.7318
     ],
     0.8
    ]
@@ -163624,25 +163773,25 @@
   "hora": "17:00",
   "casa": "BC Kalev",
   "fora": "VEF Riga",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4794,
+   "vencedor": 0.4843,
    "pontos": [
-    86.169,
-    86.8463
+    86.1893,
+    86.711
    ],
    "handicap": [
     -0.5,
-    0.4946
+    0.4993
    ],
    "total": [
-    173.5,
-    0.4892
+    172.5,
+    0.509
    ],
    "total_80": [
     [
-     150.1303,
-     195.9004
+     150.0703,
+     195.7302
     ],
     0.8
    ]
@@ -163658,25 +163807,25 @@
   "hora": "17:00",
   "casa": "Parnu",
   "fora": "Viimsi",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8491,
+   "vencedor": 0.8498,
    "pontos": [
-    84.1504,
-    70.6018
+    84.1705,
+    70.4677
    ],
    "handicap": [
     13.5,
-    0.5015
+    0.5061
    ],
    "total": [
     154.5,
-    0.5056
+    0.5031
    ],
    "total_80": [
     [
-     131.8671,
-     177.6372
+     131.8083,
+     177.4682
     ],
     0.8
    ]
@@ -163692,25 +163841,25 @@
   "hora": "17:00",
   "casa": "BKM Lucenec",
   "fora": "Inter Basket",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7959,
+   "vencedor": 0.7957,
    "pontos": [
-    83.442,
-    71.6559
+    83.4414,
+    71.6633
    ],
    "handicap": [
     11.5,
-    0.508
+    0.5078
    ],
    "total": [
     155.5,
-    0.4938
+    0.4939
    ],
    "total_80": [
     [
-     122.2049,
-     187.9909
+     122.2113,
+     187.998
     ],
     0.8
    ]
@@ -163726,25 +163875,25 @@
   "hora": "17:00",
   "casa": "Levice",
   "fora": "BC Prievidza",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.6213,
    "pontos": [
-    88.2596,
-    83.8564
+    88.2549,
+    83.8532
    ],
    "handicap": [
     4.5,
-    0.4973
+    0.4972
    ],
    "total": [
     172.5,
-    0.494
+    0.4939
    ],
    "total_80": [
     [
-     139.223,
-     205.009
+     139.2148,
+     205.0015
     ],
     0.8
    ]
@@ -163760,16 +163909,16 @@
   "hora": "17:00",
   "casa": "Nitra Blue Wings",
   "fora": "Slovan Bratislava",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3875,
+   "vencedor": 0.3876,
    "pontos": [
-    75.2628,
-    79.3376
+    75.2666,
+    79.3375
    ],
    "handicap": [
     -4.5,
-    0.5119
+    0.512
    ],
    "total": [
     154.5,
@@ -163777,8 +163926,8 @@
    ],
    "total_80": [
     [
-     121.7074,
-     187.4934
+     121.7107,
+     187.4974
     ],
     0.8
    ]
@@ -163794,25 +163943,25 @@
   "hora": "17:30",
   "casa": "BBC Nord",
   "fora": "Traiskirchen Lions",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3336,
+   "vencedor": 0.2833,
    "pontos": [
-    82.7251,
-    89.675
+    82.2444,
+    91.6293
    ],
    "handicap": [
-    -6.5,
-    0.4889
+    -9.5,
+    0.5028
    ],
    "total": [
-    172.5,
-    0.4977
+    173.5,
+    0.5086
    ],
    "total_80": [
     [
-     150.3898,
-     194.4103
+     151.6654,
+     196.0818
     ],
     0.8
    ]
@@ -163828,25 +163977,25 @@
   "hora": "17:30",
   "casa": "Basketball Braunschweig",
   "fora": "Hamburg",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4533,
+   "vencedor": 0.4824,
    "pontos": [
-    90.5542,
-    92.2186
+    92.1877,
+    92.8168
    ],
    "handicap": [
-    -1.5,
-    0.4954
+    -0.5,
+    0.4964
    ],
    "total": [
-    182.5,
-    0.5067
+    185.5,
+    0.488
    ],
    "total_80": [
     [
-     161.9578,
-     203.5878
+     163.9292,
+     206.0798
     ],
     0.8
    ]
@@ -163862,16 +164011,16 @@
   "hora": "17:30",
   "casa": "Decin",
   "fora": "Slavia Prague ERA NBK",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3122,
+   "vencedor": 0.3125,
    "pontos": [
-    81.2253,
-    87.9696
+    81.2293,
+    87.9651
    ],
    "handicap": [
     -6.5,
-    0.4929
+    0.4932
    ],
    "total": [
     169.5,
@@ -163879,8 +164028,8 @@
    ],
    "total_80": [
     [
-     144.3811,
-     194.0087
+     144.3803,
+     194.0086
     ],
     0.8
    ]
@@ -163896,25 +164045,25 @@
   "hora": "17:30",
   "casa": "Gladsaxe",
   "fora": "Vejen",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7584,
+   "vencedor": 0.7582,
    "pontos": [
-    90.057,
-    79.7287
+    90.0547,
+    79.7333
    ],
    "handicap": [
     10.5,
-    0.4954
+    0.4952
    ],
    "total": [
     169.5,
-    0.5064
+    0.5065
    ],
    "total_80": [
     [
-     146.9573,
-     192.614
+     146.9593,
+     192.6168
     ],
     0.8
    ]
@@ -163930,16 +164079,16 @@
   "hora": "17:30",
   "casa": "Randers",
   "fora": "Holbaek-Stenhus",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.9169,
+   "vencedor": 0.9167,
    "pontos": [
-    96.9326,
-    76.5334
+    96.9233,
+    76.541
    ],
    "handicap": [
     20.5,
-    0.4973
+    0.4968
    ],
    "total": [
     173.5,
@@ -163947,8 +164096,8 @@
    ],
    "total_80": [
     [
-     150.6376,
-     196.2943
+     150.6355,
+     196.293
     ],
     0.8
    ]
@@ -163964,25 +164113,25 @@
   "hora": "17:30",
   "casa": "Cedevita Olimpija Ljubljana",
   "fora": "Aris Thessaloniki",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4283,
+   "vencedor": 0.4284,
    "pontos": [
-    78.8681,
-    81.1305
+    78.8743,
+    81.131
    ],
    "handicap": [
     -2.5,
-    0.5076
+    0.5078
    ],
    "total": [
-    159.5,
-    0.5114
+    160.5,
+    0.4887
    ],
    "total_80": [
     [
-     137.5709,
-     182.4261
+     137.5761,
+     182.4344
     ],
     0.8
    ]
@@ -163998,12 +164147,12 @@
   "hora": "17:30",
   "casa": "Anadolu Efes Istanbul",
   "fora": "FC Barcelona",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.5715,
    "pontos": [
-    85.3238,
-    83.2411
+    85.3253,
+    83.2421
    ],
    "handicap": [
     2.5,
@@ -164011,12 +164160,12 @@
    ],
    "total": [
     168.5,
-    0.5013
+    0.5014
    ],
    "total_80": [
     [
-     143.5969,
-     193.5329
+     143.5991,
+     193.5358
     ],
     0.8
    ]
@@ -164032,12 +164181,12 @@
   "hora": "17:30",
   "casa": "DEAC",
   "fora": "Soproni KC",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.6448,
    "pontos": [
-    84.9404,
-    80.1707
+    84.9436,
+    80.1728
    ],
    "handicap": [
     4.5,
@@ -164045,12 +164194,12 @@
    ],
    "total": [
     165.5,
-    0.4923
+    0.4924
    ],
    "total_80": [
     [
-     139.3997,
-     190.8225
+     139.4046,
+     190.8282
     ],
     0.8
    ]
@@ -164066,25 +164215,25 @@
   "hora": "18:00",
   "casa": "Klosterneuburg Dukes",
   "fora": "Kapfenberg Bulls",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2938,
+   "vencedor": 0.3052,
    "pontos": [
-    77.544,
-    86.3112
+    77.7347,
+    86.077
    ],
    "handicap": [
     -8.5,
-    0.4934
+    0.5038
    ],
    "total": [
     163.5,
-    0.5082
+    0.5072
    ],
    "total_80": [
     [
-     141.845,
-     185.8654
+     141.6035,
+     186.0199
     ],
     0.8
    ]
@@ -164100,25 +164249,25 @@
   "hora": "18:00",
   "casa": "Oberwart Gunners",
   "fora": "St. Polten",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8543,
+   "vencedor": 0.8743,
    "pontos": [
-    92.5925,
-    75.5409
+    92.7786,
+    74.0013
    ],
    "handicap": [
-    17.5,
-    0.4889
+    18.5,
+    0.5068
    ],
    "total": [
-    168.5,
-    0.4915
+    166.5,
+    0.5064
    ],
    "total_80": [
     [
-     146.1231,
-     190.1436
+     144.5718,
+     188.9882
     ],
     0.8
    ]
@@ -164134,25 +164283,25 @@
   "hora": "18:00",
   "casa": "Swans Gmunden",
   "fora": "Kufstein",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8185,
+   "vencedor": 0.8164,
    "pontos": [
-    89.8083,
-    75.107
+    90.5513,
+    75.7845
    ],
    "handicap": [
     14.5,
-    0.505
+    0.5065
    ],
    "total": [
-    164.5,
-    0.5096
+    166.5,
+    0.4962
    ],
    "total_80": [
     [
-     142.9051,
-     186.9256
+     144.1276,
+     188.544
     ],
     0.8
    ]
@@ -164168,25 +164317,25 @@
   "hora": "18:00",
   "casa": "Vienna Basket",
   "fora": "Wels",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2487,
+   "vencedor": 0.2512,
    "pontos": [
-    80.1436,
-    91.111
+    80.9124,
+    91.8936
    ],
    "handicap": [
     -10.5,
-    0.4885
+    0.4883
    ],
    "total": [
-    171.5,
-    0.4943
+    172.5,
+    0.507
    ],
    "total_80": [
     [
-     149.2443,
-     193.2648
+     150.5977,
+     195.0141
     ],
     0.8
    ]
@@ -164202,25 +164351,25 @@
   "hora": "18:00",
   "casa": "ratiopharm ulm",
   "fora": "Lietkabelis Panevezys",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7208,
+   "vencedor": 0.7207,
    "pontos": [
-    88.1484,
-    80.824
+    88.1448,
+    80.8247
    ],
    "handicap": [
     7.5,
-    0.4944
+    0.4943
    ],
    "total": [
     168.5,
-    0.5108
+    0.5107
    ],
    "total_80": [
     [
-     146.5448,
-     191.4001
+     146.5403,
+     191.3986
     ],
     0.8
    ]
@@ -164236,25 +164385,25 @@
   "hora": "18:00",
   "casa": "Dziki Warszawa",
   "fora": "GTK Gliwice",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8745,
+   "vencedor": 0.8776,
    "pontos": [
-    91.5143,
-    76.7618
+    91.6469,
+    76.5947
    ],
    "handicap": [
-    14.5,
-    0.5078
+    15.5,
+    0.4862
    ],
    "total": [
     168.5,
-    0.4949
+    0.4941
    ],
    "total_80": [
     [
-     145.9664,
-     190.5857
+     146.0013,
+     190.4819
     ],
     0.8
    ]
@@ -164270,16 +164419,16 @@
   "hora": "18:00",
   "casa": "MBK Handlova",
   "fora": "Iskra Svit",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.808,
+   "vencedor": 0.8079,
    "pontos": [
-    87.9253,
-    75.5187
+    87.9219,
+    75.52
    ],
    "handicap": [
     12.5,
-    0.4974
+    0.4973
    ],
    "total": [
     163.5,
@@ -164287,8 +164436,8 @@
    ],
    "total_80": [
     [
-     130.551,
-     196.337
+     130.5485,
+     196.3352
     ],
     0.8
    ]
@@ -164304,7 +164453,7 @@
   "hora": "18:00",
   "casa": "Benfica B",
   "fora": "Sporting CP B",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
     0.4168,
@@ -164313,12 +164462,12 @@
    ],
    "golos": [
     1.3921,
-    1.192
+    1.1921
    ],
    "ambas": 0.5218,
    "mais_1.5": 0.728,
    "mais_2.5": 0.4776,
-   "mais_3.5": 0.2605,
+   "mais_3.5": 0.2606,
    "dnb_casa": 0.5634,
    "intervalo": [
     0.3161,
@@ -164326,9 +164475,9 @@
     0.2532
    ],
    "mercado_1x2": [
-    0.3984,
-    0.2706,
-    0.331
+    0.3922,
+    0.2733,
+    0.3345
    ]
   },
   "estado": "pendente",
@@ -164342,7 +164491,7 @@
   "hora": "18:00",
   "casa": "Feirense",
   "fora": "Tondela",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
     0.2923,
@@ -164350,13 +164499,13 @@
     0.398
    ],
    "golos": [
-    0.8657,
-    1.065
+    0.8655,
+    1.0648
    ],
-   "ambas": 0.3779,
-   "mais_1.5": 0.5733,
-   "mais_2.5": 0.3046,
-   "mais_3.5": 0.1306,
+   "ambas": 0.3778,
+   "mais_1.5": 0.5732,
+   "mais_2.5": 0.3045,
+   "mais_3.5": 0.1305,
    "dnb_casa": 0.4234,
    "intervalo": [
     0.2181,
@@ -164364,9 +164513,9 @@
     0.2756
    ],
    "mercado_1x2": [
-    0.219,
-    0.2759,
-    0.5051
+    0.2136,
+    0.2809,
+    0.5055
    ]
   },
   "estado": "pendente",
@@ -164380,16 +164529,16 @@
   "hora": "18:04",
   "casa": "Borås Basket",
   "fora": "Högsbo Lions",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8825,
+   "vencedor": 0.8824,
    "pontos": [
-    95.7056,
-    78.9262
+    95.7011,
+    78.9294
    ],
    "handicap": [
     16.5,
-    0.5079
+    0.5077
    ],
    "total": [
     174.5,
@@ -164397,8 +164546,8 @@
    ],
    "total_80": [
     [
-     151.5868,
-     197.6769
+     151.5851,
+     197.676
     ],
     0.8
    ]
@@ -164414,25 +164563,25 @@
   "hora": "18:04",
   "casa": "Köping Stars",
   "fora": "Sloga Uppsala",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7647,
+   "vencedor": 0.7646,
    "pontos": [
-    94.6326,
-    84.4378
+    94.6288,
+    84.4372
    ],
    "handicap": [
     10.5,
-    0.4914
+    0.4913
    ],
    "total": [
     179.5,
-    0.4905
+    0.4904
    ],
    "total_80": [
     [
-     156.0253,
-     202.1154
+     156.0205,
+     202.1114
     ],
     0.8
    ]
@@ -164448,25 +164597,25 @@
   "hora": "18:04",
   "casa": "Södertälje BBK",
   "fora": "Nässjö Basket",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7718,
+   "vencedor": 0.7717,
    "pontos": [
-    81.5482,
-    71.025
+    81.5533,
+    71.0335
    ],
    "handicap": [
     10.5,
-    0.5007
+    0.5006
    ],
    "total": [
     152.5,
-    0.5016
+    0.5019
    ],
    "total_80": [
     [
-     129.5281,
-     175.6182
+     129.5413,
+     175.6322
     ],
     0.8
    ]
@@ -164482,16 +164631,16 @@
   "hora": "18:04",
   "casa": "Uppsala Basket",
   "fora": "Norrköping Dolphins",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2096,
+   "vencedor": 0.2098,
    "pontos": [
-    81.6362,
-    93.0489
+    81.6395,
+    93.0444
    ],
    "handicap": [
     -11.5,
-    0.5025
+    0.5027
    ],
    "total": [
     174.5,
@@ -164499,8 +164648,8 @@
    ],
    "total_80": [
     [
-     151.64,
-     197.7301
+     151.6384,
+     197.7293
     ],
     0.8
    ]
@@ -164516,25 +164665,25 @@
   "hora": "18:30",
   "casa": "BOSNA BH Telecom Sarajevo",
   "fora": "Roma Basketball",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5915,
+   "vencedor": 0.5914,
    "pontos": [
-    87.3189,
-    84.4242
+    87.3154,
+    84.4222
    ],
    "handicap": [
     2.5,
-    0.5126
+    0.5125
    ],
    "total": [
     171.5,
-    0.5055
+    0.5054
    ],
    "total_80": [
     [
-     149.3155,
-     194.1708
+     149.3085,
+     194.1668
     ],
     0.8
    ]
@@ -164550,16 +164699,16 @@
   "hora": "18:30",
   "casa": "Szedeak",
   "fora": "Kaposvari",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5332,
+   "vencedor": 0.5333,
    "pontos": [
-    86.2389,
-    85.1691
+    86.242,
+    85.167
    ],
    "handicap": [
     1.5,
-    0.4866
+    0.4868
    ],
    "total": [
     171.5,
@@ -164567,8 +164716,8 @@
    ],
    "total_80": [
     [
-     145.6967,
-     197.1194
+     145.6972,
+     197.1208
     ],
     0.8
    ]
@@ -164584,25 +164733,25 @@
   "hora": "19:00",
   "casa": "Bonn",
   "fora": "Phoenix Hagen",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8356,
+   "vencedor": 0.7883,
    "pontos": [
-    91.2769,
-    77.4267
+    90.355,
+    78.9581
    ],
    "handicap": [
-    13.5,
-    0.5098
+    11.5,
+    0.4971
    ],
    "total": [
-    168.5,
-    0.505
+    169.5,
+    0.4955
    ],
    "total_80": [
     [
-     147.8886,
-     189.5187
+     148.2378,
+     190.3884
     ],
     0.8
    ]
@@ -164618,25 +164767,25 @@
   "hora": "19:00",
   "casa": "Vechta",
   "fora": "Oldenburg",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.733,
+   "vencedor": 0.7397,
    "pontos": [
-    90.99,
-    82.1672
+    90.7423,
+    81.5966
    ],
    "handicap": [
-    8.5,
-    0.5091
+    9.5,
+    0.4901
    ],
    "total": [
-    173.5,
-    0.4916
+    172.5,
+    0.4961
    ],
    "total_80": [
     [
-     152.3422,
-     193.9722
+     151.2636,
+     193.4142
     ],
     0.8
    ]
@@ -164652,25 +164801,25 @@
   "hora": "19:00",
   "casa": "Hapoel Midtown Jerusalem",
   "fora": "Le Mans Sarthe Basket",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8481,
+   "vencedor": 0.848,
    "pontos": [
-    88.8597,
-    75.9923
+    88.8576,
+    75.9972
    ],
    "handicap": [
     12.5,
-    0.5117
+    0.5115
    ],
    "total": [
     164.5,
-    0.508
+    0.5081
    ],
    "total_80": [
     [
-     142.4244,
-     187.2797
+     142.4257,
+     187.2839
     ],
     0.8
    ]
@@ -164686,25 +164835,25 @@
   "hora": "19:00",
   "casa": "Napoli Basketball",
   "fora": "Neptunas Klaipeda",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8693,
+   "vencedor": 0.8691,
    "pontos": [
-    95.9638,
-    81.9108
+    95.9548,
+    81.913
    ],
    "handicap": [
     14.5,
-    0.4858
+    0.4854
    ],
    "total": [
     177.5,
-    0.5085
+    0.5084
    ],
    "total_80": [
     [
-     155.447,
-     200.3023
+     155.4387,
+     200.2969
     ],
     0.8
    ]
@@ -164720,16 +164869,16 @@
   "hora": "19:00",
   "casa": "FC Bayern Munich",
   "fora": "Besiktas Fuzul Istanbul",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6579,
+   "vencedor": 0.6578,
    "pontos": [
-    90.2172,
-    85.5146
+    90.2153,
+    85.5147
    ],
    "handicap": [
     4.5,
-    0.507
+    0.5069
    ],
    "total": [
     175.5,
@@ -164737,8 +164886,8 @@
    ],
    "total_80": [
     [
-     150.7638,
-     200.6998
+     150.7616,
+     200.6983
     ],
     0.8
    ]
@@ -164754,16 +164903,16 @@
   "hora": "19:00",
   "casa": "LDLC ASVEL Villeurbanne",
   "fora": "Olympiacos Piraeus",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.1128,
+   "vencedor": 0.113,
    "pontos": [
-    79.8563,
-    93.867
+    79.8602,
+    93.8624
    ],
    "handicap": [
     -14.5,
-    0.5169
+    0.5172
    ],
    "total": [
     173.5,
@@ -164771,8 +164920,8 @@
    ],
    "total_80": [
     [
-     148.7552,
-     198.6913
+     148.7543,
+     198.691
     ],
     0.8
    ]
@@ -164788,25 +164937,25 @@
   "hora": "19:00",
   "casa": "Dabrowa Gornicza",
   "fora": "Szczecin",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6188,
+   "vencedor": 0.6661,
    "pontos": [
-    92.2207,
-    88.3371
+    93.7941,
+    88.2401
    ],
    "handicap": [
-    3.5,
-    0.5119
+    5.5,
+    0.5017
    ],
    "total": [
-    180.5,
-    0.5013
+    182.5,
+    0.4893
    ],
    "total_80": [
     [
-     158.2481,
-     202.8675
+     159.7939,
+     204.2746
     ],
     0.8
    ]
@@ -164822,12 +164971,12 @@
   "hora": "19:30",
   "casa": "Virtus Bologna",
   "fora": "Armani Olimpia Milan",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "vencedor": 0.5749,
    "pontos": [
-    87.3434,
-    85.1586
+    87.3444,
+    85.1592
    ],
    "handicap": [
     2.5,
@@ -164835,12 +164984,12 @@
    ],
    "total": [
     172.5,
-    0.5
+    0.5001
    ],
    "total_80": [
     [
-     147.534,
-     197.47
+     147.5352,
+     197.4719
     ],
     0.8
    ]
@@ -164856,25 +165005,25 @@
   "hora": "19:30",
   "casa": "Hottur",
   "fora": "Sindri",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.672,
+   "vencedor": 0.6719,
    "pontos": [
-    94.9915,
-    89.3505
+    94.9917,
+    89.3541
    ],
    "handicap": [
     5.5,
-    0.5044
+    0.5043
    ],
    "total": [
     184.5,
-    0.4965
+    0.4966
    ],
    "total_80": [
     [
-     160.9569,
-     207.7272
+     160.9598,
+     207.7318
     ],
     0.8
    ]
@@ -164890,25 +165039,25 @@
   "hora": "19:30",
   "casa": "Keflavik",
   "fora": "Njardvik",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7356,
+   "vencedor": 0.7354,
    "pontos": [
-    99.3584,
-    91.3849
+    99.3535,
+    91.3851
    ],
    "handicap": [
     7.5,
-    0.5149
+    0.5148
    ],
    "total": [
     190.5,
-    0.5053
+    0.5052
    ],
    "total_80": [
     [
-     167.3582,
-     214.1285
+     167.3526,
+     214.1246
     ],
     0.8
    ]
@@ -164924,26 +165073,26 @@
   "hora": "19:30",
   "casa": "Coventry",
   "fora": "Brentford",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.2443,
-    0.2456,
-    0.5101
+    0.2444,
+    0.2454,
+    0.5102
    ],
    "golos": [
-    1.2656,
-    1.8933
+    1.2674,
+    1.8953
    ],
-   "ambas": 0.6206,
-   "mais_1.5": 0.8341,
-   "mais_2.5": 0.6115,
-   "mais_3.5": 0.3883,
-   "dnb_casa": 0.3238,
+   "ambas": 0.6212,
+   "mais_1.5": 0.8346,
+   "mais_2.5": 0.6123,
+   "mais_3.5": 0.3892,
+   "dnb_casa": 0.3239,
    "intervalo": [
-    0.2543,
-    0.3864,
-    0.3593
+    0.2545,
+    0.3861,
+    0.3594
    ]
   },
   "estado": "pendente",
@@ -164957,26 +165106,26 @@
   "hora": "19:30",
   "casa": "Crystal Palace",
   "fora": "Bournemouth",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.2605,
-    0.2531,
-    0.4864
+    0.2596,
+    0.2521,
+    0.4884
    ],
    "golos": [
-    1.2772,
-    1.8027
+    1.2808,
+    1.8141
    ],
-   "ambas": 0.6135,
-   "mais_1.5": 0.8237,
-   "mais_2.5": 0.5945,
-   "mais_3.5": 0.3707,
-   "dnb_casa": 0.3487,
+   "ambas": 0.6156,
+   "mais_1.5": 0.8257,
+   "mais_2.5": 0.5977,
+   "mais_3.5": 0.374,
+   "dnb_casa": 0.347,
    "intervalo": [
-    0.2636,
-    0.3928,
-    0.3436
+    0.2634,
+    0.3916,
+    0.345
    ]
   },
   "estado": "pendente",
@@ -164990,26 +165139,26 @@
   "hora": "19:30",
   "casa": "Fulham",
   "fora": "Arsenal",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.1937,
-    0.2901,
-    0.5163
+    0.1933,
+    0.2898,
+    0.517
    ],
    "golos": [
-    0.8135,
-    1.4789
+    0.8127,
+    1.4807
    ],
-   "ambas": 0.4427,
-   "mais_1.5": 0.6802,
-   "mais_2.5": 0.4019,
-   "mais_3.5": 0.1991,
-   "dnb_casa": 0.2728,
+   "ambas": 0.4426,
+   "mais_1.5": 0.6804,
+   "mais_2.5": 0.4022,
+   "mais_3.5": 0.1993,
+   "dnb_casa": 0.2721,
    "intervalo": [
-    0.1941,
-    0.4648,
-    0.3411
+    0.1938,
+    0.4646,
+    0.3415
    ]
   },
   "estado": "pendente",
@@ -165023,26 +165172,26 @@
   "hora": "19:30",
   "casa": "Man United",
   "fora": "Sunderland",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.5432,
-    0.2486,
-    0.2082
+    0.5441,
+    0.2481,
+    0.2078
    ],
    "golos": [
-    1.8574,
-    1.0846
+    1.8626,
+    1.0857
    ],
-   "ambas": 0.5699,
-   "mais_1.5": 0.8033,
-   "mais_2.5": 0.5637,
-   "mais_3.5": 0.3398,
-   "dnb_casa": 0.7229,
+   "ambas": 0.5707,
+   "mais_1.5": 0.8042,
+   "mais_2.5": 0.5651,
+   "mais_3.5": 0.3412,
+   "dnb_casa": 0.7236,
    "intervalo": [
-    0.441,
-    0.3821,
-    0.1769
+    0.4419,
+    0.3814,
+    0.1767
    ]
   },
   "estado": "pendente",
@@ -165056,26 +165205,26 @@
   "hora": "19:30",
   "casa": "Newcastle",
   "fora": "Nott'm Forest",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.4203,
-    0.2861,
-    0.2936
+    0.419,
+    0.2859,
+    0.2951
    ],
    "golos": [
-    1.4449,
-    1.1729
+    1.4444,
+    1.1782
    ],
-   "ambas": 0.5408,
-   "mais_1.5": 0.7491,
-   "mais_2.5": 0.486,
-   "mais_3.5": 0.2679,
-   "dnb_casa": 0.5887,
+   "ambas": 0.5419,
+   "mais_1.5": 0.75,
+   "mais_2.5": 0.4872,
+   "mais_3.5": 0.2689,
+   "dnb_casa": 0.5868,
    "intervalo": [
-    0.353,
-    0.4248,
-    0.2222
+    0.3524,
+    0.4245,
+    0.2231
    ]
   },
   "estado": "pendente",
@@ -165089,25 +165238,25 @@
   "hora": "19:45",
   "casa": "Paris Basketball",
   "fora": "Crvena Zvezda Meridianbet Belgrade",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4506,
+   "vencedor": 0.4507,
    "pontos": [
-    88.9048,
-    90.34
+    88.9042,
+    90.3372
    ],
    "handicap": [
     -1.5,
-    0.5022
+    0.5023
    ],
    "total": [
     179.5,
-    0.4948
+    0.4947
    ],
    "total_80": [
     [
-     154.2768,
-     204.2129
+     154.273,
+     204.2097
     ],
     0.8
    ]
@@ -165123,26 +165272,26 @@
   "hora": "20:15",
   "casa": "Aston Villa",
   "fora": "Liverpool",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.3908,
-    0.2638,
-    0.3454
+    0.3921,
+    0.2636,
+    0.3443
    ],
    "golos": [
-    1.5752,
-    1.4712
+    1.5794,
+    1.4699
    ],
-   "ambas": 0.6225,
-   "mais_1.5": 0.8193,
-   "mais_2.5": 0.5871,
-   "mais_3.5": 0.3632,
-   "dnb_casa": 0.5308,
+   "ambas": 0.6229,
+   "mais_1.5": 0.8197,
+   "mais_2.5": 0.5878,
+   "mais_3.5": 0.3638,
+   "dnb_casa": 0.5324,
    "intervalo": [
-    0.3482,
-    0.3915,
-    0.2602
+    0.3492,
+    0.3912,
+    0.2596
    ]
   },
   "estado": "pendente",
@@ -165156,26 +165305,26 @@
   "hora": "20:15",
   "casa": "Ipswich",
   "fora": "Chelsea",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
-    0.2196,
-    0.223,
-    0.5573
+    0.2191,
+    0.2227,
+    0.5582
    ],
    "golos": [
-    1.3247,
-    2.1678
+    1.3237,
+    2.1706
    ],
    "ambas": 0.6593,
-   "mais_1.5": 0.8726,
-   "mais_2.5": 0.6778,
-   "mais_3.5": 0.4618,
-   "dnb_casa": 0.2827,
+   "mais_1.5": 0.8727,
+   "mais_2.5": 0.6781,
+   "mais_3.5": 0.4622,
+   "dnb_casa": 0.2819,
    "intervalo": [
-    0.2441,
-    0.3619,
-    0.3941
+    0.2438,
+    0.3617,
+    0.3946
    ]
   },
   "estado": "pendente",
@@ -165189,7 +165338,7 @@
   "hora": "20:15",
   "casa": "Lusitania FC",
   "fora": "Leiria",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
     0.4809,
@@ -165198,9 +165347,9 @@
    ],
    "golos": [
     1.8102,
-    1.3669
+    1.367
    ],
-   "ambas": 0.6219,
+   "ambas": 0.622,
    "mais_1.5": 0.8245,
    "mais_2.5": 0.6153,
    "mais_3.5": 0.3924,
@@ -165211,9 +165360,9 @@
     0.2487
    ],
    "mercado_1x2": [
-    0.3967,
-    0.2781,
-    0.3252
+    0.3946,
+    0.2815,
+    0.3239
    ]
   },
   "estado": "pendente",
@@ -165227,28 +165376,28 @@
   "hora": "21:00",
   "casa": "New York Islanders",
   "fora": "Washington Capitals",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4581,
+   "vencedor": 0.4587,
    "60min": [
-    0.3194,
+    0.3199,
     0.2666,
-    0.4141
+    0.4135
    ],
    "golos": [
-    2.4083,
-    2.6776
+    2.4102,
+    2.6761
    ],
    "prolongamento": 0.2666,
    "total": [
     5.5,
-    0.3549
+    0.355
    ],
    "puck_casa": [
     -1.5,
-    0.2262
+    0.2267
    ],
-   "ambas": 0.8196
+   "ambas": 0.8197
   },
   "estado": "pendente",
   "resultado": null
@@ -165261,25 +165410,25 @@
   "hora": "00:00",
   "casa": "Detroit Pistons",
   "fora": "New Orleans Pelicans",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.756,
+   "vencedor": 0.7577,
    "pontos": [
-    118.4937,
-    107.6033
+    118.4731,
+    107.5296
    ],
    "handicap": [
     10.5,
-    0.5099
+    0.5113
    ],
    "total": [
     226.5,
-    0.492
+    0.49
    ],
    "total_80": [
     [
-     200.4566,
-     251.7373
+     200.4709,
+     251.5344
     ],
     0.8
    ]
@@ -165295,28 +165444,28 @@
   "hora": "00:00",
   "casa": "Florida Panthers",
   "fora": "Buffalo Sabres",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.56,
+   "vencedor": 0.5655,
    "60min": [
-    0.426,
-    0.2574,
-    0.3166
+    0.432,
+    0.2566,
+    0.3114
    ],
    "golos": [
-    2.8611,
-    2.5178
+    2.8825,
+    2.5049
    ],
-   "prolongamento": 0.2574,
+   "prolongamento": 0.2566,
    "total": [
     5.5,
-    0.4094
+    0.411
    ],
    "puck_casa": [
     -1.5,
-    0.32
+    0.3254
    ],
-   "ambas": 0.8423
+   "ambas": 0.8425
   },
   "estado": "pendente",
   "resultado": null
@@ -165329,25 +165478,25 @@
   "hora": "00:30",
   "casa": "Toronto Raptors",
   "fora": "Washington Wizards",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.707,
+   "vencedor": 0.699,
    "pontos": [
-    118.7364,
-    110.1861
+    118.6525,
+    110.4881
    ],
    "handicap": [
     8.5,
-    0.5013
+    0.4914
    ],
    "total": [
-    228.5,
-    0.5084
+    229.5,
+    0.4928
    ],
    "total_80": [
     [
-     203.2821,
-     254.5628
+     203.6089,
+     254.6723
     ],
     0.8
    ]
@@ -165363,28 +165512,28 @@
   "hora": "00:30",
   "casa": "Boston Bruins",
   "fora": "Edmonton Oilers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3085,
+   "vencedor": 0.309,
    "60min": [
-    0.1906,
-    0.2265,
-    0.5829
+    0.191,
+    0.2267,
+    0.5823
    ],
    "golos": [
-    2.0934,
-    3.323
+    2.0952,
+    3.3212
    ],
-   "prolongamento": 0.2265,
+   "prolongamento": 0.2267,
    "total": [
     5.5,
-    0.4193
+    0.4192
    ],
    "puck_casa": [
     -1.5,
-    0.1273
+    0.1276
    ],
-   "ambas": 0.8188
+   "ambas": 0.819
   },
   "estado": "pendente",
   "resultado": null
@@ -165397,25 +165546,25 @@
   "hora": "01:00",
   "casa": "Chicago Bulls",
   "fora": "Boston Celtics",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2722,
+   "vencedor": 0.2712,
    "pontos": [
-    109.0422,
-    118.5623
+    109.0388,
+    118.5765
    ],
    "handicap": [
     -9.5,
-    0.4995
+    0.499
    ],
    "total": [
     227.5,
-    0.5021
+    0.5023
    ],
    "total_80": [
     [
-     201.9641,
-     253.2449
+     202.0835,
+     253.147
     ],
     0.8
    ]
@@ -165431,25 +165580,25 @@
   "hora": "02:00",
   "casa": "Phoenix Suns",
   "fora": "Philadelphia 76ers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5491,
+   "vencedor": 0.5478,
    "pontos": [
-    113.0297,
-    111.0922
+    113.0159,
+    111.1361
    ],
    "handicap": [
     1.5,
-    0.5111
+    0.5097
    ],
    "total": [
     224.5,
-    0.4925
+    0.493
    ],
    "total_80": [
     [
-     198.4815,
-     249.7622
+     198.6203,
+     249.6838
     ],
     0.8
    ]
@@ -165465,25 +165614,25 @@
   "hora": "02:00",
   "casa": "Utah Jazz",
   "fora": "New York Knicks",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3539,
+   "vencedor": 0.3509,
    "pontos": [
-    109.1624,
-    115.0474
+    109.0812,
+    115.0749
    ],
    "handicap": [
     -5.5,
-    0.4902
+    0.4874
    ],
    "total": [
     224.5,
-    0.4942
+    0.4931
    ],
    "total_80": [
     [
-     198.5694,
-     249.8502
+     198.6244,
+     249.6878
     ],
     0.8
    ]
@@ -165499,28 +165648,28 @@
   "hora": "02:30",
   "casa": "Vancouver Canucks",
   "fora": "Seattle Kraken",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.2868,
+   "vencedor": 0.2873,
    "60min": [
-    0.1757,
-    0.2135,
-    0.6108
+    0.1761,
+    0.2136,
+    0.6102
    ],
    "golos": [
-    2.125,
-    3.5307
+    2.1269,
+    3.529
    ],
-   "prolongamento": 0.2135,
+   "prolongamento": 0.2136,
    "total": [
     5.5,
     0.4643
    ],
    "puck_casa": [
     -1.5,
-    0.1173
+    0.1176
    ],
-   "ambas": 0.8304
+   "ambas": 0.8306
   },
   "estado": "pendente",
   "resultado": null
@@ -165533,25 +165682,25 @@
   "hora": "03:00",
   "casa": "Golden State Warriors",
   "fora": "Houston Rockets",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.352,
+   "vencedor": 0.3471,
    "pontos": [
-    109.8169,
-    115.7828
+    109.6344,
+    115.7881
    ],
    "handicap": [
-    -5.5,
-    0.4882
+    -6.5,
+    0.5088
    ],
    "total": [
     225.5,
-    0.502
+    0.4984
    ],
    "total_80": [
     [
-     199.9593,
-     251.24
+     199.8908,
+     250.9543
     ],
     0.8
    ]
@@ -165567,28 +165716,28 @@
   "hora": "03:00",
   "casa": "Los Angeles Kings",
   "fora": "Toronto Maple Leafs",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6643,
+   "vencedor": 0.6649,
    "60min": [
-    0.5378,
-    0.243,
-    0.2192
+    0.5385,
+    0.2428,
+    0.2187
    ],
    "golos": [
-    3.0987,
-    2.1125
+    3.1014,
+    2.1109
    ],
-   "prolongamento": 0.243,
+   "prolongamento": 0.2428,
    "total": [
     5.5,
-    0.3799
+    0.3801
    ],
    "puck_casa": [
     -1.5,
-    0.4209
+    0.4217
    ],
-   "ambas": 0.8123
+   "ambas": 0.8122
   },
   "estado": "pendente",
   "resultado": null
@@ -165601,25 +165750,25 @@
   "hora": "06:30",
   "casa": "Illawarra Hawks",
   "fora": "South East Melbourne Phoenix",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4725,
+   "vencedor": 0.4631,
    "pontos": [
-    100.8581,
-    101.8144
+    100.7418,
+    102.0229
    ],
    "handicap": [
-    -0.5,
-    0.4869
+    -1.5,
+    0.5063
    ],
    "total": [
     202.5,
-    0.5036
+    0.5055
    ],
    "total_80": [
     [
-     178.0728,
-     227.2723
+     178.2786,
+     227.2508
     ],
     0.8
    ]
@@ -165635,25 +165784,25 @@
   "hora": "08:30",
   "casa": "Cairns Taipans",
   "fora": "New Zealand Breakers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4669,
+   "vencedor": 0.4661,
    "pontos": [
-    92.5054,
-    93.6567
+    92.483,
+    93.6604
    ],
    "handicap": [
     -1.5,
-    0.51
+    0.5093
    ],
    "total": [
     186.5,
-    0.493
+    0.4926
    ],
    "total_80": [
     [
-     161.5623,
-     210.7618
+     161.6572,
+     210.6294
     ],
     0.8
    ]
@@ -165669,25 +165818,25 @@
   "hora": "10:00",
   "casa": "Suwon KT Sonicboom",
   "fora": "Goyang Sono Skygunners",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4726,
+   "vencedor": 0.4831,
    "pontos": [
-    84.673,
-    85.505
+    84.6762,
+    85.1855
    ],
    "handicap": [
     -0.5,
-    0.4891
+    0.4997
    ],
    "total": [
-    170.5,
-    0.4929
+    169.5,
+    0.508
    ],
    "total_80": [
     [
-     146.888,
-     193.4681
+     146.6368,
+     193.0867
     ],
     0.8
    ]
@@ -165703,25 +165852,25 @@
   "hora": "11:35",
   "casa": "Zhejiang Chouzhou",
   "fora": "Fujian",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.8093,
+   "vencedor": 0.8084,
    "pontos": [
-    91.6377,
-    80.2698
+    91.576,
+    80.2576
    ],
    "handicap": [
     11.5,
-    0.4959
+    0.4944
    ],
    "total": [
     171.5,
-    0.5091
+    0.5073
    ],
    "total_80": [
     [
-     149.0643,
-     194.7507
+     148.4373,
+     195.2299
     ],
     0.8
    ]
@@ -165737,25 +165886,25 @@
   "hora": "12:00",
   "casa": "Guangdong",
   "fora": "Liaoning",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5699,
+   "vencedor": 0.5587,
    "pontos": [
-    92.3021,
-    90.0145
+    93.0706,
+    91.1524
    ],
    "handicap": [
-    2.5,
-    0.4935
+    1.5,
+    0.5128
    ],
    "total": [
-    182.5,
-    0.4959
+    184.5,
+    0.4939
    ],
    "total_80": [
     [
-     159.4734,
-     205.1598
+     160.8267,
+     207.6193
     ],
     0.8
    ]
@@ -165771,25 +165920,25 @@
   "hora": "12:30",
   "casa": "Anyang Jung Kwan Jang Red Boosters",
   "fora": "Seoul Samsung Thunders",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6842,
+   "vencedor": 0.6889,
    "pontos": [
-    81.9833,
-    76.1845
+    81.8893,
+    75.9627
    ],
    "handicap": [
     5.5,
-    0.5099
+    0.5141
    ],
    "total": [
-    158.5,
-    0.4927
+    157.5,
+    0.5077
    ],
    "total_80": [
     [
-     134.8778,
-     181.4579
+     134.627,
+     181.0769
     ],
     0.8
    ]
@@ -165805,25 +165954,25 @@
   "hora": "13:00",
   "casa": "Alba Berlin",
   "fora": "Rostock",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5811,
+   "vencedor": 0.6065,
    "pontos": [
-    84.4765,
-    81.573
+    86.0766,
+    82.2302
    ],
    "handicap": [
-    2.5,
-    0.5113
+    3.5,
+    0.5097
    ],
    "total": [
-    166.5,
-    0.4889
+    168.5,
+    0.4953
    ],
    "total_80": [
     [
-     145.2345,
-     186.8646
+     147.2315,
+     189.3821
     ],
     0.8
    ]
@@ -165839,7 +165988,7 @@
   "hora": "13:10",
   "casa": "Al Ettifaq",
   "fora": "Al Fayha",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
     0.4431,
@@ -165861,9 +166010,9 @@
     0.2448
    ],
    "mercado_1x2": [
-    0.4891,
-    0.254,
-    0.2569
+    0.4871,
+    0.2564,
+    0.2564
    ]
   },
   "estado": "pendente",
@@ -165877,7 +166026,7 @@
   "hora": "15:10",
   "casa": "Al Kholood",
   "fora": "Al Hazem",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
     0.4229,
@@ -165899,9 +166048,9 @@
     0.2837
    ],
    "mercado_1x2": [
-    0.4871,
-    0.2536,
-    0.2593
+    0.4585,
+    0.2596,
+    0.2818
    ]
   },
   "estado": "pendente",
@@ -165915,12 +166064,12 @@
   "hora": "16:00",
   "casa": "Sheffield Sharks",
   "fora": "Manchester Basketball",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6084,
+   "vencedor": 0.6083,
    "pontos": [
-    86.0837,
-    82.4815
+    86.0836,
+    82.4825
    ],
    "handicap": [
     3.5,
@@ -165932,8 +166081,8 @@
    ],
    "total_80": [
     [
-     144.4529,
-     192.6776
+     144.4531,
+     192.6792
     ],
     0.8
    ]
@@ -165949,7 +166098,7 @@
   "hora": "17:00",
   "casa": "Al Ittihad",
   "fora": "Al Taawon",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
    "1x2": [
     0.5557,
@@ -165987,25 +166136,25 @@
   "hora": "18:00",
   "casa": "Charlotte Hornets",
   "fora": "San Antonio Spurs",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3155,
+   "vencedor": 0.3213,
    "pontos": [
-    102.857,
-    110.3985
+    102.9598,
+    110.2262
    ],
    "handicap": [
     -7.5,
-    0.4989
+    0.506
    ],
    "total": [
     213.5,
-    0.4951
+    0.4937
    ],
    "total_80": [
     [
-     187.6151,
-     238.8959
+     187.6543,
+     238.7178
     ],
     0.8
    ]
@@ -166021,28 +166170,28 @@
   "hora": "19:00",
   "casa": "Columbus Blue Jackets",
   "fora": "Washington Capitals",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3439,
+   "vencedor": 0.3444,
    "60min": [
-    0.2184,
-    0.2412,
-    0.5404
+    0.2188,
+    0.2414,
+    0.5398
    ],
    "golos": [
-    2.1398,
-    3.1204
+    2.1415,
+    3.1188
    ],
-   "prolongamento": 0.2412,
+   "prolongamento": 0.2414,
    "total": [
     5.5,
     0.3891
    ],
    "puck_casa": [
     -1.5,
-    0.1475
+    0.1478
    ],
-   "ambas": 0.816
+   "ambas": 0.8162
   },
   "estado": "pendente",
   "resultado": null
@@ -166055,28 +166204,28 @@
   "hora": "19:00",
   "casa": "Detroit Red Wings",
   "fora": "Carolina Hurricanes",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.1422,
+   "vencedor": 0.1425,
    "60min": [
-    0.068,
-    0.1427,
-    0.7894
+    0.0682,
+    0.1429,
+    0.7889
    ],
    "golos": [
-    1.4434,
-    4.0125
+    1.4447,
+    4.0106
    ],
-   "prolongamento": 0.1427,
+   "prolongamento": 0.1429,
    "total": [
     5.5,
-    0.4366
+    0.4364
    ],
    "puck_casa": [
     -1.5,
-    0.0407
+    0.0408
    ],
-   "ambas": 0.7214
+   "ambas": 0.7217
   },
   "estado": "pendente",
   "resultado": null
@@ -166089,28 +166238,28 @@
   "hora": "19:00",
   "casa": "Ottawa Senators",
   "fora": "Pittsburgh Penguins",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7059,
+   "vencedor": 0.7064,
    "60min": [
-    0.5875,
-    0.2276,
-    0.1849
+    0.5881,
+    0.2274,
+    0.1845
    ],
    "golos": [
-    3.2845,
-    2.0121
+    3.2868,
+    2.0107
    ],
-   "prolongamento": 0.2276,
+   "prolongamento": 0.2274,
    "total": [
     5.5,
-    0.3971
+    0.3973
    ],
    "puck_casa": [
     -1.5,
-    0.4702
+    0.4708
    ],
-   "ambas": 0.8071
+   "ambas": 0.8069
   },
   "estado": "pendente",
   "resultado": null
@@ -166123,28 +166272,28 @@
   "hora": "19:00",
   "casa": "Tampa Bay Lightning",
   "fora": "Montreal Canadiens",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.5152,
+   "vencedor": 0.5111,
    "60min": [
-    0.3752,
-    0.2689,
-    0.3559
+    0.3712,
+    0.2687,
+    0.3601
    ],
    "golos": [
-    2.5692,
-    2.5012
+    2.5605,
+    2.5166
    ],
-   "prolongamento": 0.2689,
+   "prolongamento": 0.2687,
    "total": [
     5.5,
-    0.3519
+    0.3531
    ],
    "puck_casa": [
     -1.5,
-    0.2727
+    0.2694
    ],
-   "ambas": 0.8199
+   "ambas": 0.8205
   },
   "estado": "pendente",
   "resultado": null
@@ -166157,25 +166306,25 @@
   "hora": "20:00",
   "casa": "Atlanta Hawks",
   "fora": "Milwaukee Bucks",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.7858,
+   "vencedor": 0.7828,
    "pontos": [
-    121.8132,
-    109.38
+    121.6887,
+    109.4537
    ],
    "handicap": [
     12.5,
-    0.4983
+    0.4932
    ],
    "total": [
     231.5,
-    0.4939
+    0.4928
    ],
    "total_80": [
     [
-     205.5528,
-     256.8336
+     205.6106,
+     256.6741
     ],
     0.8
    ]
@@ -166191,25 +166340,25 @@
   "hora": "20:00",
   "casa": "Cleveland Cavaliers",
   "fora": "LA Clippers",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6141,
+   "vencedor": 0.6152,
    "pontos": [
-    116.8206,
-    112.2652
+    116.8591,
+    112.273
    ],
    "handicap": [
     4.5,
-    0.5014
+    0.5022
    ],
    "total": [
     229.5,
-    0.4917
+    0.4926
    ],
    "total_80": [
     [
-     203.4454,
-     254.7262
+     203.6004,
+     254.6639
     ],
     0.8
    ]
@@ -166225,25 +166374,25 @@
   "hora": "20:00",
   "casa": "Indiana Pacers",
   "fora": "Orlando Magic",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4864,
+   "vencedor": 0.4866,
    "pontos": [
-    112.2159,
-    112.7503
+    112.1893,
+    112.7151
    ],
    "handicap": [
     -0.5,
-    0.4991
+    0.4993
    ],
    "total": [
     224.5,
-    0.5093
+    0.5081
    ],
    "total_80": [
     [
-     199.3257,
-     250.6065
+     199.3726,
+     250.4361
     ],
     0.8
    ]
@@ -166259,26 +166408,26 @@
   "hora": "20:00",
   "casa": "Vegas Golden Knights",
   "fora": "St. Louis Blues",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.6039,
+   "vencedor": 0.6045,
    "60min": [
-    0.4732,
-    0.2511,
-    0.2757
+    0.4739,
+    0.251,
+    0.2752
    ],
    "golos": [
-    3.0099,
-    2.3935
+    3.012,
+    2.3922
    ],
-   "prolongamento": 0.2511,
+   "prolongamento": 0.251,
    "total": [
     5.5,
-    0.4144
+    0.4146
    ],
    "puck_casa": [
     -1.5,
-    0.3628
+    0.3634
    ],
    "ambas": 0.8394
   },
@@ -166293,25 +166442,25 @@
   "hora": "21:00",
   "casa": "Minnesota Timberwolves",
   "fora": "Denver Nuggets",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.561,
+   "vencedor": 0.5533,
    "pontos": [
-    117.3126,
-    114.9029
+    117.0245,
+    114.9251
    ],
    "handicap": [
     2.5,
-    0.4977
+    0.4898
    ],
    "total": [
-    232.5,
-    0.4943
+    231.5,
+    0.509
    ],
    "total_80": [
     [
-     206.5752,
-     257.856
+     206.4179,
+     257.4814
     ],
     0.8
    ]
@@ -166327,25 +166476,25 @@
   "hora": "23:00",
   "casa": "Sacramento Kings",
   "fora": "Brooklyn Nets",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.4031,
+   "vencedor": 0.4002,
    "pontos": [
-    110.3296,
-    114.1813
+    110.2183,
+    114.1781
    ],
    "handicap": [
     -3.5,
-    0.4911
+    0.4883
    ],
    "total": [
     224.5,
-    0.5002
+    0.4979
    ],
    "total_80": [
     [
-     198.8706,
-     250.1513
+     198.8646,
+     249.9281
     ],
     0.8
    ]
@@ -166361,28 +166510,28 @@
   "hora": "23:00",
   "casa": "Utah Mammoth",
   "fora": "Colorado Avalanche",
-  "feita_em": "2026-12-26T20:24Z",
+  "feita_em": "2026-12-27T12:31Z",
   "p": {
-   "vencedor": 0.3402,
+   "vencedor": 0.3407,
    "60min": [
-    0.2172,
-    0.2362,
-    0.5466
+    0.2177,
+    0.2364,
+    0.546
    ],
    "golos": [
-    2.1979,
-    3.2158
+    2.1999,
+    3.2143
    ],
-   "prolongamento": 0.2362,
+   "prolongamento": 0.2364,
    "total": [
     5.5,
-    0.4178
+    0.4179
    ],
    "puck_casa": [
     -1.5,
-    0.1475
+    0.1478
    ],
-   "ambas": 0.8275
+   "ambas": 0.8277
   },
   "estado": "pendente",
   "resultado": null
