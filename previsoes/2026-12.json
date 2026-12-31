@@ -111104,7 +111104,7 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -111923,7 +111923,7 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -112222,7 +112222,7 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -112796,7 +112796,7 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -162184,8 +162184,13 @@
     0.374
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 2,
+   "casa_int": 1,
+   "fora_int": 1
+  }
  },
  {
   "id": "basquetebol|BBL|2026-12-29|Wurzburg|Jena",
@@ -162629,8 +162634,13 @@
     0.5268
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 5,
+   "casa_int": 0,
+   "fora_int": 3
+  }
  },
  {
   "id": "futebol|ENG|2026-12-29|Tottenham|Brighton",
@@ -162667,8 +162677,13 @@
     0.423
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 1,
+   "casa_int": 1,
+   "fora_int": 1
+  }
  },
  {
   "id": "basquetebol|EUR|2026-12-29|Partizan Mozzart Bet Belgrade|Zalgiris Kaunas",
@@ -162779,8 +162794,13 @@
     0.5915
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 0,
+   "casa_int": 0,
+   "fora_int": 0
+  }
  },
  {
   "id": "futebol|POR|2026-12-29|Benfica|Sp Lisbon",
@@ -162817,8 +162837,13 @@
     0.2075
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 3,
+   "fora": 1,
+   "casa_int": 2,
+   "fora_int": 1
+  }
  },
  {
   "id": "basquetebol|NBB|2026-12-29|Pinheiros|Sesi Franca",
@@ -163147,8 +163172,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 104,
+   "fora": 65
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-30|Atlanta Hawks|Chicago Bulls",
@@ -167350,8 +167378,13 @@
     0.5368
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 3,
+   "casa_int": 1,
+   "fora_int": 2
+  }
  },
  {
   "id": "futebol|ENG|2026-12-30|Crystal Palace|Bournemouth",
@@ -167388,8 +167421,13 @@
     0.4742
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "casa_int": 0,
+   "fora_int": 0
+  }
  },
  {
   "id": "futebol|ENG|2026-12-30|Fulham|Arsenal",
@@ -167426,8 +167464,13 @@
     0.637
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 2,
+   "casa_int": 1,
+   "fora_int": 2
+  }
  },
  {
   "id": "futebol|ENG|2026-12-30|Man United|Sunderland",
@@ -167464,8 +167507,13 @@
     0.1752
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "casa_int": 1,
+   "fora_int": 0
+  }
  },
  {
   "id": "futebol|ENG|2026-12-30|Newcastle|Nott'm Forest",
@@ -167502,8 +167550,13 @@
     0.2777
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 2,
+   "casa_int": 2,
+   "fora_int": 0
+  }
  },
  {
   "id": "basquetebol|EUR|2026-12-30|Paris Basketball|Crvena Zvezda Meridianbet Belgrade",
@@ -167536,8 +167589,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 73,
+   "fora": 80
+  }
  },
  {
   "id": "futebol|ENG|2026-12-30|Aston Villa|Liverpool",
@@ -167574,8 +167630,13 @@
     0.38
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 5,
+   "casa_int": 2,
+   "fora_int": 1
+  }
  },
  {
   "id": "futebol|ENG|2026-12-30|Ipswich|Chelsea",
@@ -167612,8 +167673,13 @@
     0.5849
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 4,
+   "casa_int": 0,
+   "fora_int": 1
+  }
  },
  {
   "id": "futebol|PO2|2026-12-30|Lusitania FC|Leiria",
@@ -167650,8 +167716,11 @@
     0.3036
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 3,
+   "fora": 3
+  }
  },
  {
   "id": "futebol|POR|2026-12-30|Estoril|Alverca",
@@ -167688,8 +167757,13 @@
     0.3499
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 1,
+   "casa_int": 1,
+   "fora_int": 0
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-30|New York Islanders|Washington Capitals",
@@ -167722,8 +167796,13 @@
    ],
    "ambas": 0.8255
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 4,
+   "casa_60": 2,
+   "fora_60": 4
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-31|Detroit Pistons|New Orleans Pelicans",
@@ -167756,8 +167835,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 115,
+   "fora": 97
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-31|Florida Panthers|Buffalo Sabres",
@@ -167790,8 +167872,13 @@
    ],
    "ambas": 0.843
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 4,
+   "fora": 3,
+   "casa_60": 3,
+   "fora_60": 3
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-31|Toronto Raptors|Washington Wizards",
@@ -167824,8 +167911,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 113,
+   "fora": 100
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-31|Boston Bruins|Edmonton Oilers",
@@ -167858,8 +167948,13 @@
    ],
    "ambas": 0.8296
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 4,
+   "casa_60": 1,
+   "fora_60": 4
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-31|Chicago Bulls|Boston Celtics",
@@ -167892,8 +167987,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 100,
+   "fora": 115
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-31|Phoenix Suns|Philadelphia 76ers",
@@ -167926,8 +168024,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 123,
+   "fora": 117
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-31|Utah Jazz|New York Knicks",
@@ -167960,8 +168061,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 111,
+   "fora": 115
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-31|Vancouver Canucks|Seattle Kraken",
@@ -167994,8 +168098,13 @@
    ],
    "ambas": 0.8292
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 3,
+   "fora": 1,
+   "casa_60": 3,
+   "fora_60": 1
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-31|Golden State Warriors|Houston Rockets",
@@ -168028,8 +168137,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 106,
+   "fora": 105
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-31|Los Angeles Kings|Toronto Maple Leafs",
@@ -168062,8 +168174,13 @@
    ],
    "ambas": 0.8075
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 3,
+   "fora": 2,
+   "casa_60": 3,
+   "fora_60": 2
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|Golovina M.|Naklo T.",
@@ -168089,8 +168206,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 12,
+   "jogos_fora": 8,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|Nepliy E.|Leong S. L. X.",
@@ -168116,8 +168240,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 14,
+   "jogos_fora": 11,
+   "set1": 0,
+   "tiebreaks": 1
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|Seidel E.|Yamazaki I.",
@@ -168143,8 +168274,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1,
+   "jogos_casa": 13,
+   "jogos_fora": 15,
+   "set1": 1,
+   "tiebreaks": 1
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|Yashina E.|Zaytseva K.",
@@ -168170,8 +168308,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1,
+   "jogos_casa": 18,
+   "jogos_fora": 12,
+   "set1": 0,
+   "tiebreaks": 1
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|Mundhe P. A.|Bhamidipaty S. R.",
@@ -168197,8 +168342,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 5,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|Rao S. S.|Milovanova V.",
@@ -168224,8 +168376,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 5,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|Reguer A.|Pawlikowska Z.",
@@ -168251,8 +168410,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 4,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|Yamalapalli S.|Goto R.",
@@ -168278,8 +168444,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 12,
+   "jogos_fora": 7,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "basquetebol|NBL|2026-12-31|Illawarra Hawks|South East Melbourne Phoenix",
@@ -168312,8 +168485,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 93,
+   "fora": 100
+  }
  },
  {
   "id": "basquetebol|NBL|2026-12-31|Cairns Taipans|New Zealand Breakers",
@@ -168346,8 +168522,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 83,
+   "fora": 104
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|Cirotte A.|Phanthala M.",
@@ -168373,8 +168552,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 13,
+   "jogos_fora": 7,
+   "set1": 0,
+   "tiebreaks": 1
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|Han J.|Zabolotnaia E.",
@@ -168400,8 +168586,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 7,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|Pikkaart C.|Banks A.",
@@ -168427,8 +168620,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 2,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|Zoppas L.|Ren K.",
@@ -168454,8 +168654,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 3,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|El Sayed A.|Wainwright M.",
@@ -168481,8 +168688,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 12,
+   "jogos_fora": 3,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|Kumru A.|Michalkova B.",
@@ -168508,8 +168722,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 0,
+   "jogos_casa": 12,
+   "jogos_fora": 1,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|Mandelikova K.|Sholokhova M.",
@@ -168535,8 +168756,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 0,
+   "fora": 2,
+   "jogos_casa": 5,
+   "jogos_fora": 12,
+   "set1": 1,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "tenis|ITF|2026-12-31|RuoXi M.|Jialin T.",
@@ -168562,8 +168790,15 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1,
+   "jogos_casa": 12,
+   "jogos_fora": 13,
+   "set1": 0,
+   "tiebreaks": 0
+  }
  },
  {
   "id": "basquetebol|KBL|2026-12-31|Suwon KT Sonicboom|Goyang Sono Skygunners",
@@ -168596,8 +168831,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 92,
+   "fora": 90
+  }
  },
  {
   "id": "basquetebol|CBA|2026-12-31|Zhejiang Chouzhou|Fujian",
@@ -168630,8 +168868,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 90,
+   "fora": 66
+  }
  },
  {
   "id": "basquetebol|CBA|2026-12-31|Guangdong|Liaoning",
@@ -168664,8 +168905,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 98,
+   "fora": 69
+  }
  },
  {
   "id": "basquetebol|KBL|2026-12-31|Anyang Jung Kwan Jang Red Boosters|Seoul Samsung Thunders",
@@ -168781,7 +169025,7 @@
   "hora": "15:10",
   "casa": "Al Kholood",
   "fora": "Al Hazem",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
    "1x2": [
     0.4229,
@@ -168801,11 +169045,6 @@
     0.3515,
     0.3649,
     0.2837
-   ],
-   "mercado_1x2": [
-    0.4602,
-    0.2557,
-    0.2841
    ]
   },
   "estado": "pendente",
@@ -168819,12 +169058,12 @@
   "hora": "16:00",
   "casa": "Sheffield Sharks",
   "fora": "Manchester Basketball",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
    "vencedor": 0.5574,
    "pontos": [
-    84.7077,
-    82.809
+    84.7085,
+    82.8101
    ],
    "handicap": [
     1.5,
@@ -168832,12 +169071,12 @@
    ],
    "total": [
     167.5,
-    0.5003
+    0.5004
    ],
    "total_80": [
     [
-     142.883,
-     192.1504
+     142.8842,
+     192.153
     ],
     0.8
    ]
@@ -168853,7 +169092,7 @@
   "hora": "17:00",
   "casa": "Al Ittihad",
   "fora": "Al Taawon",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
    "1x2": [
     0.5557,
@@ -168873,11 +169112,6 @@
     0.4154,
     0.4097,
     0.1749
-   ],
-   "mercado_1x2": [
-    0.6154,
-    0.2137,
-    0.1709
    ]
   },
   "estado": "pendente",
@@ -168891,25 +169125,25 @@
   "hora": "18:00",
   "casa": "Charlotte Hornets",
   "fora": "San Antonio Spurs",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
-   "vencedor": 0.3126,
+   "vencedor": 0.3202,
    "pontos": [
-    103.1823,
-    110.7844
+    103.0082,
+    110.3003
    ],
    "handicap": [
     -7.5,
-    0.4974
+    0.5053
    ],
    "total": [
     213.5,
-    0.5094
+    0.4962
    ],
    "total_80": [
     [
-     188.4725,
-     239.461
+     187.7982,
+     238.8188
     ],
     0.8
    ]
@@ -168925,28 +169159,28 @@
   "hora": "19:00",
   "casa": "Columbus Blue Jackets",
   "fora": "Washington Capitals",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
-   "vencedor": 0.3488,
+   "vencedor": 0.413,
    "60min": [
-    0.2242,
-    0.2394,
-    0.5364
+    0.2737,
+    0.2678,
+    0.4586
    ],
    "golos": [
-    2.2109,
-    3.1698
+    2.1732,
+    2.7022
    ],
-   "prolongamento": 0.2394,
+   "prolongamento": 0.2678,
    "total": [
-    5.5,
-    0.4114
+    4.5,
+    0.5818
    ],
    "puck_casa": [
     -1.5,
-    0.1526
+    0.1877
    ],
-   "ambas": 0.827
+   "ambas": 0.7959
   },
   "estado": "pendente",
   "resultado": null
@@ -168959,28 +169193,28 @@
   "hora": "19:00",
   "casa": "Detroit Red Wings",
   "fora": "Carolina Hurricanes",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
-   "vencedor": 0.1605,
+   "vencedor": 0.2325,
    "60min": [
-    0.0802,
-    0.1543,
-    0.7655
+    0.1254,
+    0.2058,
+    0.6688
    ],
    "golos": [
-    1.5448,
-    3.9427
+    1.6291,
+    3.3381
    ],
-   "prolongamento": 0.1543,
+   "prolongamento": 0.2058,
    "total": [
-    5.5,
-    0.4408
+    4.5,
+    0.5947
    ],
    "puck_casa": [
     -1.5,
-    0.0489
+    0.0781
    ],
-   "ambas": 0.7431
+   "ambas": 0.7426
   },
   "estado": "pendente",
   "resultado": null
@@ -168993,28 +169227,28 @@
   "hora": "19:00",
   "casa": "Ottawa Senators",
   "fora": "Pittsburgh Penguins",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
-   "vencedor": 0.7279,
+   "vencedor": 0.7358,
    "60min": [
-    0.6144,
-    0.2182,
-    0.1675
+    0.6187,
+    0.2249,
+    0.1564
    ],
    "golos": [
-    3.3881,
-    1.956
+    3.1963,
+    1.7601
    ],
-   "prolongamento": 0.2182,
+   "prolongamento": 0.2249,
    "total": [
-    5.5,
-    0.4068
+    4.5,
+    0.5941
    ],
    "puck_casa": [
     -1.5,
-    0.4976
+    0.4968
    ],
-   "ambas": 0.8029
+   "ambas": 0.7631
   },
   "estado": "pendente",
   "resultado": null
@@ -169027,28 +169261,28 @@
   "hora": "19:00",
   "casa": "Tampa Bay Lightning",
   "fora": "Montreal Canadiens",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
-   "vencedor": 0.5317,
+   "vencedor": 0.5789,
    "60min": [
-    0.3923,
-    0.2678,
-    0.34
+    0.4349,
+    0.2767,
+    0.2884
    ],
    "golos": [
-    2.6283,
-    2.4624
+    2.5634,
+    2.1327
    ],
-   "prolongamento": 0.2678,
+   "prolongamento": 0.2767,
    "total": [
-    5.5,
-    0.3557
+    4.5,
+    0.548
    ],
    "puck_casa": [
     -1.5,
-    0.2876
+    0.3203
    ],
-   "ambas": 0.8212
+   "ambas": 0.781
   },
   "estado": "pendente",
   "resultado": null
@@ -169061,25 +169295,25 @@
   "hora": "20:00",
   "casa": "Atlanta Hawks",
   "fora": "Milwaukee Bucks",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
-   "vencedor": 0.7772,
+   "vencedor": 0.7741,
    "pontos": [
-    121.409,
-    109.5353
+    121.1485,
+    109.4054
    ],
    "handicap": [
     11.5,
-    0.5096
+    0.5062
    ],
    "total": [
     230.5,
-    0.5089
+    0.5011
    ],
    "total_80": [
     [
-     205.45,
-     256.4385
+     205.0437,
+     256.0642
     ],
     0.8
    ]
@@ -169095,25 +169329,25 @@
   "hora": "20:00",
   "casa": "Cleveland Cavaliers",
   "fora": "LA Clippers",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
-   "vencedor": 0.6323,
+   "vencedor": 0.6314,
    "pontos": [
-    117.6891,
-    112.4304
+    117.8877,
+    112.6493
    ],
    "handicap": [
     5.5,
-    0.4938
+    0.4933
    ],
    "total": [
     230.5,
-    0.4924
+    0.5007
    ],
    "total_80": [
     [
-     204.6252,
-     255.6137
+     205.0267,
+     256.0473
     ],
     0.8
    ]
@@ -169129,25 +169363,25 @@
   "hora": "20:00",
   "casa": "Indiana Pacers",
   "fora": "Orlando Magic",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
-   "vencedor": 0.4666,
+   "vencedor": 0.4794,
    "pontos": [
-    111.0132,
-    112.3175
+    111.0798,
+    111.8861
    ],
    "handicap": [
-    -1.5,
-    0.505
+    -0.5,
+    0.4922
    ],
    "total": [
-    223.5,
-    0.4966
+    222.5,
+    0.5093
    ],
    "total_80": [
     [
-     197.8365,
-     248.825
+     197.4556,
+     248.4762
     ],
     0.8
    ]
@@ -169163,28 +169397,28 @@
   "hora": "20:00",
   "casa": "Vegas Golden Knights",
   "fora": "St. Louis Blues",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
-   "vencedor": 0.6496,
+   "vencedor": 0.6729,
    "60min": [
-    0.5245,
-    0.2404,
-    0.2351
+    0.5447,
+    0.2463,
+    0.209
    ],
    "golos": [
-    3.1813,
-    2.27
+    3.0141,
+    1.9915
    ],
-   "prolongamento": 0.2404,
+   "prolongamento": 0.2463,
    "total": [
     5.5,
-    0.4242
+    0.3418
    ],
    "puck_casa": [
     -1.5,
-    0.4111
+    0.4249
    ],
-   "ambas": 0.835
+   "ambas": 0.7916
   },
   "estado": "pendente",
   "resultado": null
@@ -169197,25 +169431,25 @@
   "hora": "21:00",
   "casa": "Minnesota Timberwolves",
   "fora": "Denver Nuggets",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
-   "vencedor": 0.5584,
+   "vencedor": 0.5578,
    "pontos": [
-    116.6055,
-    114.3172
+    116.5618,
+    114.2912
    ],
    "handicap": [
     2.5,
-    0.4946
+    0.4941
    ],
    "total": [
     230.5,
-    0.5085
+    0.5071
    ],
    "total_80": [
     [
-     205.4284,
-     256.4169
+     205.3427,
+     256.3633
     ],
     0.8
    ]
@@ -169231,25 +169465,25 @@
   "hora": "23:00",
   "casa": "Sacramento Kings",
   "fora": "Brooklyn Nets",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
-   "vencedor": 0.4027,
+   "vencedor": 0.3856,
    "pontos": [
-    110.5589,
-    114.3924
+    110.4124,
+    114.953
    ],
    "handicap": [
-    -3.5,
-    0.4915
+    -4.5,
+    0.499
    ],
    "total": [
-    224.5,
-    0.509
+    225.5,
+    0.4973
    ],
    "total_80": [
     [
-     199.457,
-     250.4455
+     199.8551,
+     250.8757
     ],
     0.8
    ]
@@ -169265,28 +169499,28 @@
   "hora": "23:00",
   "casa": "Utah Mammoth",
   "fora": "Colorado Avalanche",
-  "feita_em": "2026-12-30T22:05Z",
+  "feita_em": "2026-12-31T13:54Z",
   "p": {
-   "vencedor": 0.3413,
+   "vencedor": 0.4149,
    "60min": [
-    0.2181,
-    0.2367,
-    0.5452
+    0.2759,
+    0.2669,
+    0.4571
    ],
    "golos": [
-    2.1996,
-    3.2095
+    2.1955,
+    2.7152
    ],
-   "prolongamento": 0.2367,
+   "prolongamento": 0.2669,
    "total": [
-    5.5,
-    0.4169
+    4.5,
+    0.5883
    ],
    "puck_casa": [
     -1.5,
-    0.1482
+    0.1898
    ],
-   "ambas": 0.8275
+   "ambas": 0.7995
   },
   "estado": "pendente",
   "resultado": null
