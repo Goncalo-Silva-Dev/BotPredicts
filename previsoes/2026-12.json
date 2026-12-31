@@ -114038,7 +114038,7 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -115315,7 +115315,7 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -116077,7 +116077,7 @@
     0.8
    ]
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -168942,8 +168942,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 100,
+   "fora": 64
+  }
  },
  {
   "id": "basquetebol|BBL|2026-12-31|Alba Berlin|Rostock",
@@ -168976,8 +168979,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 86,
+   "fora": 97
+  }
  },
  {
   "id": "futebol|SAU|2026-12-31|Al Ettifaq|Al Fayha",
@@ -169014,8 +169020,11 @@
     0.2599
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1
+  }
  },
  {
   "id": "futebol|SAU|2026-12-31|Al Kholood|Al Hazem",
@@ -169047,8 +169056,11 @@
     0.2837
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 3
+  }
  },
  {
   "id": "basquetebol|GBR|2026-12-31|Sheffield Sharks|Manchester Basketball",
@@ -169081,8 +169093,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 91,
+   "fora": 82
+  }
  },
  {
   "id": "futebol|SAU|2026-12-31|Al Ittihad|Al Taawon",
@@ -169114,8 +169129,11 @@
     0.1749
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 2
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-31|Charlotte Hornets|San Antonio Spurs",
@@ -169148,8 +169166,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 93,
+   "fora": 115
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-31|Columbus Blue Jackets|Washington Capitals",
@@ -169182,8 +169203,13 @@
    ],
    "ambas": 0.7959
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 3,
+   "fora": 8,
+   "casa_60": 3,
+   "fora_60": 8
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-31|Detroit Red Wings|Carolina Hurricanes",
@@ -169216,8 +169242,13 @@
    ],
    "ambas": 0.7426
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 3,
+   "fora": 5,
+   "casa_60": 3,
+   "fora_60": 5
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-31|Ottawa Senators|Pittsburgh Penguins",
@@ -169250,8 +169281,13 @@
    ],
    "ambas": 0.7631
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 6,
+   "fora": 3,
+   "casa_60": 6,
+   "fora_60": 3
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-31|Tampa Bay Lightning|Montreal Canadiens",
@@ -169284,8 +169320,13 @@
    ],
    "ambas": 0.781
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 1,
+   "fora": 4,
+   "casa_60": 1,
+   "fora_60": 4
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-31|Atlanta Hawks|Milwaukee Bucks",
@@ -169465,7 +169506,7 @@
   "hora": "23:00",
   "casa": "Sacramento Kings",
   "fora": "Brooklyn Nets",
-  "feita_em": "2026-12-31T13:54Z",
+  "feita_em": "2026-12-31T22:00Z",
   "p": {
    "vencedor": 0.3856,
    "pontos": [
@@ -169499,28 +169540,28 @@
   "hora": "23:00",
   "casa": "Utah Mammoth",
   "fora": "Colorado Avalanche",
-  "feita_em": "2026-12-31T13:54Z",
+  "feita_em": "2026-12-31T22:00Z",
   "p": {
-   "vencedor": 0.4149,
+   "vencedor": 0.4164,
    "60min": [
-    0.2759,
-    0.2669,
-    0.4571
+    0.2772,
+    0.2674,
+    0.4554
    ],
    "golos": [
-    2.1955,
-    2.7152
+    2.1965,
+    2.7068
    ],
-   "prolongamento": 0.2669,
+   "prolongamento": 0.2674,
    "total": [
     4.5,
-    0.5883
+    0.587
    ],
    "puck_casa": [
     -1.5,
-    0.1898
+    0.1907
    ],
-   "ambas": 0.7995
+   "ambas": 0.799
   },
   "estado": "pendente",
   "resultado": null
