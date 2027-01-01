@@ -117944,7 +117944,7 @@
    ],
    "sets_para_ganhar": 2
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -118182,7 +118182,7 @@
     0.8
    ]
   },
-  "estado": "pendente",
+  "estado": "sem resultado",
   "resultado": null
  },
  {
@@ -169359,8 +169359,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 128,
+   "fora": 111
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-31|Cleveland Cavaliers|LA Clippers",
@@ -169393,8 +169396,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 135,
+   "fora": 123
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-31|Indiana Pacers|Orlando Magic",
@@ -169427,8 +169433,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 110,
+   "fora": 135
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-31|Vegas Golden Knights|St. Louis Blues",
@@ -169461,8 +169470,13 @@
    ],
    "ambas": 0.7916
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 4,
+   "casa_60": 2,
+   "fora_60": 4
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-31|Minnesota Timberwolves|Denver Nuggets",
@@ -169495,8 +169509,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 114,
+   "fora": 123
+  }
  },
  {
   "id": "basquetebol|NBA|2026-12-31|Sacramento Kings|Brooklyn Nets",
@@ -169529,8 +169546,11 @@
     0.8
    ]
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 105,
+   "fora": 129
+  }
  },
  {
   "id": "hoquei|NHL|2026-12-31|Utah Mammoth|Colorado Avalanche",
@@ -169563,7 +169583,12 @@
    ],
    "ambas": 0.799
   },
-  "estado": "pendente",
-  "resultado": null
+  "estado": "terminado",
+  "resultado": {
+   "casa": 2,
+   "fora": 1,
+   "casa_60": 2,
+   "fora_60": 1
+  }
  }
 ]
